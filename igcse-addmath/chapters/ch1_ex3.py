@@ -29,7 +29,7 @@ def defs(*lines):
 CH = dict(
     num=1, title='Functions', first_page=28, exercise='Exercise 1.3',
     subject='Cambridge IGCSE &amp; O Level Additional Mathematics',
-    lecture_qr=None, dyna_qr='CGN000024',   # lecture QR not issued yet (placeholder); CGN000024 = Chapter 1 Cognoo pathway, issued 26 Nov 2026
+    lecture_qr='CGN000026', dyna_qr='CGN000024',   # lecture QR issued 29 Nov 2026; CGN000024 = Chapter 1 Cognoo pathway, issued 26 Nov 2026
     count_line='Exercise 1.3 · 21 questions · Composite functions · Goes with Chapter 1 of your Additional Mathematics Coursebook',
 )
 

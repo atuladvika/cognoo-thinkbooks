@@ -83,7 +83,7 @@ def page6():
   <div style="font-size:24pt;font-weight:700;line-height:28pt;color:{OCEAN}">From Answers to Thinking</div>
   <div style="font-size:9.4pt;margin-top:6pt;width:380pt;line-height:13pt">How this ThinkBook turns <b>“What is the answer?”</b> into <b>“How do I think it through?”</b></div>
   <div style="position:absolute;right:0;top:-4pt;width:112pt;display:flex;flex-direction:column;align-items:center;border:1.4pt solid {OCEAN};border-radius:9pt;padding:7pt 0 6pt;background:#fff">
-    {qr_placeholder(64, "Introduction Demo")}
+    <img src="assets/CGN000031.png" style="width:64pt;height:64pt;display:block">  <!-- Introduction Demo video, CGN000031, issued 29 Nov 2026 -->
     <div style="font-size:6.4pt;font-weight:700;line-height:8pt;text-align:center;margin-top:4pt">Scan to see how<br>this ThinkBook works</div>
   </div>
 </div>''')

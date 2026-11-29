@@ -29,7 +29,7 @@ XR = f'{x} {IN} {R}'
 CH = dict(
     num=1, title='Functions', first_page=54, exercise='Exercise 1.6',
     subject='Cambridge IGCSE &amp; O Level Additional Mathematics',
-    lecture_qr=None, dyna_qr='CGN000024',   # lecture QR not issued yet (placeholder); CGN000024 = Chapter 1 Cognoo pathway
+    lecture_qr='CGN000029', dyna_qr='CGN000024',   # lecture QR issued 29 Nov 2026; CGN000024 = Chapter 1 Cognoo pathway
     count_line='Exercise 1.6 · 17 questions · Inverse functions · Goes with Chapter 1 of your Additional Mathematics Coursebook',
 )
 
