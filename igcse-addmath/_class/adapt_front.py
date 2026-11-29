@@ -346,13 +346,14 @@ ov(BC, STYLE + '\n' + line(46.9, 137.2, 25.0, f'Learning to Think, <span style="
 bc = open(f'{SRC}/overlays/p22.html').read()
 ph = lambda kind: (f'<div class="qrph" style="width:72pt;height:72pt"><svg width="11" height="11" viewBox="0 0 14.4 14.4"><circle cx="7.2" cy="7.2" r="7.2" fill="#007fa3"/>'
                    f'<path d="M5.6 4.4V10L10.2 7.2Z" fill="#fff"/></svg><span>{kind}<br>coming soon</span></div>')
-bc = bc.replace('<img src="assets/CGN000016.png" alt="Explainer video QR">', ph('Explainer video'))
-bc = bc.replace('<img src="assets/CGN000004.png" alt="Dyna Thinking Coach QR">', ph('Dyna QR'))
+# back-cover QRs (29 Nov 2026): the explainer is the Introduction Demo (CGN000031); Dyna is the Chapter 1 Dyna code (CGN000024)
+bc = bc.replace('<img src="assets/CGN000016.png" alt="Explainer video QR">', '<img src="assets/CGN000031.png" alt="Explainer video QR">')
+bc = bc.replace('<img src="assets/CGN000004.png" alt="Dyna Thinking Coach QR">', '<img src="assets/CGN000024.png" alt="Dyna Thinking Coach QR">')
 bc = bc.replace("CBSE now asks every child in Classes 3–8 to think, not just answer. See how this ThinkBook and <b>Dyna</b>, your child's personal Thinking Coach, guide each step with the 7 Thinking Skills.",
                 'See how this ThinkBook Guide and <b>Dyna</b>, your personal Thinking Coach, take you through every Additional Mathematics exercise with the 7 Thinking Skills.')
 bc = bc.replace('Scan to watch the<br>4-minute video', 'Scan to watch the<br>explainer video')
 bc = bc.replace('When a child is stuck', 'When a student is stuck').replace('guides them with', 'guides them with')
-assert 'CBSE' not in bc and 'CGN0000' not in bc
+assert 'CBSE' not in bc and 'CGN000016' not in bc and 'CGN000004' not in bc
 open(f'overlays/p{BC:02d}.html', 'w').write(bc)
 # ======================= move Class 5 pages 4-9 to 6-11, add contents pages 4-5 =======================
 import glob
