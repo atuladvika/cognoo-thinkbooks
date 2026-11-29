@@ -37,6 +37,8 @@ I = {
  'star':     '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',
  'people':   '<circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.5 2.2-6 5-6s5 2.5 5 6"/><path d="M14 20c0-2.8 1.3-5 3-5s4 1.6 4 5"/>',
 }
+EYE_BIG = ('<svg viewBox="0 0 24 24" width="22pt" height="22pt" fill="none" stroke="#1e436d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
+           '<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3" fill="#1e436d"/></svg>')
 def icon(name, size=22, color=NAVY, sw=1.8): return ic(I[name], size, color, sw)
 
 def badge(n):
@@ -116,8 +118,9 @@ def page6():
              ('eyes', 'Watch Out!', 'Common traps, linked to the Chapter Summary'),
              ('target', 'Try One First, with Dyna', 'Attempt it, then grow your thinking')]
     def tile(i, n, t, s, w):
-        return (f'<div class="part" style="width:{w}pt"><div class="num">{i}</div><div class="ib">{icon(n, 21, NAVY)}</div>'
-                f'<div><div class="t">{t}</div><div class="s">{s}</div></div></div>')
+        return (f'<div class="part" style="width:{w}pt' + (';background:#FFF4E0;border-color:#F2A33A' if n == 'eyes' else '') + f'"><div class="num">{i}</div>'
+                + (f'<div class="ib" style="background:#F2A33A">{EYE_BIG}</div>' if n == 'eyes' else f'<div class="ib">{icon(n, 21, NAVY)}</div>')
+                + f'<div><div class="t">{t}</div><div class="s">{s}</div></div></div>')
     row1 = ''.join(tile(i + 1, *p, 123) for i, p in enumerate(parts[:4]))
     row2 = ''.join(tile(i + 5, *p, 165) for i, p in enumerate(parts[4:]))
     o.append(f'''<div class="tc" style="top:446pt">
@@ -129,8 +132,8 @@ def page6():
     o.append(f'''<div class="tc" style="top:708pt">
   <div style="font-size:7.2pt;font-weight:700;letter-spacing:.12em;color:{OCEAN};margin-bottom:6pt">TWO SYMBOLS TO LOOK FOR</div>
   <div style="display:flex;gap:10pt">
-    <div style="flex:1;display:flex;gap:9pt;align-items:center;padding:9pt 11pt;border-radius:10pt;background:{MINT}">
-      <div style="flex:none;width:36pt;height:36pt;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center">{icon("eyes", 24, NAVY)}</div>
+    <div style="flex:1;display:flex;gap:9pt;align-items:center;padding:9pt 11pt;border-radius:10pt;background:#FFF4E0;border-left:3.1pt solid #F2A33A">
+      <div style="flex:none;width:36pt;height:36pt;border-radius:50%;background:#F2A33A;display:flex;align-items:center;justify-content:center">{EYE_BIG}</div>
       <div><div style="font-size:9.4pt;font-weight:700">Watch Out!</div><div style="font-size:7.8pt;line-height:10pt">The eyes point to a caution in the <b>Chapter Summary</b> at the start of the chapter.</div></div></div>
     <div style="flex:1;display:flex;gap:9pt;align-items:center;padding:9pt 11pt;border-radius:10pt;background:#fdecea">
       <div style="flex:none;width:36pt;height:36pt;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center">{icon("flag", 22, RED)}</div>
@@ -167,37 +170,46 @@ def page7(dyna_img):
     </div>
   </div>
 </div>''')
-    # 4. gap analysis: a four-step cycle + a sample report
-    cyc = [('send', '1 · Attempt', 'Submit your online practice', 0, 0),
-           ('search', '2 · Identify gaps', 'Right, wrong and skipped questions', 1, 0),
-           ('chat2', '3 · Get guidance', 'Focused help from Dyna', 1, 1),
-           ('repeat', '4 · Practise again', 'Matched remedial questions', 0, 1)]
-    cells = ''.join(
-        f'<div style="position:absolute;left:{6 + 150 * cx}pt;top:{10 + 82 * cy}pt;width:128pt;display:flex;gap:7pt;align-items:center">'
-        f'<div style="flex:none;width:34pt;height:34pt;border-radius:50%;background:#fff;border:1.6pt solid {TURQ};display:flex;align-items:center;justify-content:center">{icon(n, 17, NAVY)}</div>'
-        f'<div><div style="font-size:8.6pt;font-weight:700;line-height:10.5pt">{t}</div><div style="font-size:7.2pt;line-height:9pt;color:#3d5b7c">{s}</div></div></div>'
-        for n, t, s, cx, cy in cyc)
-    ring = (f'<svg style="position:absolute;left:96pt;top:30pt" width="110pt" height="92pt" viewBox="0 0 110 92">'
-            f'<path d="M30 18 A44 36 0 0 1 80 18" fill="none" stroke="{OCEAN}" stroke-width="1.6" stroke-dasharray="3 3"/><path d="M76 13l5 5-6 3" fill="none" stroke="{OCEAN}" stroke-width="1.6"/>'
-            f'<path d="M80 74 A44 36 0 0 1 30 74" fill="none" stroke="{OCEAN}" stroke-width="1.6" stroke-dasharray="3 3"/><path d="M34 79l-5-5 6-3" fill="none" stroke="{OCEAN}" stroke-width="1.6"/>'
-            f'<text x="55" y="43" text-anchor="middle" font-family="Poppins" font-size="8.5" font-weight="700" fill="{NAVY}">Find gaps.</text>'
-            f'<text x="55" y="55" text-anchor="middle" font-family="Poppins" font-size="8.5" font-weight="700" fill="{OCEAN}">Improve.</text></svg>')
-    bars = [('Correct', 7, TURQ), ('Incorrect', 2, '#f3a29a'), ('Unattempted', 1, '#c9d3dc')]
-    chart = ''.join(f'<div style="display:flex;align-items:center;gap:6pt;margin-top:4pt"><div style="width:52pt;font-size:7.2pt">{l}</div>'
-                    f'<div style="height:9pt;width:{v * 11}pt;background:{c};border-radius:3pt"></div><div style="font-size:7.2pt;font-weight:700">{v}</div></div>'
-                    for l, v, c in bars)
+    # 4. gap analysis: numbered flow 1 -> 2 -> 3 -> 4 with headed arrows (set by Atul, 29 Nov 2026)
+    def nb(n):   # 5.5 mm Deep Navy number badge at the stage's top-left corner
+        return (f'<div style="position:absolute;left:-6pt;top:-6pt;width:15.6pt;height:15.6pt;border-radius:50%;background:{NAVY};color:#fff;'
+                f'font-size:8pt;font-weight:700;display:flex;align-items:center;justify-content:center">{n}</div>')
+    def box(x, y, w, h, inner, style):
+        return f'<div style="position:absolute;left:{x}pt;top:{y}pt;width:{w}pt;height:{h}pt;box-sizing:border-box;{style}">{inner}</div>'
+    pill = f'background:{MINT};border:1.2pt solid {TURQ};border-radius:10pt;display:flex;align-items:center;gap:8pt;padding:0 12pt'
+    lab = lambda t: f'<div style="font-size:8.9pt;font-weight:700;letter-spacing:.04em">{t}</div>'
+    mon = ic('<rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M9 20h6M12 16v4"/>', 18, NAVY)
+    tiles = ic('<rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/>', 18, TURQ)
+    W, R1, R2 = 516.6, 40, 100
+    y2 = R1 + 44
+    st1 = box(0, 0, 190, R1, nb(1) + icon('send', 18, NAVY) + lab('SUBMIT ATTEMPTS'), pill)
+    st2 = box(230, 0, 190, R1, nb(2) + icon('search', 18, NAVY) + lab('DYNA REVIEWS'), pill)
+    q = (f'<div style="flex:none;width:30pt;height:30pt;border-radius:50%;background:#fff;color:{NAVY};font-size:15.4pt;font-weight:700;'
+         f'display:flex;align-items:center;justify-content:center">?</div>')
+    bl = ''.join(f'<div style="display:flex;gap:4pt;font-size:8.5pt;line-height:10.6pt"><span>•</span><span>{t}</span></div>' for t in
+                 ['Correct / incorrect / not attempted', '<b>Concept for improvement</b><br>e.g. Composite functions', 'More than just a score'])
+    st3 = box(0, y2, 200, R2, nb(3) + f'<div style="display:flex;gap:8pt;align-items:center">{q}<div style="font-size:11.3pt;font-weight:700;line-height:12.5pt">INTELLIGENT<br>GAP ANALYSIS</div></div>'
+              f'<div style="margin-top:5pt">{bl}</div>', f'background:{TURQ};border-radius:10pt;padding:9pt 11pt')
+    route = lambda ico_, t, d, bg, fg: (f'<div style="flex:1;border-radius:8pt;background:{bg};color:{fg};padding:8pt 9pt">{ico_}'
+                                        f'<div style="font-size:9.6pt;font-weight:700;line-height:11.2pt;margin-top:4pt">{t}</div>'
+                                        f'<div style="font-size:7.6pt;line-height:9.6pt;margin-top:2pt">{d}</div></div>')
+    st4 = box(240, y2, W - 240, R2, nb(4) + f'<div style="display:flex;gap:7pt;height:100%">'
+              + route(mon, 'CUSTOMISED ONLINE<br>CONTENT ACCESS', 'Focused help on the online platform', '#fff', NAVY)
+              + route(tiles, 'TARGETED REMEDIAL<br>PRACTICE', 'Questions picked to match what you found hard', NAVY, '#fff') + '</div>',
+              f'border:1.4pt solid {NAVY};border-radius:11pt;padding:6pt')
+    def head(x, y, d):   # filled triangle ~2.5 x 2.5 mm (7 pt), pointing right ('r') or down ('d')
+        pts = {'r': f'{x-7},{y-3.6} {x},{y} {x-7},{y+3.6}', 'd': f'{x-3.6},{y-7} {x},{y} {x+3.6},{y-7}'}[d]
+        return f'<polygon points="{pts}" fill="{NAVY}"/>'
+    ln = lambda d: f'<path d="{d}" fill="none" stroke="{NAVY}" stroke-width="1.4" stroke-linejoin="round"/>'
+    m1 = R1 / 2; m4 = y2 + R2 / 2
+    arrows = (f'<svg style="position:absolute;left:0;top:0;overflow:visible" width="{W}pt" height="{y2 + R2}pt" viewBox="0 0 {W} {y2 + R2}">'
+              + ln(f'M{190 + 8.5} {m1}H{230 - 8.5 - 6}') + head(230 - 8.5, m1, 'r')                       # 1 -> 2
+              + ln(f'M325 {R1 + 8.5}V{R1 + 22}H100V{y2 - 8.5 - 6}') + head(100, y2 - 8.5, 'd')           # 2 -> 3 (elbow)
+              + ln(f'M{200 + 8.5} {m4}H{240 - 8.5 - 6}') + head(240 - 8.5, m4, 'r')                     # 3 -> 4
+              + '</svg>')
     o.append(f'''<div class="tc" style="top:356pt">
-  {section(4, "Gap Analysis", "Dyna’s report goes beyond a score.")}
-  <div style="display:flex;gap:14pt;margin-top:12pt">
-    <div style="position:relative;width:300pt;height:156pt;border-radius:12pt;background:{MINT}">{ring}{cells}</div>
-    <div style="flex:1;border:1.2pt solid #cfe3ea;border-radius:12pt;padding:9pt 11pt;background:#fff">
-      <div style="display:flex;align-items:center;gap:5pt;font-size:8.4pt;font-weight:700">{icon("bars", 15, OCEAN)}My Dyna report</div>
-      {chart}
-      <div style="font-size:7.2pt;color:{OCEAN};font-weight:700;margin-top:8pt">CONCEPTS FOR IMPROVEMENT</div>
-      <div style="display:inline-block;margin-top:3pt;background:#fdecea;color:#b3261e;font-size:7.6pt;font-weight:700;border-radius:10pt;padding:2pt 8pt">Composite functions</div>
-      <div style="font-size:7.2pt;color:#3d5b7c;margin-top:5pt;line-height:9pt">+ focused guidance and remedial questions</div>
-    </div>
-  </div>
+  {section(4, "Gap Analysis", "Dyna’s report goes beyond a score: four steps, in order.")}
+  <div style="position:relative;height:{y2 + R2}pt;margin-top:14pt">{arrows}{st1}{st2}{st3}{st4}</div>
 </div>''')
     # note for parents and teachers
     tips = [('hand', 'Let them try each question alone first'), ('speech', 'Ask them to explain their approach'),
@@ -205,7 +217,7 @@ def page7(dyna_img):
             ('star', 'Praise clear thinking and effort, not only answers')]
     tl = ''.join(f'<div style="display:flex;gap:7pt;align-items:center;width:200pt">{icon(n, 16, TURQ)}<div style="font-size:8.8pt;line-height:11pt">{t}</div></div>'
                  for n, t in tips)
-    o.append(f'''<div class="tc" style="top:584pt">
+    o.append(f'''<div class="tc" style="top:600pt">
   <div style="border-radius:12pt;background:{NAVY};color:#fff;padding:15pt 18pt">
     <div style="display:flex;align-items:center;gap:8pt">{icon("people", 20, TURQ)}<div style="font-size:7.6pt;font-weight:700;letter-spacing:.12em;color:{TURQ}">A NOTE FOR PARENTS AND TEACHERS</div></div>
     <div style="display:flex;flex-wrap:wrap;gap:10pt 24pt;margin-top:11pt">{tl}</div>

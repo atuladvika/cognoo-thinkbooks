@@ -149,3 +149,15 @@ table.watch td:first-child{font-weight:700;white-space:nowrap}
 .scau .ct{font-size:8.6pt;font-weight:700;line-height:11pt}
 .scau .ce{font-size:7.8pt;line-height:10.5pt;margin-top:1.5pt}
 .scau .cw{font-size:7pt;color:#007fa3;margin-top:2pt;font-weight:500}
+/* Watch out! caution style (amber reserved for Watch out! only) */
+.wpanel{position:absolute;background:#FFF4E0;border-left:3.1pt solid #F2A33A;border-radius:8.5pt;padding:6pt 8pt 8pt 7.9pt;box-sizing:border-box}
+.wpanel .sec{position:static;margin-bottom:6pt}
+.wsec .n{background:#F2A33A !important;color:#1e436d !important}
+.wsec .t{margin-left:6pt}
+.wpanel table.watch{position:static;width:100%;border:none;border-radius:0;background:transparent}
+.wpanel table.watch th{background:#FCE3B0;color:#1e436d}
+.wpanel table.watch td{background:transparent !important;border-top:.5pt solid #F2A33A}
+.wtag{display:inline-flex;align-items:center;gap:2.5pt;height:12pt;padding:0 5pt 0 3.5pt;margin-right:4pt;border-radius:6pt;background:#F2A33A;color:#1e436d;font-size:6.3pt;font-weight:700;letter-spacing:.06em;line-height:1;vertical-align:1pt;white-space:nowrap}
+.q .eyes{background:#F2A33A !important}
+.scau{background:#FFF4E0 !important;border:none !important;border-left:3.1pt solid #F2A33A !important}
+.scau .cid{background:#F2A33A !important}

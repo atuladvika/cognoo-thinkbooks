@@ -77,7 +77,7 @@ def opts_row(q):
 
 def dyna_box(q):
     rows = ''.join(f'<div class="row"><div class="sk">{ico(s)}<div><div class="nm">{s}</div><div class="tg">{M.SK[s]}</div></div></div>'
-                   f'<div class="gd">{g}</div></div>' for s, g in q['dyna'])
+                   f'<div class="gd">{wt(g)}</div></div>' for s, g in q['dyna'])
     return (f'<div class="dyna"><div class="hd">{CHAT}Dyna Thinking Coach</div>{rows}'
             f'<div class="yt"><div class="pill">YOUR TURN</div><div class="tx">{q["turn"]}</div></div></div>')
 
@@ -88,6 +88,16 @@ def figs(q):
     gap = q.get('fig_gap', 14)
     return f'<div class="fig" style="gap:{gap}pt">' + ''.join(img(n, w) for n, w in q['fig']) + '</div>'
 
+AMBER, CREAM, TINT = '#F2A33A', '#FFF4E0', '#FCE3B0'   # caution colours: Watch out! only
+EYE1 = ('<svg viewBox="0 0 24 24" width="{w}pt" height="{w}pt" style="display:block" fill="none" stroke="#1e436d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'
+        '<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3" fill="#1e436d"/></svg>')
+def eye_circle(d=17, w=11):
+    return (f'<span style="flex:none;display:inline-flex;width:{d}pt;height:{d}pt;border-radius:50%;background:{AMBER};'
+            f'align-items:center;justify-content:center">{EYE1.format(w=w)}</span>')
+WTAG = ('<span class="wtag">' + EYE1.format(w=8) + 'WATCH OUT</span>')
+def wt(t):
+    """A guidance line that refers to a trap in the Watch out! table starts with '[W]': print the WATCH OUT tag."""
+    return WTAG + t[3:] if t.startswith('[W]') else t
 EYES = ('<svg viewBox="0 0 24 24" width="12" height="12" style="flex:none" fill="none" stroke="#1e436d" stroke-width="2">'
         '<ellipse cx="7.5" cy="12" rx="4.5" ry="5"/><ellipse cx="16.5" cy="12" rx="4.5" ry="5"/>'
         '<circle cx="8.5" cy="13" r="1.7" fill="#1e436d"/><circle cx="17.5" cy="13" r="1.7" fill="#1e436d"/></svg>')
@@ -104,7 +114,7 @@ def cautions_for(q):
     return [cid for cid, _, _, where in SUMM.CAUTIONS if keys & set(where.get(ex, []))]
 def marks(q):
     c = cautions_for(q)
-    eyes = (f'<div class="eyes">{EYES}' + ''.join(f'<span>{x}</span>' for x in c) + '</div>') if c else ''   # in the left gutter, under the number
+    eyes = (f'<div class="eyes">{EYE1.format(w=10)}' + ''.join(f'<span>{x}</span>' for x in c) + '</div>') if c else ''   # in the left gutter, under the number
     flag = (f'<div class="rflag">{FLAG}<div><b>Question Alert:</b> {q["flag"]}</div></div>') if q.get('flag') else ''
     return eyes, flag
 
@@ -124,7 +134,7 @@ def supp_block(q):
             return f'<div class="card">{ico(h)}<div><div class="nm">{h}</div><div class="qq">{M.SQ[h]}</div></div></div>'
         s, t = h                 # skill + a hint written for this question (stronger for harder questions)
         return (f'<div class="card tx">{ico(s)}<div><div class="nm">{s} <span class="tg">· {M.SK[s]}</span></div>'
-                f'<div class="qq">{t}</div></div></div>')
+                f'<div class="qq">{wt(t)}</div></div></div>')
     hint = ''.join(card(h) for h in q['hint'])
     return (f'<div class="q sup"><div class="num">{q["n"]}</div><div class="qid">Q-ID {q["qid"]}</div><div class="qt">{q["text"]}</div>'
             f'{figs(q)}{opts_row(q)}<div class="hint"><div class="lab">THINKING<br>HINT</div>{hint}</div></div>')
@@ -248,13 +258,14 @@ def opener2():
     o = [sec(4, 'My starting routine', 'The same 4 steps for every question', 84)]
     for i, (w, d) in enumerate(M.ROUTINE):
         o.append(f'<div class="routine" style="left:{48.4+130.5*i}pt"><div class="w">{w}</div><div class="d">{d}</div></div>')
-    o.append(sec(5, 'Watch out!', M.WATCH_SUB, 207))
     rows = ''.join(f'<tr><td>{a}</td><td>{b}</td><td>{c}</td></tr>' for a, b, c in M.WATCH)
-    o.append(f'<table class="watch" style="left:48.8pt;top:232.9pt;width:515.2pt"><colgroup><col style="width:56.2pt"><col style="width:242.3pt"><col></colgroup>'
-             f'<thead><tr><th>Question</th><th>Watch for</th><th>Example</th></tr></thead><tbody>{rows}</tbody></table>')
+    o.append(f'<div class="wpanel" style="left:40.4pt;top:199pt;width:531.6pt">'
+             f'<div class="sec wsec"><div class="n">5</div>{eye_circle()}<div class="t">Watch out!</div><div class="s">{M.WATCH_SUB}</div></div>'
+             f'<table class="watch"><colgroup><col style="width:56.2pt"><col style="width:242.3pt"><col></colgroup>'
+             f'<thead><tr><th>Question</th><th>Watch for</th><th>Example</th></tr></thead><tbody>{rows}</tbody></table></div>')
     t = M.TRYONE
     hints = ''.join(f'<div style="display:flex;align-items:center;margin-top:{6 if i else 7}pt"><div style="width:112.5pt;height:19.5pt;background:#d6f7f3;border-radius:5pt;display:flex;align-items:center;gap:7.5pt;padding-left:3pt;box-sizing:border-box;flex:none">'
-                    f'{ico(s, 15)}<span style="font-size:7.79pt;font-weight:700">Hint {i+1} · {s}</span></div><div style="margin-left:7.5pt;font-size:8.17pt;line-height:11.4pt">{h}</div></div>'
+                    f'{ico(s, 15)}<span style="font-size:7.79pt;font-weight:700">Hint {i+1} · {s}</span></div><div style="margin-left:7.5pt;font-size:8.17pt;line-height:11.4pt">{wt(h)}</div></div>'
                     for i, (s, h) in enumerate(t['hints']))
     opts = ''.join(f'<div style="width:121.5pt;font-size:10.12pt;font-weight:700">{x}</div>' for x in t['opts'] if x)
     sec6y = 424.5
@@ -361,9 +372,9 @@ def summary2():
     cs = ''
     for i, (cid, txt, ex, where) in enumerate(M.CAUTIONS):
         wh = '; '.join(f'{k} Q ' + ', '.join(str(v).replace('Q ', '') for v in vs) for k, vs in where.items())
-        cs += (f'<div class="scau"><div class="cid">{EYES.replace("12", "15")}<span>{cid}</span></div><div><div class="ct">{txt}</div>'
+        cs += (f'<div class="scau"><div class="cid">{EYE1.format(w=13)}<span>{cid}</span></div><div><div class="ct">{txt}</div>'
                f'<div class="ce">{ex}</div><div class="cw">Exercise {wh}</div></div></div>')
-    return ('<div class="ch"><div class="sec" style="top:80pt"><div class="n">3</div><div class="t">Watch Out! cautions</div>'
+    return ('<div class="ch"><div class="sec wsec" style="top:80pt"><div class="n">3</div>' + eye_circle() + '<div class="t">Watch Out! cautions</div>'
             '<div class="s">A question with the eyes and a number, e.g. C2, points here.</div></div>'
             f'<div class="scaus">{cs}</div></div>')
 
