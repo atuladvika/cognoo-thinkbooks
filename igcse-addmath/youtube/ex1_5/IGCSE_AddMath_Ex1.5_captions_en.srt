@@ -1,0 +1,207 @@
+1
+00:00:01,500 --> 00:00:03,260
+Hello, young thinkers!
+
+2
+00:00:03,460 --> 00:00:07,785
+Atul Sir, your Thinking Mentor, has guided this lesson.
+
+3
+00:00:08,185 --> 00:00:12,422
+In Exercise 1.5, we draw modulus graphs.
+
+4
+00:00:12,572 --> 00:00:17,096
+Draw a line, flip what is below, and read the picture.
+
+5
+00:00:18,346 --> 00:00:20,173
+Four things to have ready.
+
+6
+00:00:20,523 --> 00:00:28,235
+One. To sketch the modulus of f, draw f, then reflect the part below the x-axis.
+
+7
+00:00:28,685 --> 00:00:34,918
+Two. The corner of the V sits on the x-axis, where the inside is zero.
+
+8
+00:00:35,368 --> 00:00:41,440
+Three. Put x equals zero to find where the graph meets the y-axis.
+
+9
+00:00:41,890 --> 00:00:47,946
+Four. Where two graphs meet, their x-values solve the equation.
+
+10
+00:00:49,196 --> 00:00:52,515
+Concept one: sketch the graph of a modulus.
+
+11
+00:00:52,865 --> 00:00:56,893
+Take y equals the modulus of three x minus six.
+
+12
+00:00:57,143 --> 00:01:01,735
+First, sketch the line y equals three x minus six.
+
+13
+00:01:01,885 --> 00:01:07,697
+It meets the x-axis where three x minus six is zero: at x equals two.
+
+14
+00:01:07,947 --> 00:01:12,048
+Now reflect the part below the x-axis up above it.
+
+15
+00:01:12,398 --> 00:01:16,217
+That gives a V, with its corner at two, zero.
+
+16
+00:01:16,367 --> 00:01:20,778
+Put x equals zero: the graph meets the y-axis at six.
+
+17
+00:01:21,228 --> 00:01:23,775
+Now a number outside the modulus.
+
+18
+00:01:23,925 --> 00:01:28,088
+y equals the modulus of x plus one, minus two.
+
+19
+00:01:28,238 --> 00:01:31,526
+The V moves left one, and down two.
+
+20
+00:01:31,676 --> 00:01:34,643
+Its corner is at minus one, minus two.
+
+21
+00:01:34,793 --> 00:01:39,623
+Now it crosses the x-axis twice: at minus three, and at one.
+
+22
+00:01:40,073 --> 00:01:46,691
+And a minus sign in front? Take three, minus the modulus of x minus one.
+
+23
+00:01:46,841 --> 00:01:52,316
+The V turns upside down. Its top is at one, three.
+
+24
+00:01:52,566 --> 00:01:55,843
+It meets the x-axis at minus two and at four.
+
+25
+00:01:57,093 --> 00:01:59,845
+Concept two: the range on a domain.
+
+26
+00:02:00,195 --> 00:02:04,465
+Take two x minus four, for x from minus one to five.
+
+27
+00:02:04,715 --> 00:02:08,803
+As a straight line, it runs from minus six up to six.
+
+28
+00:02:09,153 --> 00:02:12,223
+Now take its modulus, on the same domain.
+
+29
+00:02:12,473 --> 00:02:14,096
+Both ends give six.
+
+30
+00:02:14,346 --> 00:02:16,555
+So is the range just six?
+
+31
+00:02:17,905 --> 00:02:26,742
+No. The corner, at x equals two, is inside the domain. There the value is zero.
+
+32
+00:02:26,992 --> 00:02:29,950
+So the range runs from zero to six.
+
+33
+00:02:30,800 --> 00:02:36,386
+Atul Sir's expert tip: check the ends and the corner, every time.
+
+34
+00:02:37,736 --> 00:02:41,403
+Concept three: solve an equation by drawing.
+
+35
+00:02:41,753 --> 00:02:44,999
+Draw the V of the modulus of two x minus two.
+
+36
+00:02:45,150 --> 00:02:48,246
+And the line y equals x plus one.
+
+37
+00:02:48,496 --> 00:02:49,854
+Where do they meet?
+
+38
+00:02:51,204 --> 00:02:54,777
+Twice. So expect two answers.
+
+39
+00:02:55,027 --> 00:02:59,327
+Two x minus two equals x plus one gives x equals three.
+
+40
+00:02:59,477 --> 00:03:04,384
+Minus, two x minus two, equals x plus one gives one third.
+
+41
+00:03:04,634 --> 00:03:08,432
+Put each back into the original equation to check.
+
+42
+00:03:08,682 --> 00:03:14,423
+Both work. The picture tells you how many answers to look for.
+
+43
+00:03:15,673 --> 00:03:18,553
+Now, the traps in this exercise.
+
+44
+00:03:18,903 --> 00:03:24,861
+Question one: the corner sits on the x-axis, where the inside equals zero.
+
+45
+00:03:25,411 --> 00:03:30,640
+Question three: a number outside the modulus moves the whole V up or down.
+
+46
+00:03:31,190 --> 00:03:38,293
+Questions three c, four c and five: a minus sign in front turns the V upside down.
+
+47
+00:03:38,843 --> 00:03:45,800
+Questions four, five and seven: the smallest value may be at the corner, not at an end.
+
+48
+00:03:46,350 --> 00:03:52,203
+Questions six c and eight c: check each answer in the original equation.
+
+49
+00:03:53,553 --> 00:03:54,548
+Your turn.
+
+50
+00:03:54,798 --> 00:03:57,877
+Here is which idea opens which question.
+
+51
+00:03:58,627 --> 00:04:02,535
+Stuck? Dyna's hints are in your ThinkBook.
+
+52
+00:04:02,885 --> 00:04:04,957
+Pause the video, and try!

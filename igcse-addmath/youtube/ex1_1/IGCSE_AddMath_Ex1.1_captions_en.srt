@@ -7,233 +7,205 @@ Hello, young thinkers!
 Atul Sir, your Thinking Mentor, has guided this lesson.
 
 3
-00:00:08,185 --> 00:00:12,034
-Today, we learn to tell three kinds of mapping apart.
+00:00:08,185 --> 00:00:13,506
+In Exercise 1.1, we sort mappings into three kinds.
 
 4
-00:00:13,384 --> 00:00:15,636
-First, how to read a mapping.
+00:00:13,656 --> 00:00:16,779
+One-one, many-one, and one-many.
 
 5
-00:00:15,886 --> 00:00:18,555
-x is mapped to two x minus three.
+00:00:18,029 --> 00:00:19,856
+Four things to have ready.
 
 6
-00:00:18,805 --> 00:00:19,885
-Put in three:
+00:00:20,206 --> 00:00:25,362
+One. x is mapped to x plus one: three goes to four.
 
 7
-00:00:19,935 --> 00:00:21,993
-two times three, minus three,
+00:00:25,712 --> 00:00:30,255
+Two. The domain says which inputs are allowed.
 
 8
-00:00:22,043 --> 00:00:23,026
-gives three.
+00:00:30,705 --> 00:00:36,445
+Three. A table of values: put in inputs, write down outputs.
 
 9
-00:00:23,576 --> 00:00:26,298
-The part after the rule is the domain.
+00:00:36,895 --> 00:00:46,567
+Four. A horizontal line finds inputs that share an output. A vertical line finds the outputs of one input.
 
 10
-00:00:26,448 --> 00:00:29,272
-It tells you which inputs are allowed.
-
-11
-00:00:30,622 --> 00:00:33,467
+00:00:47,817 --> 00:00:50,663
 Concept one: three kinds of mapping.
 
+11
+00:00:51,013 --> 00:00:54,907
+One-one: each output comes from just one input.
+
 12
-00:00:33,817 --> 00:00:34,538
-One-one:
+00:00:55,257 --> 00:00:58,938
+Many-one: two or more inputs share an output.
 
 13
-00:00:34,588 --> 00:00:37,627
-each output comes from just one input.
+00:00:59,288 --> 00:01:02,458
+One-many: one input gives two outputs.
 
 14
-00:00:38,177 --> 00:00:39,001
-Many-one:
+00:01:03,108 --> 00:01:05,952
+To decide, test a pair of inputs.
 
 15
-00:00:39,051 --> 00:00:41,177
-two inputs share an output.
+00:01:06,102 --> 00:01:12,367
+Take x is mapped to x squared minus four. Try two, and minus two.
 
 16
-00:00:41,727 --> 00:00:42,631
-One-many:
+00:01:12,617 --> 00:01:17,112
+Both give zero. Two inputs, one output: many-one.
 
 17
-00:00:42,681 --> 00:00:44,929
-one input gives two outputs.
+00:01:17,562 --> 00:01:20,868
+Always try a pair with opposite signs.
 
 18
-00:00:46,279 --> 00:00:49,192
-Concept two: test a pair of inputs.
+00:01:21,518 --> 00:01:26,545
+A sketch helps too. Here is x cubed minus three x.
 
 19
-00:00:49,492 --> 00:00:52,876
-Take x is mapped to x squared minus four.
+00:01:26,795 --> 00:01:30,514
+One horizontal line meets it three times: many-one.
 
 20
-00:00:53,176 --> 00:00:55,255
-Try two, and minus two.
+00:01:30,864 --> 00:01:35,700
+But every horizontal line meets two x minus three just once: one-one.
 
 21
-00:00:55,505 --> 00:00:59,267
-Two squared is four. Minus four gives zero.
+00:01:36,950 --> 00:01:39,910
+Concept two: a fraction with x below.
 
 22
-00:00:59,467 --> 00:01:03,432
-Minus two squared is also four. Zero again.
+00:01:40,260 --> 00:01:44,596
+Take six over x plus one, for x greater than zero.
 
 23
-00:01:03,882 --> 00:01:06,571
-Two different inputs, one output.
+00:01:44,846 --> 00:01:49,476
+One gives three. Two gives two. Five gives one.
 
 24
-00:01:06,820 --> 00:01:09,047
-So this mapping is many-one.
+00:01:49,726 --> 00:01:52,986
+As x grows, the output keeps shrinking.
 
 25
-00:01:09,897 --> 00:01:13,333
-Tip: always try a pair with opposite signs.
+00:01:53,136 --> 00:01:56,400
+Can it ever come back to a value it had before?
 
 26
-00:01:14,783 --> 00:01:17,233
-Concept three: the line tests.
+00:01:57,750 --> 00:02:02,022
+No. Every horizontal line meets it once.
 
 27
-00:01:17,533 --> 00:01:20,384
-Here is x cubed minus three x.
+00:02:03,272 --> 00:02:06,354
+Concept three: a number to the power x.
 
 28
-00:01:20,734 --> 00:01:23,252
-Draw a horizontal line across it.
+00:02:06,704 --> 00:02:08,598
+Take three to the power x.
 
 29
-00:01:23,452 --> 00:01:25,679
-It meets the curve three times.
+00:02:08,748 --> 00:02:11,997
+Each step to the right multiplies the output by three.
 
 30
-00:01:25,929 --> 00:01:28,439
-Three inputs share one output:
+00:02:12,247 --> 00:02:14,215
+It only ever rises.
 
 31
-00:01:28,489 --> 00:01:29,313
-many-one.
+00:02:14,365 --> 00:02:17,613
+So no two inputs can share an output.
 
 32
-00:01:30,163 --> 00:01:32,240
-Now try two x minus three.
-
-33
-00:01:32,590 --> 00:01:35,817
-Every horizontal line meets it just once.
-
-34
-00:01:36,067 --> 00:01:37,541
-So it is one-one.
-
-35
-00:01:38,191 --> 00:01:42,399
-A vertical line shows how many outputs one input has.
-
-36
-00:01:43,949 --> 00:01:47,437
+00:02:18,863 --> 00:02:22,352
 Concept four: the domain can change the answer.
 
-37
-00:01:47,787 --> 00:01:52,371
+33
+00:02:22,702 --> 00:02:27,285
 On all real numbers, x squared minus four is many-one.
 
-38
-00:01:52,721 --> 00:01:56,798
+34
+00:02:27,535 --> 00:02:31,613
 Now allow only x greater than or equal to zero.
 
-39
-00:01:57,048 --> 00:01:59,468
+35
+00:02:31,763 --> 00:02:34,183
 The left half of the curve is gone.
 
-40
-00:01:59,718 --> 00:02:02,821
-Every horizontal line now meets it once.
+36
+00:02:34,333 --> 00:02:40,875
+Every horizontal line now meets it once. Same rule, now one-one.
 
-41
-00:02:03,071 --> 00:02:06,073
-Same rule, but now it is one-one.
-
-42
-00:02:06,823 --> 00:02:09,473
+37
+00:02:41,325 --> 00:02:44,130
 So always read the domain first.
 
-43
-00:02:10,923 --> 00:02:14,052
+38
+00:02:45,380 --> 00:02:48,509
 Concept five: one input, two outputs.
 
-44
-00:02:14,352 --> 00:02:17,058
+39
+00:02:48,859 --> 00:02:51,565
 Map each number to its square roots.
 
-45
-00:02:17,308 --> 00:02:18,564
-Four goes to two,
+40
+00:02:51,815 --> 00:02:54,356
+Four goes to two, and to minus two.
 
-46
-00:02:18,564 --> 00:02:19,816
-and to minus two.
-
-47
-00:02:20,116 --> 00:02:22,909
+41
+00:02:54,506 --> 00:02:57,243
 Nine goes to three, and to minus three.
 
-48
-00:02:23,259 --> 00:02:25,312
-One input, two outputs:
+42
+00:02:57,493 --> 00:03:01,258
+One input, two outputs: that is one-many.
 
-49
-00:02:25,362 --> 00:02:26,766
-that is one-many.
+43
+00:03:01,608 --> 00:03:05,174
+Watch for a plus or minus sign in the rule.
 
-50
-00:02:27,516 --> 00:02:30,557
-Watch for a plus-or-minus sign in the rule.
-
-51
-00:02:32,007 --> 00:02:34,887
+44
+00:03:06,424 --> 00:03:09,304
 Now, the traps in this exercise.
 
-52
-00:02:35,237 --> 00:02:39,719
-In questions two and six, try inputs with opposite signs.
+45
+00:03:09,654 --> 00:03:13,163
+Question two: try inputs with opposite signs.
 
-53
-00:02:40,269 --> 00:02:43,763
-In question three, odd powers keep their sign.
+46
+00:03:13,713 --> 00:03:20,477
+Question three: odd powers do not behave like x squared. Test before you decide.
 
-54
-00:02:43,863 --> 00:02:45,573
-Test before you decide.
+47
+00:03:21,027 --> 00:03:25,473
+Questions five and seven: read the domain before you test.
 
-55
-00:02:46,123 --> 00:02:50,197
-In questions five and seven, read the domain first.
+48
+00:03:26,023 --> 00:03:31,442
+Question six: the same rule shape as question two, but a different domain.
 
-56
-00:02:50,747 --> 00:02:54,288
-In question eight, plus-or-minus means two signs.
+49
+00:03:31,992 --> 00:03:36,084
+Question eight: read the plus or minus sign carefully.
 
-57
-00:02:55,738 --> 00:02:56,715
+50
+00:03:37,434 --> 00:03:38,429
 Your turn.
 
-58
-00:02:56,965 --> 00:03:00,221
-Here is which idea helps with which question.
+51
+00:03:38,679 --> 00:03:41,757
+Here is which idea opens which question.
 
-59
-00:03:00,971 --> 00:03:04,879
+52
+00:03:42,507 --> 00:03:46,416
 Stuck? Dyna's hints are in your ThinkBook.
 
-60
-00:03:05,229 --> 00:03:07,844
+53
+00:03:46,766 --> 00:03:49,598
 Pause the video, and try all eight!

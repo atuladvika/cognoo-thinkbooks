@@ -7,3 +7,5 @@ __pycache__/
 
 # Handbooks and source files (kept on the Mac only)
 inputs/
+# lecture videos live on YouTube; keep them out of Git
+*.mp4

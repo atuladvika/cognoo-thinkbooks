@@ -1,0 +1,295 @@
+1
+00:00:01,500 --> 00:00:03,260
+Hello, young thinkers!
+
+2
+00:00:03,460 --> 00:00:07,785
+Atul Sir, your Thinking Mentor, has guided this lesson.
+
+3
+00:00:08,185 --> 00:00:12,989
+In Exercise 1.3, functions work in pairs.
+
+4
+00:00:13,139 --> 00:00:18,131
+One function acts, and the next one acts on its answer.
+
+5
+00:00:19,381 --> 00:00:21,208
+Four things to have ready.
+
+6
+00:00:21,558 --> 00:00:25,953
+One. f g of x means f of g of x.
+
+7
+00:00:26,053 --> 00:00:30,893
+g acts first. Then f acts on its answer.
+
+8
+00:00:31,343 --> 00:00:35,861
+Two. f squared of x means f, done twice.
+
+9
+00:00:35,961 --> 00:00:39,724
+It is not f of x, multiplied by itself.
+
+10
+00:00:40,174 --> 00:00:47,102
+Three. f g exists only where g's output is an input f allows.
+
+11
+00:00:47,552 --> 00:00:53,100
+Four. When you solve, check each answer against the domain.
+
+12
+00:00:54,350 --> 00:00:58,384
+Concept one: work out a composite, and build one.
+
+13
+00:00:58,734 --> 00:01:04,110
+Take f of x equals x plus five, and g of x equals two x.
+
+14
+00:01:04,360 --> 00:01:08,903
+f g of three: g first. Two times three is six.
+
+15
+00:01:09,053 --> 00:01:11,790
+Then f: six plus five is eleven.
+
+16
+00:01:12,140 --> 00:01:16,823
+g f of three: f first. Three plus five is eight.
+
+17
+00:01:16,973 --> 00:01:19,674
+Then g: two times eight is sixteen.
+
+18
+00:01:20,024 --> 00:01:24,107
+Same functions, different order, different answer.
+
+19
+00:01:24,557 --> 00:01:30,859
+And f squared of one? f of one is six. f of six is eleven.
+
+20
+00:01:31,309 --> 00:01:35,108
+To build f g of x, put g of x inside f.
+
+21
+00:01:35,257 --> 00:01:36,998
+You get two x plus five.
+
+22
+00:01:37,148 --> 00:01:42,124
+And g f of x is two times x plus five: two x plus ten.
+
+23
+00:01:42,574 --> 00:01:48,056
+Now work backwards. Which letters make x into four x?
+
+24
+00:01:49,406 --> 00:01:55,220
+Doubling twice: g, then g again. That is g squared.
+
+25
+00:01:56,470 --> 00:02:00,240
+Concept two: the domain and range of a composite.
+
+26
+00:02:00,590 --> 00:02:02,658
+Picture two machines on a belt.
+
+27
+00:02:02,808 --> 00:02:08,926
+Take f of x equals one over x minus three, where x cannot be three.
+
+28
+00:02:09,076 --> 00:02:12,007
+And g of x equals x plus one.
+
+29
+00:02:12,257 --> 00:02:15,697
+For f g, the number goes into g first.
+
+30
+00:02:15,847 --> 00:02:21,203
+Put in zero. g gives one. f gives minus one half.
+
+31
+00:02:21,553 --> 00:02:24,551
+Now put in two. g gives three.
+
+32
+00:02:24,701 --> 00:02:26,809
+But f cannot take three!
+
+33
+00:02:27,059 --> 00:02:30,196
+So two is not in the domain of f g.
+
+34
+00:02:30,646 --> 00:02:34,754
+The inner output must be allowed in the outer function.
+
+35
+00:02:35,604 --> 00:02:42,464
+Now a harder pair. f of x is two x minus four, for x greater than three.
+
+36
+00:02:42,614 --> 00:02:47,612
+g of x is x squared plus one, for x greater than four.
+
+37
+00:02:47,862 --> 00:02:50,370
+For g f, f acts first.
+
+38
+00:02:50,520 --> 00:02:54,193
+But g only accepts inputs greater than four.
+
+39
+00:02:54,343 --> 00:02:57,643
+So we need f of x greater than four.
+
+40
+00:02:57,893 --> 00:03:02,447
+Two x minus four, greater than four, gives x greater than four.
+
+41
+00:03:02,697 --> 00:03:05,021
+That is the domain of g f.
+
+42
+00:03:05,471 --> 00:03:11,396
+Now build it: g f of x is two x minus four, all squared, plus one.
+
+43
+00:03:11,646 --> 00:03:15,650
+At the edge, x equals four, the value is seventeen.
+
+44
+00:03:15,800 --> 00:03:18,282
+As x grows, it grows too.
+
+45
+00:03:18,432 --> 00:03:22,855
+So the range is g f of x, greater than seventeen.
+
+46
+00:03:23,705 --> 00:03:29,115
+Atul Sir's expert tip: find the range of the inner function first.
+
+47
+00:03:30,465 --> 00:03:34,383
+Concept three: some answers must be thrown away.
+
+48
+00:03:34,733 --> 00:03:44,151
+Take f of x equals x squared minus five, and g of x equals x plus one, both for x greater than zero.
+
+49
+00:03:44,401 --> 00:03:47,242
+Solve f g of x equals eleven.
+
+50
+00:03:47,392 --> 00:03:52,225
+That is x plus one, all squared, minus five, equals eleven.
+
+51
+00:03:52,375 --> 00:03:55,744
+So x plus one, all squared, is sixteen.
+
+52
+00:03:55,994 --> 00:03:59,162
+x plus one is four, or minus four.
+
+53
+00:03:59,312 --> 00:04:02,160
+So x is three, or minus five.
+
+54
+00:04:02,510 --> 00:04:06,555
+Now check the domain: x must be greater than zero.
+
+55
+00:04:06,805 --> 00:04:10,069
+Keep three. Reject minus five.
+
+56
+00:04:11,319 --> 00:04:14,247
+Concept four: composites with fractions.
+
+57
+00:04:14,597 --> 00:04:21,847
+Take f of x equals two x minus one, and g of x equals six over x plus one.
+
+58
+00:04:22,097 --> 00:04:26,381
+g f of x is six over two x minus one, plus one.
+
+59
+00:04:26,531 --> 00:04:28,980
+Tidy the bottom: six over two x.
+
+60
+00:04:29,230 --> 00:04:31,932
+Solve g f of x equals two.
+
+61
+00:04:32,082 --> 00:04:35,624
+Multiply both sides by the bottom, two x.
+
+62
+00:04:35,774 --> 00:04:39,436
+Six equals four x, so x is three over two.
+
+63
+00:04:39,686 --> 00:04:43,609
+Last, check: does that x make any bottom zero?
+
+64
+00:04:44,959 --> 00:04:47,672
+No. So it stands.
+
+65
+00:04:48,922 --> 00:04:51,802
+Now, the traps in this exercise.
+
+66
+00:04:52,152 --> 00:04:58,580
+Questions one and two: f g and g f use the same functions, in a different order.
+
+67
+00:04:59,130 --> 00:05:03,041
+Question three: f squared means apply f twice.
+
+68
+00:05:03,591 --> 00:05:10,569
+Questions nine, eleven and twelve: an equation can give an answer the domain does not allow.
+
+69
+00:05:11,119 --> 00:05:17,163
+Questions fourteen to sixteen: the inner output must be allowed in the outer function.
+
+70
+00:05:17,713 --> 00:05:25,487
+Questions nineteen to twenty-one: for the domain of g f, f's outputs must lie in g's domain.
+
+71
+00:05:26,837 --> 00:05:27,832
+Your turn.
+
+72
+00:05:28,082 --> 00:05:31,161
+Here is which idea opens which question.
+
+73
+00:05:31,911 --> 00:05:35,819
+Stuck? Dyna's hints are in your ThinkBook.
+
+74
+00:05:36,169 --> 00:05:38,240
+Pause the video, and try!

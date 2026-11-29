@@ -1,0 +1,235 @@
+1
+00:00:01,500 --> 00:00:03,260
+Hello, young thinkers!
+
+2
+00:00:03,460 --> 00:00:07,785
+Atul Sir, your Thinking Mentor, has guided this lesson.
+
+3
+00:00:08,185 --> 00:00:12,731
+In Exercise 1.6, we learn to undo a function.
+
+4
+00:00:12,881 --> 00:00:16,560
+Whatever f does, its inverse takes you back.
+
+5
+00:00:17,810 --> 00:00:19,636
+Four things to have ready.
+
+6
+00:00:19,986 --> 00:00:27,940
+One. The inverse undoes what f does. It exists only if f is one-one.
+
+7
+00:00:28,390 --> 00:00:34,349
+Two. The domain of the inverse is the range of f, and the other way round.
+
+8
+00:00:34,799 --> 00:00:43,126
+Three. Write y equals f of x, swap x and y, then make y the subject.
+
+9
+00:00:43,576 --> 00:00:47,964
+Four. Any answer must lie in the right domain.
+
+10
+00:00:49,214 --> 00:00:52,936
+Concept one: find the inverse in three steps.
+
+11
+00:00:53,286 --> 00:01:01,413
+Take f of x equals x minus three, all squared, plus two, for x greater than or equal to three.
+
+12
+00:01:01,663 --> 00:01:04,202
+Write y equals f of x.
+
+13
+00:01:04,352 --> 00:01:06,240
+Swap x and y.
+
+14
+00:01:06,490 --> 00:01:11,885
+Now undo the steps in reverse: subtract two, then take the square root.
+
+15
+00:01:12,135 --> 00:01:19,501
+Plus or minus? The inverse gives back inputs of f, which are at least three.
+
+16
+00:01:19,851 --> 00:01:22,974
+So keep the plus root, then add three.
+
+17
+00:01:23,224 --> 00:01:26,894
+The inverse is three, plus the root of x minus two.
+
+18
+00:01:27,344 --> 00:01:29,973
+With a fraction, clear it first.
+
+19
+00:01:30,123 --> 00:01:36,038
+Take two x plus one, over x minus three. Swap x and y.
+
+20
+00:01:36,288 --> 00:01:40,191
+Multiply by y minus three, and multiply out.
+
+21
+00:01:40,341 --> 00:01:46,311
+Collect every y term on one side, then take y out as a factor.
+
+22
+00:01:46,561 --> 00:01:50,618
+The inverse is three x plus one, over x minus two.
+
+23
+00:01:51,868 --> 00:01:54,954
+Concept two: composites with inverses.
+
+24
+00:01:55,304 --> 00:02:01,591
+Take f of x equals four x minus three, and g of x equals x squared.
+
+25
+00:02:01,841 --> 00:02:05,415
+Solve f inverse of x equals g of three.
+
+26
+00:02:05,565 --> 00:02:11,486
+g of three is just a number. Work it out first: nine.
+
+27
+00:02:11,736 --> 00:02:15,147
+The inverse of f is x plus three, over four.
+
+28
+00:02:15,297 --> 00:02:20,780
+So x plus three, over four, equals nine. x is thirty-three.
+
+29
+00:02:21,230 --> 00:02:23,796
+Now build a mapping from inverses.
+
+30
+00:02:23,946 --> 00:02:26,650
+f doubles, and g adds seven.
+
+31
+00:02:26,800 --> 00:02:30,353
+Which letters give x minus seven, over two?
+
+32
+00:02:31,703 --> 00:02:36,995
+First undo g: subtract seven. Then undo f: halve.
+
+33
+00:02:37,245 --> 00:02:42,199
+The first step is written on the right: f inverse, g inverse.
+
+34
+00:02:43,449 --> 00:02:47,249
+Concept three: domain and range swap places.
+
+35
+00:02:47,599 --> 00:02:54,293
+Take f of x equals root x, plus one, for x greater than or equal to zero.
+
+36
+00:02:54,543 --> 00:03:00,514
+The root is never negative, so the range of f is f of x greater than or equal to one.
+
+37
+00:03:00,864 --> 00:03:03,227
+For the inverse, they swap.
+
+38
+00:03:03,377 --> 00:03:07,077
+Its domain is x greater than or equal to one.
+
+39
+00:03:07,227 --> 00:03:10,624
+Its range is greater than or equal to zero.
+
+40
+00:03:11,074 --> 00:03:14,674
+You do not even need the formula for the inverse.
+
+41
+00:03:15,924 --> 00:03:19,185
+Concept four: which functions have an inverse?
+
+42
+00:03:19,535 --> 00:03:21,695
+Only one-one functions do.
+
+43
+00:03:21,945 --> 00:03:26,591
+Take x minus two, all squared, for x from zero to five.
+
+44
+00:03:26,841 --> 00:03:31,697
+One and three both give one. Two inputs, one output.
+
+45
+00:03:31,947 --> 00:03:38,226
+The inverse would not know which to give back. So there is no inverse.
+
+46
+00:03:38,676 --> 00:03:41,433
+Now allow only x from two to five.
+
+47
+00:03:41,683 --> 00:03:47,706
+Every horizontal line meets it once. Now it has an inverse.
+
+48
+00:03:48,956 --> 00:03:51,836
+Now, the traps in this exercise.
+
+49
+00:03:52,186 --> 00:03:59,684
+Questions one, three, six and seven: when you take a square root, keep the sign the domain allows.
+
+50
+00:04:00,234 --> 00:04:09,600
+Questions two, five, eight and eleven: with a fraction, multiply out first, then collect every y term on one side.
+
+51
+00:04:10,150 --> 00:04:19,076
+Questions seven b and ten: f of zero and g inverse of seventeen are numbers. Work them out first.
+
+52
+00:04:19,626 --> 00:04:25,573
+Questions twelve and fifteen: domain and range swap places for the inverse.
+
+53
+00:04:26,123 --> 00:04:30,581
+Question fourteen: only one-one functions have an inverse.
+
+54
+00:04:31,331 --> 00:04:41,774
+And one red flag. In question seven, f of zero uses x equals zero, which is outside the domain x greater than four.
+
+55
+00:04:41,924 --> 00:04:46,624
+Work out f of zero from the formula, as the question asks.
+
+56
+00:04:47,974 --> 00:04:48,969
+Your turn.
+
+57
+00:04:49,219 --> 00:04:52,298
+Here is which idea opens which question.
+
+58
+00:04:53,048 --> 00:04:56,956
+Stuck? Dyna's hints are in your ThinkBook.
+
+59
+00:04:57,306 --> 00:04:59,378
+Pause the video, and try!
