@@ -88,10 +88,31 @@ def figs(q):
     gap = q.get('fig_gap', 14)
     return f'<div class="fig" style="gap:{gap}pt">' + ''.join(img(n, w) for n, w in q['fig']) + '</div>'
 
+EYES = ('<svg viewBox="0 0 24 24" width="12" height="12" style="flex:none" fill="none" stroke="#1e436d" stroke-width="2">'
+        '<ellipse cx="7.5" cy="12" rx="4.5" ry="5"/><ellipse cx="16.5" cy="12" rx="4.5" ry="5"/>'
+        '<circle cx="8.5" cy="13" r="1.7" fill="#1e436d"/><circle cx="17.5" cy="13" r="1.7" fill="#1e436d"/></svg>')
+FLAG = ('<svg viewBox="0 0 24 24" width="12" height="12" style="flex:none" fill="none" stroke="#e0453a" stroke-width="2.2" stroke-linecap="round">'
+        '<path d="M5 21V4"/><path d="M5 4h12l-2.5 4L17 12H5" fill="#e0453a"/></svg>')
+# Chapter Summary of this chapter (if any): its Watch Out! cautions mark the questions they apply to
+_sf = f'chapters/ch{num}_summary.py'
+SUMM = None
+if os.path.exists(_sf) and CH.get('exercise', '').startswith('Exercise'):
+    _sp = importlib.util.spec_from_file_location('summ', _sf); SUMM = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(SUMM)
+def cautions_for(q):
+    if not SUMM: return []
+    ex = CH['exercise'].split()[-1]; keys = {q['n'], q.get('label')}
+    return [cid for cid, _, _, where in SUMM.CAUTIONS if keys & set(where.get(ex, []))]
+def marks(q):
+    c = cautions_for(q)
+    eyes = (f'<div class="eyes">{EYES}' + ''.join(f'<span>{x}</span>' for x in c) + '</div>') if c else ''   # in the left gutter, under the number
+    flag = (f'<div class="rflag">{FLAG}<div><b>Question Alert:</b> {q["flag"]}</div></div>') if q.get('flag') else ''
+    return eyes, flag
+
 def qblock(q):
     note = f'<div class="note"><b>Note:</b> {q["note"]}</div>' if q.get('note') else ''
     mx = q.get('math', '')
-    return (f'<div class="q"><div class="num">{q["n"]}</div><div class="qt">{q["text"]}</div>{mx}{note}{figs(q)}{opts_row(q)}{dyna_box(q)}</div>')
+    eyes, flag = marks(q)
+    return (f'<div class="q"><div class="num">{q["n"]}</div>{eyes}<div class="qt">{q["text"]}</div>{flag}{mx}{note}{figs(q)}{opts_row(q)}{dyna_box(q)}</div>')
 
 def spot_block(s):
     return (f'<div class="spot"><div class="h">{BULB}The Thinking Spot</div><div class="qt">{s["text"]}</div>{figs(s)}'
@@ -295,7 +316,7 @@ def suppage(spec):
                   f'<div class="l">Questions I tried <span class="dash" style="width:34pt"></span> /{len(M.SUPP)}</div>'
                   f'<div class="l">Questions I got right online <span class="dash" style="width:34pt"></span> /{len(M.SUPP)}</div>'
                   f'<div class="l">The thinking skill that helped me most <span class="dash" style="width:222pt"></span></div>'
-                  f'<div class="qrcard" style="position:absolute;right:12pt;top:10pt;width:88pt;height:100pt;padding-top:9pt;border-color:#00cfb4">{qr(CH["dyna_qr"],66)}'
+                  f'<div class="qrcard" style="position:absolute;right:12pt;top:8pt;width:88pt;height:100pt;padding-top:9pt;border-color:#00cfb4">{qr(CH["dyna_qr"],66)}'
                   f'<div class="cap" style="margin-top:4pt">Scan to get help from Dyna<br>Thinking Coach</div></div></div>')
         if tail.endswith('+space'): inner += '<div style="height:14pt;flex:none"></div>' + space()
     o.append(flowbox(top, inner))
@@ -306,9 +327,49 @@ def notes():
     return ('<div class="ch"><div class="abs" style="left:48.4pt;top:84pt;font-size:24pt;font-weight:700;line-height:34pt">Notes</div>'
             f'<div class="abs" style="left:48.4pt;top:118pt;font-size:8pt;color:#007fa3">Your own working, doubts to ask Dyna, and ideas from {CH["exercise"]}.</div>{lines}</div>')
 
+def summ_band(sub):
+    return (f'<div class="band" style="height:84pt"><div class="kick" style="top:12.6pt">CHAPTER {num}</div>'
+            f'<div class="ttl" style="top:15.5pt;font-size:31.49pt;line-height:47pt">{H.escape(T)} <span style="font-size:15pt;color:#00cfb4;letter-spacing:.02em">· Chapter Summary</span></div>'
+            f'<div class="sub" style="top:58pt;width:470pt">{sub}</div></div>')
+SICON = {
+ 'map': '<circle cx="6" cy="7" r="2.5"/><circle cx="6" cy="17" r="2.5"/><circle cx="18" cy="12" r="2.5"/><path d="M8.5 7.8l7 3.2M8.5 16.2l7-3.2"/>',
+ 'mod': '<path d="M6 4v16M18 4v16"/><path d="M10 15l4-6"/>',
+ 'comp': '<rect x="3" y="8" width="7" height="8" rx="2"/><rect x="14" y="8" width="7" height="8" rx="2"/><path d="M10 12h4"/><path d="M1 12h2M21 12h2"/>',
+ 'inv': '<path d="M4 20L20 4" stroke-dasharray="2 2"/><path d="M5 15c3 0 6-2 7-6"/><path d="M9 19c0-3 2-6 6-7"/>'}
+def summary1():
+    cards = ''
+    for i, (ic_, title, facts) in enumerate(M.KEY):
+        x = 48.8 if i % 2 == 0 else 309.0; y = 196 if i < 2 else 384
+        li = ''.join(f'<li>{f}</li>' for f in facts)
+        cards += (f'<div class="skey" style="left:{x}pt;top:{y}pt"><div class="hd"><span class="ib"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" '
+                  f'stroke="#1e436d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{SICON[ic_]}</svg></span>{title}</div><ul>{li}</ul></div>')
+    # question alerts collected from the exercise files of this chapter
+    import glob
+    alerts = []
+    for f in sorted(glob.glob(f'chapters/ch{num}_ex*.py'), key=lambda f: int(re.findall(r'ex(\d+)', f)[0])):
+        sp = importlib.util.spec_from_file_location('e', f); e = importlib.util.module_from_spec(sp); sp.loader.exec_module(e)
+        for q in e.Q:
+            if q.get('flag'):
+                alerts.append(f'<div class="al">{FLAG}<div><b>{e.CH["exercise"]}, {q.get("label", "Q " + str(q["n"]))}</b> · {q["flag"]}</div></div>')
+    al = ''.join(alerts) or '<div class="al">None in this chapter.</div>'
+    return ('<div class="ch">' + summ_band('The big ideas of the chapter on one page, the Watch Out! cautions on the next. Come back here whenever a question shows the eyes.')
+            + '<div class="sec" style="top:172pt"><div class="n">1</div><div class="t">Key ideas</div><div class="s">From the coursebook summary</div></div>'
+            + cards
+            + '<div class="sec" style="top:582pt"><div class="n">2</div><div class="t">Question Alerts</div><div class="s">Questions with wording to read carefully</div></div>'
+            + f'<div class="salerts" style="top:610pt">{al}</div></div>')
+def summary2():
+    cs = ''
+    for i, (cid, txt, ex, where) in enumerate(M.CAUTIONS):
+        wh = '; '.join(f'{k} Q ' + ', '.join(str(v).replace('Q ', '') for v in vs) for k, vs in where.items())
+        cs += (f'<div class="scau"><div class="cid">{EYES.replace("12", "15")}<span>{cid}</span></div><div><div class="ct">{txt}</div>'
+               f'<div class="ce">{ex}</div><div class="cw">Exercise {wh}</div></div></div>')
+    return ('<div class="ch"><div class="sec" style="top:80pt"><div class="n">3</div><div class="t">Watch Out! cautions</div>'
+            '<div class="s">A question with the eyes and a number, e.g. C2, points here.</div></div>'
+            f'<div class="scaus">{cs}</div></div>')
+
 for spec in M.PAGES:
     kind = spec[0]
-    body = {'opener1': opener1, 'opener2': opener2, 'notes': notes}.get(kind)
+    body = {'opener1': opener1, 'opener2': opener2, 'notes': notes, 'summary1': summary1, 'summary2': summary2}.get(kind)
     html = body() if body else (qpage(spec) if kind == 'questions' else suppage(spec))
     frame(p)
     open(f'overlays/p{p:02d}.html', 'w').write(f'<!-- Chapter {num} page (generated by _class/chapter_gen.py from {sys.argv[1]}) -->\n{html}\n<div class="ov">{footer_num(p)}<div class="hdr2">{CH["subject"]}</div></div>\n')

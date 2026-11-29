@@ -1,0 +1,215 @@
+"""Pages 6 and 7: "The Thinking Coach: From Answers to Thinking" (approved review v3, 29 Nov 2026), drawn as
+infographics with very little text. Called from adapt_front.py; returns the overlay HTML for each page
+(the page SVG is a plain frame with the running header and footer)."""
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from glyphs_svg import MAP, IN, R, TO
+
+NAVY, OCEAN, TURQ, MINT, GREY, RED = '#1e436d', '#007fa3', '#00cfb4', '#d6f7f3', '#8a99a8', '#e0453a'
+
+# ---------- simple line icons (24 x 24 grid) ----------
+def ic(body, size=22, color=NAVY, sw=1.8):
+    return (f'<svg viewBox="0 0 24 24" width="{size}pt" height="{size}pt" fill="none" stroke="{color}" stroke-width="{sw}" '
+            f'stroke-linecap="round" stroke-linejoin="round" style="display:block">{body}</svg>')
+I = {
+ 'question': '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7"/><circle cx="12" cy="16.8" r=".6" fill="currentColor"/>',
+ 'formula':  '<path d="M5 18c2 0 2-2 2.6-6S9 6 11 6"/><path d="M5 11h6"/><path d="M14 10l5 6M19 10l-5 6"/>',
+ 'pencil':   '<path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/>',
+ 'book':     '<path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1z"/><path d="M12 6v14"/>',
+ 'search':   '<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/>',
+ 'signpost': '<path d="M12 3v18"/><path d="M5 6h10l3 2.5-3 2.5H5z"/><path d="M19 13H9l-3 2.5L9 18h10z"/>',
+ 'check':    '<circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/>',
+ 'play':     '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z" fill="currentColor"/>',
+ 'bulb':     '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2v.6h5v-.6c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/>',
+ 'bars':     '<path d="M4 20h16"/><rect x="5" y="11" width="3" height="7"/><rect x="10.5" y="6" width="3" height="12"/><rect x="16" y="13" width="3" height="5"/>',
+ 'chat2':    '<path d="M3 5h12v8H8l-3 3v-3H3z"/><path d="M15 9h6v8h-2v3l-3-3h-5v-2"/>',
+ 'steps':    '<path d="M4 19h4v-4h4v-4h4V7h4"/><path d="M17 4l3 3-3 3"/>',
+ 'eyes':     '<ellipse cx="7.5" cy="12" rx="4.5" ry="5"/><ellipse cx="16.5" cy="12" rx="4.5" ry="5"/><circle cx="8.5" cy="13" r="1.6" fill="currentColor"/><circle cx="17.5" cy="13" r="1.6" fill="currentColor"/>',
+ 'target':   '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/>',
+ 'flag':     '<path d="M5 21V4"/><path d="M5 4h12l-2.5 4L17 12H5" fill="currentColor"/>',
+ 'qr':       '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M20 14v.01M14 20h.01M17 20h4v-3"/>',
+ 'phone':    '<rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/>',
+ 'moon':     '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>',
+ 'send':     '<path d="M4 12l16-8-6 16-2.5-6.5z"/>',
+ 'repeat':   '<path d="M4 9a8 8 0 0 1 14-3l2 2"/><path d="M20 4v4h-4"/><path d="M20 15a8 8 0 0 1-14 3l-2-2"/><path d="M4 20v-4h4"/>',
+ 'hand':     '<path d="M7 11V5.5a1.5 1.5 0 0 1 3 0V11M10 10V4a1.5 1.5 0 0 1 3 0v6M13 10V5a1.5 1.5 0 0 1 3 0v6M16 11V8a1.5 1.5 0 0 1 3 0v6a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-3l-2.5-4a1.5 1.5 0 0 1 2.5-1.6L7 14"/>',
+ 'speech':   '<path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',
+ 'star':     '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',
+ 'people':   '<circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.5 2.2-6 5-6s5 2.5 5 6"/><path d="M14 20c0-2.8 1.3-5 3-5s4 1.6 4 5"/>',
+}
+def icon(name, size=22, color=NAVY, sw=1.8): return ic(I[name], size, color, sw)
+
+def badge(n):
+    return (f'<div style="flex:none;width:20pt;height:20pt;border-radius:50%;background:{NAVY};color:#fff;font-weight:700;font-size:10.5pt;'
+            f'display:flex;align-items:center;justify-content:center">{n}</div>')
+def section(n, title, sub=''):
+    s = f'<div style="font-size:8.6pt;color:{OCEAN};margin-top:1pt">{sub}</div>' if sub else ''
+    return (f'<div style="display:flex;gap:8pt;align-items:center"><div>{badge(n)}</div>'
+            f'<div><div style="font-size:13pt;font-weight:700;line-height:15pt">{title}</div>{s}</div></div>')
+ARROW = f'<svg viewBox="0 0 24 12" width="16pt" height="8pt" style="flex:none"><path d="M1 6h19M15 1l6 5-6 5" fill="none" stroke="{OCEAN}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+GARROW = ARROW.replace(OCEAN, '#b8c3cc')
+def qr_placeholder(w, label):
+    return (f'<div style="width:{w}pt;height:{w}pt;border:1pt dashed {OCEAN};border-radius:5pt;background:#fff;display:flex;flex-direction:column;'
+            f'align-items:center;justify-content:center;gap:3pt;font-size:6.6pt;font-weight:700;line-height:8pt;color:{OCEAN};text-align:center">'
+            f'{icon("play", 16, OCEAN)}<span>{label}<br>coming soon</span></div>')
+
+STYLE = f'''<style>
+.tc{{position:absolute;left:48.4pt;width:516.6pt;font-family:Poppins;color:{NAVY}}}
+.tc b{{font-weight:700}}
+.tc .chip{{display:flex;align-items:center;gap:5pt;border-radius:14pt;padding:5pt 10pt 5pt 7pt;font-size:8.8pt;white-space:nowrap}}
+.tc .node{{display:flex;flex-direction:column;align-items:center;width:84pt;text-align:center}}
+.tc .node .c{{width:46pt;height:46pt;border-radius:50%;background:#fff;border:1.6pt solid {TURQ};display:flex;align-items:center;justify-content:center}}
+.tc .node .t{{font-size:9.8pt;font-weight:700;margin-top:5pt;line-height:12pt}}
+.tc .node .s{{font-size:7.8pt;color:{OCEAN};line-height:10pt}}
+.tc .part{{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:5pt;background:#fff;border:1pt solid #cfe3ea;border-radius:8pt;padding:10pt 8pt 9pt;box-sizing:border-box}}
+.tc .part .num{{position:absolute;left:-6pt;top:-6pt;width:15pt;height:15pt;border-radius:50%;background:{TURQ};color:{NAVY};font-size:8pt;font-weight:700;display:flex;align-items:center;justify-content:center}}
+.tc .part .ib{{flex:none;width:34pt;height:34pt;border-radius:7pt;background:{MINT};display:flex;align-items:center;justify-content:center}}
+.tc .part .t{{font-size:9.2pt;font-weight:700;line-height:11pt}}
+.tc .part .s{{font-size:7.8pt;line-height:9.8pt;color:#3d5b7c;margin-top:1.5pt}}
+.tc .step{{display:flex;flex-direction:column;align-items:center;text-align:center;width:132pt}}
+.tc .step .c{{width:54pt;height:54pt;border-radius:14pt;background:{MINT};display:flex;align-items:center;justify-content:center;overflow:hidden}}
+.tc .step .t{{font-size:9.6pt;font-weight:700;margin-top:5pt;line-height:12pt}}
+.tc .step .s{{font-size:7.8pt;color:#3d5b7c;line-height:10pt;margin-top:1pt}}
+</style>'''
+
+# ======================= page 6 =======================
+def page6():
+    o = [STYLE]
+    # title + Introduction Demo QR
+    o.append(f'''<div class="tc" style="top:78pt;height:96pt">
+  <div style="font-size:24pt;font-weight:700;line-height:28pt">The Thinking Coach:</div>
+  <div style="font-size:24pt;font-weight:700;line-height:28pt;color:{OCEAN}">From Answers to Thinking</div>
+  <div style="font-size:9.4pt;margin-top:6pt;width:380pt;line-height:13pt">How this ThinkBook turns <b>“What is the answer?”</b> into <b>“How do I think it through?”</b></div>
+  <div style="position:absolute;right:0;top:-4pt;width:112pt;display:flex;flex-direction:column;align-items:center;border:1.4pt solid {OCEAN};border-radius:9pt;padding:7pt 0 6pt;background:#fff">
+    {qr_placeholder(64, "Introduction Demo")}
+    <div style="font-size:6.4pt;font-weight:700;line-height:8pt;text-align:center;margin-top:4pt">Scan to see how<br>this ThinkBook works</div>
+  </div>
+</div>''')
+    # 1. why thinking matters
+    from_chips = ''.join(
+        (GARROW if i else '') + f'<div class="chip" style="background:#eef1f4;color:#5b6b7b">{icon(n, 17, "#7a8a99")}{t}</div>'
+        for i, (n, t) in enumerate([('question', 'See a question'), ('formula', 'Remember a formula'), ('pencil', 'Solve it')]))
+    nodes = ''.join(
+        (f'<div style="height:46pt;display:flex;align-items:center">{ARROW}</div>' if i else '') +
+        f'<div class="node"><div class="c">{icon(n, 24, NAVY)}</div><div class="t">{t}</div><div class="s">{s}</div></div>'
+        for i, (n, t, s) in enumerate([('book', 'Understand', 'the question'), ('search', 'Identify', 'the concept'),
+                                       ('signpost', 'Decide', 'the method'), ('pencil', 'Solve', 'step by step'),
+                                       ('check', 'Verify', 'the answer')]))
+    o.append(f'''<div class="tc" style="top:192pt">
+  {section(1, "Why thinking matters in Additional Mathematics", "Not just formulas: understand, choose a method, check.")}
+  <div style="display:flex;align-items:center;gap:8pt;margin-top:12pt;padding:9pt 12pt;border-radius:10pt;background:#f6f8fa">
+    <div style="font-size:7.2pt;font-weight:700;letter-spacing:.12em;color:#7a8a99;width:40pt">FROM</div>{from_chips}
+  </div>
+  <div style="margin-top:9pt;padding:10pt 6pt 12pt;border-radius:12pt;background:{MINT};border:1.2pt solid {TURQ}">
+    <div style="font-size:7.2pt;font-weight:700;letter-spacing:.12em;color:{OCEAN};text-align:center;margin-bottom:6pt">THE THINKING SHIFT</div>
+    <div style="display:flex;justify-content:center;align-items:flex-start;gap:1pt">{nodes}</div>
+  </div>
+  <div style="display:flex;align-items:center;gap:8pt;margin-top:11pt;font-size:9.4pt">{icon("target", 19, OCEAN)}
+    <div><b>The goal:</b> know <b>how</b> and <b>why</b> a solution works, and become an independent mathematical thinker.</div></div>
+</div>''')
+    # 2. how to use: the seven parts of every exercise
+    parts = [('play', 'Atul Sir’s Guided Lecture', 'An overview of the exercise'),
+             ('bulb', 'What You Need to Know', 'The basics to revise first'),
+             ('bars', 'Concepts This Exercise Tests', 'The key ideas in the questions'),
+             ('chat2', 'Dyna’s Thinking Skills', 'Two skill prompts for every question'),
+             ('steps', 'My Starting Routine', 'One way to get going, every time'),
+             ('eyes', 'Watch Out!', 'Common traps, linked to the Chapter Summary'),
+             ('target', 'Try One First, with Dyna', 'Attempt it, then grow your thinking')]
+    def tile(i, n, t, s, w):
+        return (f'<div class="part" style="width:{w}pt"><div class="num">{i}</div><div class="ib">{icon(n, 21, NAVY)}</div>'
+                f'<div><div class="t">{t}</div><div class="s">{s}</div></div></div>')
+    row1 = ''.join(tile(i + 1, *p, 123) for i, p in enumerate(parts[:4]))
+    row2 = ''.join(tile(i + 5, *p, 165) for i, p in enumerate(parts[4:]))
+    o.append(f'''<div class="tc" style="top:446pt">
+  {section(2, "How to use this ThinkBook", "Every exercise follows the same seven parts.")}
+  <div style="display:flex;justify-content:space-between;align-items:stretch;margin-top:16pt">{row1}</div>
+  <div style="display:flex;justify-content:space-between;align-items:stretch;margin-top:14pt">{row2}</div>
+</div>''')
+    # symbol legend
+    o.append(f'''<div class="tc" style="top:708pt">
+  <div style="font-size:7.2pt;font-weight:700;letter-spacing:.12em;color:{OCEAN};margin-bottom:6pt">TWO SYMBOLS TO LOOK FOR</div>
+  <div style="display:flex;gap:10pt">
+    <div style="flex:1;display:flex;gap:9pt;align-items:center;padding:9pt 11pt;border-radius:10pt;background:{MINT}">
+      <div style="flex:none;width:36pt;height:36pt;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center">{icon("eyes", 24, NAVY)}</div>
+      <div><div style="font-size:9.4pt;font-weight:700">Watch Out!</div><div style="font-size:7.8pt;line-height:10pt">The eyes point to a caution in the <b>Chapter Summary</b> at the start of the chapter.</div></div></div>
+    <div style="flex:1;display:flex;gap:9pt;align-items:center;padding:9pt 11pt;border-radius:10pt;background:#fdecea">
+      <div style="flex:none;width:36pt;height:36pt;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center">{icon("flag", 22, RED)}</div>
+      <div><div style="font-size:9.4pt;font-weight:700;color:#b3261e">Red Flag: Question Alert</div><div style="font-size:7.8pt;line-height:10pt">The wording may be unclear. Read the note before you start.</div></div></div>
+  </div>
+</div>''')
+    return '\n'.join(o)
+
+# ======================= page 7 =======================
+def page7(dyna_img):
+    X = '<i>x</i>'
+    o = [STYLE]
+    steps = [('qr', 'Scan the Dyna QR', 'Questions page, practice pages or back cover', None),
+             ('phone', 'Tap AI Tutoring', 'Find your question by exercise or Q-ID', None),
+             (None, 'Pick a Thinking Question', 'Dyna guides you to the last step; you finish it', dyna_img)]
+    st = ''.join((f'<div style="height:54pt;display:flex;align-items:center">{ARROW}</div>' if i else '') +
+                 f'<div class="step"><div class="c">' + (f'<img src="{img}" style="width:54pt;height:54pt;object-fit:cover">' if img else icon(n, 28, NAVY)) +
+                 f'</div><div class="t">{t}</div><div class="s">{s}</div></div>'
+                 for i, (n, t, s, img) in enumerate(steps))
+    skills = ''.join(f'<img src="assets/icons/icon_{k}.png" style="width:17pt;height:17pt;border-radius:4pt;background:#fff">'
+                     for k in ('bridge', 'starter', 'slicer', 'echo', 'vault', 'roots', 'translator'))
+    o.append(f'''<div class="tc" style="top:78pt">
+  {section(3, "24/7 online Thinking Coach", "Stuck, even late in the evening? Dyna is there.")}
+  <div style="display:flex;justify-content:center;align-items:flex-start;gap:6pt;margin-top:16pt">{st}</div>
+  <div style="margin:18pt auto 0;width:440pt;border:1.2pt solid #cfe3ea;border-radius:12pt;background:#f6fbfc;padding:13pt 16pt;box-sizing:border-box">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <div style="font-size:7pt;font-weight:700;letter-spacing:.08em;color:{OCEAN}">CHAPTER 1 · FUNCTIONS · EXERCISE 1.1</div>
+      <div style="display:flex;align-items:center;gap:4pt;font-size:7pt;font-weight:700;color:{OCEAN}">{icon("moon", 12, OCEAN)}24 × 7</div>
+    </div>
+    <div style="font-size:9.6pt;margin-top:5pt">Is the mapping <b>{X} {MAP} {X}<sup>3</sup>, {X} {IN} {R}</b> one-one, many-one or one-many?</div>
+    <div style="display:flex;align-items:center;gap:10pt;margin-top:8pt">
+      <div style="background:{NAVY};color:#fff;font-size:8pt;font-weight:700;border-radius:12pt;padding:4pt 12pt;letter-spacing:.06em">AI TUTORING</div>
+      <div style="font-size:7.2pt;color:{OCEAN}">Choose a hint:</div><div style="display:flex;gap:4pt">{skills}</div>
+    </div>
+  </div>
+</div>''')
+    # 4. gap analysis: a four-step cycle + a sample report
+    cyc = [('send', '1 · Attempt', 'Submit your online practice', 0, 0),
+           ('search', '2 · Identify gaps', 'Right, wrong and skipped questions', 1, 0),
+           ('chat2', '3 · Get guidance', 'Focused help from Dyna', 1, 1),
+           ('repeat', '4 · Practise again', 'Matched remedial questions', 0, 1)]
+    cells = ''.join(
+        f'<div style="position:absolute;left:{6 + 150 * cx}pt;top:{10 + 82 * cy}pt;width:128pt;display:flex;gap:7pt;align-items:center">'
+        f'<div style="flex:none;width:34pt;height:34pt;border-radius:50%;background:#fff;border:1.6pt solid {TURQ};display:flex;align-items:center;justify-content:center">{icon(n, 17, NAVY)}</div>'
+        f'<div><div style="font-size:8.6pt;font-weight:700;line-height:10.5pt">{t}</div><div style="font-size:7.2pt;line-height:9pt;color:#3d5b7c">{s}</div></div></div>'
+        for n, t, s, cx, cy in cyc)
+    ring = (f'<svg style="position:absolute;left:96pt;top:30pt" width="110pt" height="92pt" viewBox="0 0 110 92">'
+            f'<path d="M30 18 A44 36 0 0 1 80 18" fill="none" stroke="{OCEAN}" stroke-width="1.6" stroke-dasharray="3 3"/><path d="M76 13l5 5-6 3" fill="none" stroke="{OCEAN}" stroke-width="1.6"/>'
+            f'<path d="M80 74 A44 36 0 0 1 30 74" fill="none" stroke="{OCEAN}" stroke-width="1.6" stroke-dasharray="3 3"/><path d="M34 79l-5-5 6-3" fill="none" stroke="{OCEAN}" stroke-width="1.6"/>'
+            f'<text x="55" y="43" text-anchor="middle" font-family="Poppins" font-size="8.5" font-weight="700" fill="{NAVY}">Find gaps.</text>'
+            f'<text x="55" y="55" text-anchor="middle" font-family="Poppins" font-size="8.5" font-weight="700" fill="{OCEAN}">Improve.</text></svg>')
+    bars = [('Correct', 7, TURQ), ('Incorrect', 2, '#f3a29a'), ('Unattempted', 1, '#c9d3dc')]
+    chart = ''.join(f'<div style="display:flex;align-items:center;gap:6pt;margin-top:4pt"><div style="width:52pt;font-size:7.2pt">{l}</div>'
+                    f'<div style="height:9pt;width:{v * 11}pt;background:{c};border-radius:3pt"></div><div style="font-size:7.2pt;font-weight:700">{v}</div></div>'
+                    for l, v, c in bars)
+    o.append(f'''<div class="tc" style="top:356pt">
+  {section(4, "Gap Analysis", "Dyna’s report goes beyond a score.")}
+  <div style="display:flex;gap:14pt;margin-top:12pt">
+    <div style="position:relative;width:300pt;height:156pt;border-radius:12pt;background:{MINT}">{ring}{cells}</div>
+    <div style="flex:1;border:1.2pt solid #cfe3ea;border-radius:12pt;padding:9pt 11pt;background:#fff">
+      <div style="display:flex;align-items:center;gap:5pt;font-size:8.4pt;font-weight:700">{icon("bars", 15, OCEAN)}My Dyna report</div>
+      {chart}
+      <div style="font-size:7.2pt;color:{OCEAN};font-weight:700;margin-top:8pt">CONCEPTS FOR IMPROVEMENT</div>
+      <div style="display:inline-block;margin-top:3pt;background:#fdecea;color:#b3261e;font-size:7.6pt;font-weight:700;border-radius:10pt;padding:2pt 8pt">Composite functions</div>
+      <div style="font-size:7.2pt;color:#3d5b7c;margin-top:5pt;line-height:9pt">+ focused guidance and remedial questions</div>
+    </div>
+  </div>
+</div>''')
+    # note for parents and teachers
+    tips = [('hand', 'Let them try each question alone first'), ('speech', 'Ask them to explain their approach'),
+            ('chat2', 'Use the Thinking Questions when they are stuck'), ('repeat', 'Learn from mistakes; check the reasoning'),
+            ('star', 'Praise clear thinking and effort, not only answers')]
+    tl = ''.join(f'<div style="display:flex;gap:7pt;align-items:center;width:200pt">{icon(n, 16, TURQ)}<div style="font-size:8.8pt;line-height:11pt">{t}</div></div>'
+                 for n, t in tips)
+    o.append(f'''<div class="tc" style="top:584pt">
+  <div style="border-radius:12pt;background:{NAVY};color:#fff;padding:15pt 18pt">
+    <div style="display:flex;align-items:center;gap:8pt">{icon("people", 20, TURQ)}<div style="font-size:7.6pt;font-weight:700;letter-spacing:.12em;color:{TURQ}">A NOTE FOR PARENTS AND TEACHERS</div></div>
+    <div style="display:flex;flex-wrap:wrap;gap:10pt 24pt;margin-top:11pt">{tl}</div>
+    <div style="margin-top:10pt;padding-top:8pt;border-top:.8pt solid #3d6590;font-size:9pt"><b style="color:{TURQ}">The guiding principle:</b> help students become independent thinkers, not answer-seekers.</div>
+  </div>
+</div>''')
+    return '\n'.join(o)

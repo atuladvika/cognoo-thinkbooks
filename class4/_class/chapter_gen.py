@@ -259,7 +259,7 @@ def suppage(spec):
                   f'<div class="l">Questions I tried <span class="dash" style="width:34pt"></span> /{len(M.SUPP)}</div>'
                   f'<div class="l">Questions I got right online <span class="dash" style="width:34pt"></span> /{len(M.SUPP)}</div>'
                   f'<div class="l">The thinking skill that helped me most <span class="dash" style="width:222pt"></span></div>'
-                  f'<div class="qrcard" style="position:absolute;right:12pt;top:10pt;width:88pt;height:100pt;padding-top:9pt;border-color:#00cfb4">{qr(CH["dyna_qr"],66)}'
+                  f'<div class="qrcard" style="position:absolute;right:12pt;top:8pt;width:88pt;height:100pt;padding-top:9pt;border-color:#00cfb4">{qr(CH["dyna_qr"],66)}'
                   f'<div class="cap" style="margin-top:4pt">Scan to get help from Dyna<br>Thinking Coach</div></div></div>')
     o.append(flowbox(top, inner))
     return '<div class="ch">' + ''.join(o) + '</div>'

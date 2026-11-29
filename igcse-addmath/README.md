@@ -1,6 +1,6 @@
 # Cognoo ThinkBook Guide: Cambridge IGCSE & O Level Additional Mathematics (source)
 
-Build: `python3 build_chapter.py chapters/ch1_ex1.py chapters/ch1_ex2.py chapters/ch1_ex3.py chapters/ch1_ex4.py` then `python3 make.py <output.pdf>`
+Build: `python3 build_chapter.py chapters/ch1_summary.py chapters/ch1_ex1.py chapters/ch1_ex2.py chapters/ch1_ex3.py chapters/ch1_ex4.py` then `python3 make.py <output.pdf>`
 and `python3 _class/check_flow.py` (every page must show `over: 0`).
 
 ## Structure: one unit per exercise
@@ -28,7 +28,7 @@ so the contents page and the end-page numbers stay right.
 
 Full rebuild:
 ```
-python3 build_chapter.py chapters/ch1_ex1.py chapters/ch1_ex2.py chapters/ch1_ex3.py chapters/ch1_ex4.py chapters/ch1_ex5.py chapters/ch1_ex6.py chapters/ch1_ex7.py
-python3 _class/adapt_front.py ../class5 72
+python3 build_chapter.py chapters/ch1_summary.py chapters/ch1_ex1.py chapters/ch1_ex2.py chapters/ch1_ex3.py chapters/ch1_ex4.py chapters/ch1_ex5.py chapters/ch1_ex6.py chapters/ch1_ex7.py
+python3 _class/adapt_front.py ../class5 74
 python3 make.py ../print/<name>.pdf
 ```

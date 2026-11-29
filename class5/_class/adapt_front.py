@@ -170,7 +170,7 @@ for p in ['p06', 'p07', 'p08', 'p09']:
     body = []
     for top, h in zip(BOX[p], BOXH[p]):
         ex = C['tryit'][k]; k += 1
-        body.append(f'<div class="abs tryit" style="left:290.52pt;top:{top+4.3:.2f}pt;width:258pt;height:{h-6:.1f}pt">'
+        body.append(f'<div class="abs tryit" style="left:278.25pt;top:{top:.2f}pt;width:280.75pt;min-height:{h:.1f}pt;box-sizing:border-box;padding:4.3pt 10.48pt 6pt 8.52pt;background:#d6f7f3;border-left:3.75pt solid #007fa3;border-radius:0 4.5pt 4.5pt 0">'   # the box grows with long examples (covers the fixed SVG box)
                     f'<div class="lab">TRY IT · CHAPTER {ex["ch"]}, QUESTION {ex["q"]}</div>'
                     f'<p>{ex["text"]}</p><p class="th"><b>Think:</b> {ex["think"]}</p></div>')
     ov(p, '<style>.tryit{font-family:Poppins;color:#1e436d}.tryit .lab{font-size:6.99pt;font-weight:700;color:#007fa3;line-height:12pt;letter-spacing:.02em}'

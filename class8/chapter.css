@@ -100,7 +100,7 @@ table.watch td:first-child{font-weight:700;white-space:nowrap}
 .mono{font-family:'DejaVu Sans Mono'}
 /* supplementary */
 .goonline{position:absolute;left:49.2pt;top:144.7pt;width:514.5pt;height:69.8pt;border:1.5pt solid #00cfb4;border-radius:9pt;background:#d6f7f3;box-sizing:border-box}
-.howdid{border:1.5pt solid #007fa3;border-radius:10pt;padding:10pt 14pt;position:relative}
+.howdid{border:1.5pt solid #007fa3;border-radius:10pt;padding:10pt 14pt;position:relative;min-height:119pt}   /* holds the QR card (top 8pt, 100pt tall) with an 8pt margin above and below */
 .howdid .h{font-size:11.2pt;font-weight:700;color:#007fa3;margin-bottom:6pt}
 .howdid .l{font-size:8.2pt;line-height:18.5pt}
 .howdid .dash{display:inline-block;border-bottom:.75pt dashed #1e436d;height:9pt;vertical-align:-1pt}

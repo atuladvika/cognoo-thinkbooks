@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 645" width="2910" height="1935">
+  <defs>
+    <linearGradient id="hood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2d6196"/><stop offset="1" stop-color="#1e436d"/>
+    </linearGradient>
+    <linearGradient id="sleeveL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1b3d63"/><stop offset=".55" stop-color="#2d6196"/><stop offset="1" stop-color="#28578a"/>
+    </linearGradient>
+    <linearGradient id="sleeveR" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#1b3d63"/><stop offset=".55" stop-color="#2d6196"/><stop offset="1" stop-color="#28578a"/>
+    </linearGradient>
+    <radialGradient id="face" cx=".45" cy=".40" r=".7">
+      <stop offset="0" stop-color="#f7d3b4"/><stop offset=".7" stop-color="#efbf9a"/><stop offset="1" stop-color="#dea27a"/>
+    </radialGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6a432d"/><stop offset=".6" stop-color="#4a2e1f"/><stop offset="1" stop-color="#33200f"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+  <!-- torso: hoodie, tapering to the desk -->
+  <path d="M356 402 C384 389 414 385 440 385 C468 385 498 389 524 402 C534 430 530 468 526 507 L354 507 C350 468 346 430 356 402 Z" fill="url(#hood)" stroke="#16365a" stroke-width="2"/>
+  <!-- hood folded behind the neck -->
+  <path d="M396 393 C408 376 472 376 486 393 C472 407 410 407 396 393 Z" fill="#183a60" stroke="#132f4f" stroke-width="2"/>
+  <!-- neck -->
+  <path d="M424 350 L458 350 L460 391 C448 398 434 398 422 391 Z" fill="#dda07a"/>
+  <path d="M424 372 C436 380 450 380 459 372" stroke="#c98d66" stroke-width="2" fill="none" opacity=".7"/>
+  <!-- drawstrings -->
+  <path d="M428 400 L425 444" stroke="#00cfb4" stroke-width="3.2"/>
+  <path d="M454 400 L457 444" stroke="#00cfb4" stroke-width="3.2"/>
+  <rect x="421.5" y="443" width="7" height="9" rx="2" fill="#00cfb4"/><rect x="453.5" y="443" width="7" height="9" rx="2" fill="#00cfb4"/>
+  <!-- front pocket -->
+  <path d="M394 507 L400 474 C426 466 456 466 482 474 L488 507" stroke="#16365a" stroke-width="2.4" fill="none"/>
+
+  <!-- left arm: upper arm down the side, forearm across the desk -->
+  <path d="M362 404 C336 412 316 440 312 470 C310 490 324 504 350 506 L398 506 C410 506 414 488 402 484 L360 476 C362 456 368 440 374 428 Z" fill="url(#sleeveL)" stroke="#16365a" stroke-width="2"/>
+  <path d="M388 480 L384 506" stroke="#00cfb4" stroke-width="5"/>
+  <!-- left hand resting on the notebook -->
+  <path d="M396 486 C410 480 426 484 430 494 C432 503 420 508 404 507 C394 506 390 494 396 486 Z" fill="#efbf9a" stroke="#c98d66" stroke-width="1.6"/>
+
+  <!-- right arm: writing -->
+  <path d="M518 404 C544 412 562 440 566 470 C568 490 554 504 530 506 L486 506 C474 506 470 488 482 484 L520 476 C518 456 512 440 506 428 Z" fill="url(#sleeveR)" stroke="#16365a" stroke-width="2"/>
+  <path d="M494 480 L498 506" stroke="#00cfb4" stroke-width="5"/>
+  <!-- pen -->
+  <path d="M452 506 L478 462" stroke="#1e2b3a" stroke-width="4.6"/>
+  <path d="M452 506 L455 500" stroke="#8a99a8" stroke-width="4.6"/>
+  <!-- right hand holding the pen -->
+  <path d="M458 488 C468 478 486 480 490 492 C492 502 480 508 466 506 C456 505 452 496 458 488 Z" fill="#efbf9a" stroke="#c98d66" stroke-width="1.6"/>
+  <path d="M462 492 C468 488 476 488 482 491" stroke="#c98d66" stroke-width="1.5" fill="none"/>
+
+  <!-- ears -->
+  <path d="M403 306 C392 304 390 324 398 330 C402 333 405 330 405 326 Z" fill="#e3a982" stroke="#c98d66" stroke-width="1.5"/>
+  <path d="M479 306 C490 304 492 324 484 330 C480 333 477 330 477 326 Z" fill="#e3a982" stroke="#c98d66" stroke-width="1.5"/>
+  <!-- face: longer face, slimmer jaw -->
+  <path d="M403 296 C403 266 420 252 441 252 C462 252 479 266 479 296 C479 324 474 342 461 354 C451 362 431 362 421 354 C408 342 403 324 403 296 Z" fill="url(#face)" stroke="#c98d66" stroke-width="1.6"/>
+  <!-- hair: short, textured, fringe swept to one side -->
+  <path d="M399 310 C390 284 396 254 418 240 C436 229 464 230 480 242 C494 254 494 280 484 302 C482 288 478 280 472 274
+           C468 282 456 286 446 284 C450 280 451 276 450 272 C440 282 424 286 410 286 C406 292 403 300 402 312 Z"
+        fill="url(#hair)" stroke="#2e1c12" stroke-width="1.8"/>
+  <path d="M414 250 C424 238 440 234 452 236 C440 242 430 250 424 262 Z" fill="#8a5a3c" opacity=".75"/>
+  <path d="M458 238 C470 240 480 248 484 258 C474 252 466 250 458 250 Z" fill="#8a5a3c" opacity=".6"/>
+  <path d="M432 270 C440 262 452 258 462 260" stroke="#2e1c12" stroke-width="1.5" fill="none" opacity=".8"/>
+  <!-- eyebrows -->
+  <path d="M414 299 C421 295 429 295 435 298" stroke="#3a2418" stroke-width="3.2" fill="none"/>
+  <path d="M447 298 C453 295 461 295 468 299" stroke="#3a2418" stroke-width="3.2" fill="none"/>
+  <!-- eyes: lowered, looking at the notebook -->
+  <path d="M417 313 C422 309 429 309 434 313" stroke="#1e2b3a" stroke-width="2.8" fill="none"/>
+  <path d="M422 314 C423 318 428 318 429 314 Z" fill="#3b2a20"/>
+  <path d="M448 313 C453 309 460 309 465 313" stroke="#1e2b3a" stroke-width="2.8" fill="none"/>
+  <path d="M453 314 C454 318 459 318 460 314 Z" fill="#3b2a20"/>
+  <!-- nose -->
+  <path d="M441 318 C440 326 438 331 442 334 C444 335 446 334 447 333" stroke="#c98d66" stroke-width="2" fill="none"/>
+  <!-- mouth -->
+  <path d="M432 344 C438 349 446 349 452 344" stroke="#a5583f" stroke-width="2.4" fill="none"/>
+  <ellipse cx="419" cy="332" rx="7" ry="4" fill="#f0a98d" opacity=".4"/>
+  <ellipse cx="464" cy="332" rx="7" ry="4" fill="#f0a98d" opacity=".4"/>
+  </g>
+</svg>

@@ -100,6 +100,7 @@ Q = [
             ('Echo', f'Say it: “f{INV} is the mirror image of f in the line {y} = {x}.”')],
       turn='Mark and label the two points on the axes.'),
  dict(n=4, text=f'g({x}) = 2<sup>{x}</sup> for {XR}.<br>' + same_axes('g', word='intersect'), write=AXES,
+      flag=f'The inverse of 2<sup>{x}</sup> comes in a later chapter. Sketch g{INV} by reflecting g in {y} = {x}.',
       dyna=[('Roots', f'Ask why 2<sup>{x}</sup> never meets the {x}-axis. What does that mean for the reflected curve and the {y}-axis?'),
             ('Translator', f'Plot (−1, ½), (0, 1), (1, 2) and (2, 4) for g, then swap each pair for g{INV}.')],
       turn='Sketch both curves and label the axis points.'),

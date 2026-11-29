@@ -87,6 +87,9 @@ STYLE = ('<style>.fpara b{font-weight:700}.fpara i{font-style:italic}.fpara .oc{
 s = rd(1)
 s, _ = remove_where(s, lambda t: t['text'] in ('THINKBOOK COMPANION', 'Computational', 'Thinking', 'CLASS')
                     or (280 < t['y'] < 312 and t['size'] > 13))
+# adolescent boy for Additional Mathematics: the Class 5 painting with the boy redrawn (assets/cover_teen_boy.svg,
+# composited by _class/make_cover_teen.py)
+s = s.replace('assets/img_acc2f97ec319.jpg', 'assets/cover_hero_teen.jpg')
 wr(1, s)
 def cover(root):
     for e in find(root, lambda bb, e: e.get('fill') == MINT and 115 < bb[1] < 130 and bb[0] < 60):
@@ -107,7 +110,7 @@ body = [
     line(58.7, 138.7, 11.52, pill_text, 700, OCEAN, extra='letter-spacing:.15em;'),
     line(48.2, b1, size, T1, 700, NAVY),
     line(48.2, b2, size, T2, 700, OCEAN),
-    line(49.6, 289.5, 13.44, f'Your <b style="color:{OCEAN}">thinking guide</b>', 400, NAVY),
+    line(49.6, 289.5, 13.44, f'Your <b style="color:{OCEAN}">thinking companion</b>', 400, NAVY),
 ]
 ov(1, '\n'.join(body))
 for f in os.listdir('overlays'):
@@ -133,11 +136,13 @@ wr(3, s)
 def load(f):
     sp = importlib.util.spec_from_file_location('m', f); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m); return m
 from coursebook_toc import TOC
-exfiles = sorted((f'chapters/{f}' for f in os.listdir('chapters') if re.match(r'ch\d+_ex\d+\.py$', f)),
-                 key=lambda f: tuple(int(x) for x in re.findall(r'\d+', os.path.basename(f))))
+exfiles = sorted((f'chapters/{f}' for f in os.listdir('chapters') if re.match(r'ch\d+_(ex\d+|summary)\.py$', f)),
+                 key=lambda f: tuple(int(x) for x in re.findall(r'\d+', os.path.basename(f))))   # ch1_summary sorts before ch1_ex1
 built = {}; pg = FIRST
 for f in exfiles:
-    m = load(f); built[m.CH['exercise'].split()[-1]] = pg; pg += len(m.PAGES)
+    m = load(f)
+    key = f"{m.CH['num']}.S" if m.CH['exercise'] == 'Summary' else m.CH['exercise'].split()[-1]
+    built[key] = pg; pg += len(m.PAGES)
 def strip(t): return H.unescape(re.sub(r'<[^>]+>', '', t))
 def leader(x0, y0, x1):
     return (f'<div class="abs" style="left:{x0:.2f}pt;top:{y0:.2f}pt;width:{max(0, x1-x0):.2f}pt;height:.75pt;'
@@ -162,7 +167,7 @@ def chapter_block(c, title, exs):
         num = f'{c}.{i}'; lines = wrap(t, COLW - 34 - 40 - 8)
         rows.append((num, lines, built.get(num)))
     hgt = 34 + sum(EXP + WR * (len(l) - 1) for _, l, _ in rows) + 12
-    cpage = built.get(f'{c}.1')
+    cpage = built.get(f'{c}.S', built.get(f'{c}.1'))   # the chapter starts at its Chapter Summary
     def draw(x, y):
         o = []; navy = (c % 2 == 1); tab = '#1d426d' if navy else '#007ea2'; capc = TURQ if navy else MINT
         o.append(f'<div class="abs" style="left:{x:.2f}pt;top:{y:.2f}pt;width:36pt;height:26pt;border-radius:5pt;background:{tab}"></div>'
@@ -308,7 +313,7 @@ for n in (6, 7, 8, 9):
         body.append(line(286.1, 153.7, 9.3, ' example from your coursebook.', 400))
     for top, h in zip(BOX[n], BOXH[n]):
         lab, q, th = TRY[k]; k += 1
-        body.append(f'<div class="abs tryit" style="left:290.52pt;top:{top+4.3:.2f}pt;width:258pt;height:{h-6:.1f}pt">'
+        body.append(f'<div class="abs tryit" style="left:278.25pt;top:{top:.2f}pt;width:280.75pt;min-height:{h:.1f}pt;box-sizing:border-box;padding:4.3pt 10.48pt 6pt 8.52pt;background:#d6f7f3;border-left:3.75pt solid #007fa3;border-radius:0 4.5pt 4.5pt 0">'   # the box grows with long examples (covers the fixed SVG box)
                     f'<div class="lab">TRY IT · {lab}</div><p>{q}</p><p class="th"><b>Think:</b> {th}</p></div>')
     ov(n, header_fix(n) + '\n<style>.tryit{font-family:Poppins;color:#1e436d}.tryit .lab{font-size:6.99pt;font-weight:700;color:#007fa3;line-height:12pt;letter-spacing:.02em}'
           '.tryit p{font-size:8.59pt;line-height:12pt;margin:.95pt 0 0}.tryit p.th{margin-top:2.25pt}.tryit p.th b{color:#007fa3}</style>\n' + '\n'.join(body))
@@ -367,4 +372,12 @@ for n, (sv, ovs) in saved.items():
         open(f'overlays/p{n:02d}' + name[3:], 'w').write(body.replace('<div class="ov">', '<div class="ov">\n' + footer_num(n), 1))
 for n, (fs, body) in CONTENTS_EXTRA.items():
     wr(n, fs); ov(n, body)
+# ======================= pages 6-7: The Thinking Coach (review v3, infographics) =======================
+from coach_pages import page6, page7
+for n, body in ((6, page6()), (7, page7('assets/img_7f7e767a697f.png'))):
+    for f in glob.glob(f'overlays/p{n:02d}.html') + glob.glob(f'overlays/p{n:02d}_*.html'):
+        os.remove(f)
+    fs = open(f'_class/frame_{"even" if n % 2 == 0 else "odd"}.svg').read().replace('PFX_', f'tc{n}_')
+    fs, _ = remove_where(fs, lambda t: abs(t['y'] - 43.5) < 1)
+    wr(n, fs); ov(n, footer_num(n) + f'<div class="hdr2">{SUBJ}</div>\n' + body)
 print('front matter built; contents 3-5; notes', NOTES, 'inside back', IBC, 'back', BC)

@@ -112,6 +112,7 @@ Q = [
             ('Starter', 'Begin b by getting the square root on its own, then square both sides.')],
       turn='Solve b and check the answer in your f<sup>−1</sup>(x).'),
  dict(n=7, text=f'f({x}) = ({x} − 4)<sup>2</sup> + 5 for {x} &gt; 4',
+      flag=f'f(0) uses {x} = 0, which is outside the domain {x} &gt; 4. Work out f(0) from the formula, as the question asks.',
       parts=[('a', f'Find an expression for f{INV}({x}).', FI), ('b', f'Solve the equation f{INV}({x}) = f(0).', 'x =')], cols=1,
       dyna=[('Echo', f'Say b in words: “which {x} does f{INV} send to the same number as f(0)?”'),
             ('Slicer', 'Two steps: work out f(0) with the formula, then solve f<sup>−1</sup>(x) = that number.')],
