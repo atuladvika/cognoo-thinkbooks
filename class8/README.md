@@ -1,4 +1,4 @@
-# Class 8 CT ThinkBook, Chapter 1: source of record (v1)
+# Class 8 CT ThinkBook, Chapter 1: source of record (v3)
 
 Build (from this folder): `python3 make.py <absolute path of the output PDF>`
 Needs Python 3 with `playwright`, `pymupdf`, `fonttools`, `pillow`, and Chromium/Chrome.
@@ -14,9 +14,19 @@ Needs Python 3 with `playwright`, `pymupdf`, `fonttools`, `pillow`, and Chromium
 - `assets/`: images. `assets/ch1/` holds the Chapter 1 figures (from the Student Handbook and the supplementary scan); `assets/icons/` the 7 skill icons; `CGN0000xx.png` the QR Manager codes (Deep Navy).
 - `QR_Code_Map_Class8.csv`: which QR Manager code goes where.
 
-## Page structure (22 pages)
-- Card: p1 front cover, p2 copyright page, p21 inside back cover, p22 back cover.
-- Paper: p3–p20 (18 pages). Chapter 1: opener p10–11, questions p12–16, Thinking Spot p17, supplementary p18–20 (no Notes page needed).
+## Changes in v3 (30 Nov 2026): brought to the Class 3 v14 spec (same steps as Classes 4 to 7)
+- Pages 4-5 as infographics: `python3 _class/coach_c8.py .` (needs `../igcse-addmath/_class` for coach_pages.py; Class 8 words:
+  routine Read, Mark, Write, Check; page 5 mock = Chapter 1, Q 4 (56 × k) with Slicer and Vault; Concept to improve
+  "Squares and Cubes"). Page 4 carries the Introduction Demo QR CGN000032.
+- Opener Watch out! in the caution style, eyes badges under Q 2, 3, 4, 6, 8; Dyna's face on every Dyna Thinking Coach title.
+- Practice questions in the chapter-question style (`dyna` and `turn` in each SUPP entry; answers in the docstring only).
+  They take pages 18-21 (2, 3, 3, 2 + How did I do?), so a Notes page (p22) keeps the paper page count even: 24 pages now
+  (was 22). After `chapter_gen.py`, run `python3 _class/place_end.py 21`, then rename the id prefixes in p22 (p20_ to p22n_),
+  p23 (p21_ to p23c_) and p24 (p22_ to p24c_).
+
+## Page structure (24 pages)
+- Card: p1 front cover, p2 copyright page, p23 inside back cover, p24 back cover.
+- Paper: p3–p22 (20 pages). Chapter 1: opener p10–11, questions p12–16, Thinking Spot p17, supplementary p18–21 (v3), Notes p22.
 - Contents (p3) lists the 7 CT chapters only (Part 2 of the handbook, Artificial Intelligence, is not covered).
 - End matter templates: `pages/end_notes.svg`, `end_ibc.svg`, `end_back.svg` (+ `overlays/end_*.html`). After regenerating chapters run `python3 _class/place_end.py <last chapter page>`: it adds a Notes page if needed and places the two back covers.
 

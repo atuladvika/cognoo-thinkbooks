@@ -2,6 +2,7 @@
 Answers (TB): Q1 c, Q2 b, Q3 a, Q4 b, Q5 c, Q6 d, Q7 a, Q8 a, Q9 d, Q10 b, Thinking Spot b. Never printed.
 Supplementary: the 10 questions and Q-IDs of the Dynamind Chapter 1 assessment (A00011405), in its order;
 the same 10 as the TB list. Answers: 1 b, 2 b, 3 c, 4 d, 5 c, 6 c, 7 c, 8 c, 9 d, 10 b.
+v3 (30 Nov 2026): practice questions in the chapter style, each with two Dyna skills and YOUR TURN.
 Supplementary figures (Q1 circles, Q8 and Q10 grids) are retyped from the scan, which is low resolution."""
 
 CH = dict(
@@ -121,26 +122,46 @@ SPOT = dict(
 
 SUPP = [
  dict(n=1, qid='107520', text='Study the following numbers carefully and find the missing number (?).',
-      fig=[('s1', 190)], opts=['24', '26', '28', '22'], hint=['Slicer', 'Roots']),
+      fig=[('s1', 190)], opts=['24', '26', '28', '22'], dyna=[('Slicer', 'Take one circle at a time. Look at the four numbers around 14: 3, 4, 5 and 2.'),
+            ('Roots', 'Ask how those four numbers can make 14. Test the same rule on the circle with 18.')],
+      turn='Use the rule on 6, 8, 7 and 5.'),
  dict(n=2, qid='108617', text='Numbers given in four out of the five alternatives have some relationship. Choose the one which does not belong to the group.',
-      opts=['4', '8', '16', '9', '25'], hint=['Vault', 'Echo']),
- dict(n=3, qid='107438', text='Find the next number of the series:<br>−2, 4, 22, 58, 118, 208', opts=['118', '210', '334', '298'], hint=['Translator', 'Vault']),
- dict(n=4, qid='105552', text='Find the missing number:<br>√1296 ÷ ? = ? ÷ 2.25', opts=['6', '7', '8', '9'], hint=['Translator', 'Vault']),
- dict(n=5, qid='108361', text='If × means ÷, − means ×, ÷ means + and + means −, then<br>(3 − 15 ÷ 19) × 8 + 6 = ?', opts=['8', '4', '2', '−1'], hint=['Translator', 'Slicer']),
+      opts=['4', '8', '16', '9', '25'], dyna=[('Vault', 'Recall the square numbers: 1, 4, 9, 16, 25, 36, …'),
+            ('Echo', 'Say in your own words what four of the numbers have in common.')],
+      turn='Which number does not fit?'),
+ dict(n=3, qid='107438', text='Find the next number of the series:<br>−2, 4, 22, 58, 118, 208', opts=['118', '210', '334', '298'], dyna=[('Translator', 'Write each term under the cube of its place: 1, 8, 27, 64 … How far is each term from its cube?'),
+            ('Vault', 'Recall the cubes up to 7 × 7 × 7.')],
+      turn='Use the same rule for the 7th place.'),
+ dict(n=4, qid='105552', text='Find the missing number:<br>√1296 ÷ ? = ? ÷ 2.25', opts=['6', '7', '8', '9'], dyna=[('Translator', 'Call the missing number x. √1296 ÷ x = x ÷ 2.25 means x × x = √1296 × 2.25.'),
+            ('Vault', 'Recall which number times itself gives 1296. Try numbers ending in 4 or 6.')],
+      turn='Multiply, then find the number whose square it is.'),
+ dict(n=5, qid='108361', text='If × means ÷, − means ×, ÷ means + and + means −, then<br>(3 − 15 ÷ 19) × 8 + 6 = ?', opts=['8', '4', '2', '−1'], dyna=[('Translator', 'Rewrite the question with the real signs: − becomes ×, ÷ becomes +, × becomes ÷ and + becomes −.'),
+            ('Slicer', 'Work it out one step at a time: the bracket first, then divide, then subtract.')],
+      turn='Which option matches your answer?'),
  dict(n=6, qid='108614', text='Numbers given in four out of the five alternatives have some relationship. Choose the one which does not belong to the group.',
-      opts=['3 : 8', '6 : 35', '7 : 50', '1 : 0', '9 : 80'], hint=['Roots', 'Vault']),
- dict(n=7, qid='108276', text='Find the missing number:<br>2, 12, 36, 80, 150, ?', opts=['194', '210', '252', '258'], hint=['Slicer', 'Roots']),
+      opts=['3 : 8', '6 : 35', '7 : 50', '1 : 0', '9 : 80'], dyna=[('Roots', 'Ask how the second number comes from the first. Look at 3 : 8 and 9 : 80. What are 3 × 3 and 9 × 9?'),
+            ('Vault', 'Recall the squares 1, 9, 36, 49 and 81, and compare each pair with them.')],
+      turn='Which pair breaks the rule?'),
+ dict(n=7, qid='108276', text='Find the missing number:<br>2, 12, 36, 80, 150, ?', opts=['194', '210', '252', '258'], dyna=[('Slicer', 'Split each term into two parts. Is 12 = 8 + 4? Is 36 = 27 + 9?'),
+            ('Roots', 'Ask why: what are 8 and 4 for the 2nd place, and 27 and 9 for the 3rd place?')],
+      turn='Use the rule for the 6th place.'),
  dict(n=8, qid='107517', text='Study the following number grid carefully and find the missing number (?).',
-      fig=[('s8', 90)], opts=['729', '1331', '−729', '−343'], hint=['Roots', 'Echo']),
+      fig=[('s8', 90)], opts=['729', '1331', '−729', '−343'], dyna=[('Roots', 'Ask how 8 comes from 17 and 15 in the first row. Try their difference, then its cube.'),
+            ('Echo', 'Say the rule in your own words, and check it on the second row: 99 and 95 give 64.')],
+      turn='Use the rule on 36 and 45. Watch the order.'),
  dict(n=9, qid='107676', text='Four out of the five pairs of numbers have the same relationship. Find the odd-man out.',
-      opts=['4 : 63', '1 : 0', '5 : 124', '2 : 15', '3 : 26'], hint=['Translator', 'Roots']),
+      opts=['4 : 63', '1 : 0', '5 : 124', '2 : 15', '3 : 26'], dyna=[('Translator', 'Turn each pair into a calculation: is 63 close to 4 × 4 × 4? Is 124 close to 5 × 5 × 5?'),
+            ('Roots', 'Ask what rule fits most of the pairs. Test it on every pair.')],
+      turn='Which pair does not follow the rule?'),
  dict(n=10, qid='107515', text='Study the following number grid carefully and find the missing number (?).',
-      fig=[('s10', 90)], opts=['36', '9', '25', '64'], hint=['Slicer', 'Roots']),
+      fig=[('s10', 90)], opts=['36', '9', '25', '64'], dyna=[('Slicer', 'Take one column at a time: 17, 12 and 25 in the first column.'),
+            ('Roots', 'Ask how 25 comes from 17 and 12. Is it the square of something? Check the second column.')],
+      turn='Use the rule on 19 and 16.'),
 ]
 
 PAGES = [
     ('opener1',), ('opener2',),
     ('questions', [1], True, 'space'), ('questions', [2, 3, 4], False, 'space'), ('questions', [5, 6], False, 'space'),
     ('questions', [7, 8], False, 'space'), ('questions', [9, 10], False, 'space'), ('questions', ['spot'], False, 'spaceqr'),
-    ('supp', [1, 2, 3, 4], True), ('supp', [5, 6, 7], False, 'space'), ('supp', [8, 9, 10], False, 'howdid'),
+    ('supp', [1, 2], True, 'space'), ('supp', [3, 4, 5], False, 'space'), ('supp', [6, 7, 8], False, 'space'), ('supp', [9, 10], False, 'howdid+space'),
 ]

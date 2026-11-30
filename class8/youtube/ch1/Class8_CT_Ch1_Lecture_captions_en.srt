@@ -1,0 +1,603 @@
+1
+00:00:01,500 --> 00:00:03,260
+Hello, young thinkers!
+
+2
+00:00:03,460 --> 00:00:07,785
+Atul Sir, your Thinking Mentor, has guided this lesson.
+
+3
+00:00:08,185 --> 00:00:12,436
+Today: Chapter 1. A Square and a Cube.
+
+4
+00:00:12,786 --> 00:00:19,458
+Squares, cubes, number machines, and a box puzzle. Ready? Let's go!
+
+5
+00:00:20,708 --> 00:00:23,442
+First, four things you need to know.
+
+6
+00:00:23,792 --> 00:00:35,916
+One. Squares. One, four, nine, sixteen, twenty-five, and so on, up to one hundred, are one squared to ten squared.
+
+7
+00:00:36,216 --> 00:00:50,515
+Two. Cubes. One, eight, twenty-seven, sixty-four, one hundred and twenty-five, two hundred and sixteen. One and sixty-four are both squares and cubes.
+
+8
+00:00:50,815 --> 00:01:06,198
+Three. Prime factors. In a perfect cube, every prime comes in groups of three. Two hundred and sixteen is two times two times two, times three times three times three.
+
+9
+00:01:06,498 --> 00:01:14,610
+Four. The last digit of a square or a cube depends only on the last digit of the number.
+
+10
+00:01:15,060 --> 00:01:17,773
+In your ThinkBook, tick each one you know!
+
+11
+00:01:19,023 --> 00:01:22,485
+Use the same four steps for every question.
+
+12
+00:01:22,735 --> 00:01:26,469
+Read: what is given? Read every rule.
+
+13
+00:01:26,619 --> 00:01:30,876
+Mark: underline what is asked, and number the rules.
+
+14
+00:01:31,026 --> 00:01:34,607
+Write: write down the squares and cubes you need.
+
+15
+00:01:34,757 --> 00:01:38,283
+Check: test every option against all the rules.
+
+16
+00:01:38,733 --> 00:01:43,188
+Every question in your ThinkBook has a Dyna Thinking Coach box.
+
+17
+00:01:43,338 --> 00:01:49,929
+Try it on your own first. Stuck? Read Dyna's two thinking skills.
+
+18
+00:01:50,079 --> 00:01:56,344
+Then it's your turn: take the last step, and write your answer in the box.
+
+19
+00:01:57,594 --> 00:02:06,490
+Question 1. In this grid, all the circles follow the same theme. What is the value of A plus B?
+
+20
+00:02:06,840 --> 00:02:14,058
+Slicer: take one circle at a time. Which grey numbers does the circle with twenty-five touch?
+
+21
+00:02:14,308 --> 00:02:17,216
+How can four and three make twenty-five?
+
+22
+00:02:18,266 --> 00:02:27,132
+Roots: ask why the rule works for every circle. Check it on thirteen, and on one hundred and six.
+
+23
+00:02:27,482 --> 00:02:30,911
+Then use it to find B, and after that, A.
+
+24
+00:02:31,161 --> 00:02:38,432
+Your turn: find B from one hundred and seventeen, then A from eighty-five. Add them.
+
+25
+00:02:38,682 --> 00:02:40,522
+Pause the video, and try!
+
+26
+00:02:43,772 --> 00:02:54,061
+Question 2. Sam's list has three perfect cubes and three perfect squares, and no number has more than two digits.
+
+27
+00:02:54,311 --> 00:02:58,840
+What is the minimum number of distinct numbers he must have written?
+
+28
+00:02:59,290 --> 00:03:08,338
+Watch out! The minimum number of distinct numbers. Some numbers are both a square and a cube.
+
+29
+00:03:08,688 --> 00:03:15,619
+Vault: list what you know. The squares up to ninety-nine, and the cubes up to ninety-nine.
+
+30
+00:03:15,869 --> 00:03:24,588
+Echo: say it in your own words. Which numbers can count as a square, and a cube, at the same time?
+
+31
+00:03:25,638 --> 00:03:31,088
+Your turn: use those numbers first. How many more do you need?
+
+32
+00:03:31,338 --> 00:03:33,178
+Pause the video, and try!
+
+33
+00:03:36,428 --> 00:03:48,525
+Question 3. AB is a two-digit number. Its cube is a four-digit number ending in C, and A is less than C, which is less than B.
+
+34
+00:03:48,775 --> 00:03:51,511
+How many different values can C have?
+
+35
+00:03:51,961 --> 00:04:00,104
+Watch out! The cube has four digits. So AB can only be from ten to twenty-one.
+
+36
+00:04:00,454 --> 00:04:06,275
+Starter: begin with the size. Try ten cubed, and twenty-two cubed.
+
+37
+00:04:06,525 --> 00:04:15,957
+Roots: ask why only the last digit matters. The last digit of a cube comes from the last digit of the number.
+
+38
+00:04:16,207 --> 00:04:20,483
+When is that digit smaller than B, but bigger than A?
+
+39
+00:04:21,533 --> 00:04:26,580
+Your turn: check each possible AB against A less than C less than B.
+
+40
+00:04:26,830 --> 00:04:28,670
+Pause the video, and try!
+
+41
+00:04:31,920 --> 00:04:43,312
+Question 4. Fifty-six times k is a perfect cube, and k is a natural number. What is the smallest possible value of k?
+
+42
+00:04:43,662 --> 00:04:50,233
+Watch out! The smallest k. Fifty-six already has some of the factors.
+
+43
+00:04:50,583 --> 00:04:57,444
+Slicer: break fifty-six into prime factors. Two times two times two, times seven.
+
+44
+00:04:57,694 --> 00:05:05,050
+Vault: remember. In a perfect cube, every prime factor comes in groups of three.
+
+45
+00:05:05,300 --> 00:05:07,373
+Which group is not complete?
+
+46
+00:05:08,423 --> 00:05:12,245
+Your turn: multiply the missing factors to get k.
+
+47
+00:05:12,495 --> 00:05:14,335
+Pause the video, and try!
+
+48
+00:05:17,585 --> 00:05:25,955
+Question 5. Each shape stands for an operation. What comes in place of the question mark?
+
+49
+00:05:26,305 --> 00:05:35,871
+Translator: turn each shape into an operation. What does a square do to sixteen, to give two hundred and fifty-six?
+
+50
+00:05:36,521 --> 00:05:38,889
+What does a cube do to fifteen?
+
+51
+00:05:39,739 --> 00:05:46,056
+Slicer: work out the square part and the cube part separately, then add.
+
+52
+00:05:46,306 --> 00:05:50,155
+Your turn: calculate both parts, and add them.
+
+53
+00:05:50,405 --> 00:05:52,245
+Pause the video, and try!
+
+54
+00:05:55,495 --> 00:06:09,502
+Question 6. XYZ is a three-digit number, and it is the square of a multiple of five. What is the highest possible remainder when XYZ is divided by one hundred?
+
+55
+00:06:09,952 --> 00:06:18,506
+Watch out! The remainder when divided by one hundred. Look only at the last two digits.
+
+56
+00:06:18,856 --> 00:06:25,316
+Starter: begin with the list. Which multiples of five have a three-digit square?
+
+57
+00:06:26,366 --> 00:06:36,278
+Roots: ask why the last two digits repeat. What do squares of numbers ending in zero end with? And ending in five?
+
+58
+00:06:36,628 --> 00:06:41,965
+Your turn: the remainder is the last two digits. Pick the highest.
+
+59
+00:06:42,215 --> 00:06:44,055
+Pause the video, and try!
+
+60
+00:06:47,305 --> 00:06:57,163
+Question 7. The teacher wrote a pattern on the board, and asked for the expression for thirteen cubed minus twelve cubed.
+
+61
+00:06:57,413 --> 00:07:01,339
+Which digit appears the most times in that expression?
+
+62
+00:07:01,789 --> 00:07:10,168
+Echo: say each row in your own words. One, plus the two numbers multiplied, times three.
+
+63
+00:07:10,518 --> 00:07:17,957
+Translator: write the same rule for thirteen cubed minus twelve cubed, exactly in the board's form.
+
+64
+00:07:18,207 --> 00:07:21,763
+Your turn: count each digit in your expression.
+
+65
+00:07:22,013 --> 00:07:23,853
+Pause the video, and try!
+
+66
+00:07:27,103 --> 00:07:36,432
+Question 8. Fill the grid with the squares and cubes of the digits two to five. Each number appears twice.
+
+67
+00:07:36,682 --> 00:07:45,012
+The square and the cube of the same number cannot share a row or a column, and the same numbers cannot touch diagonally.
+
+68
+00:07:45,262 --> 00:07:49,204
+What is the largest sum of the cells covered by Shape A?
+
+69
+00:07:49,654 --> 00:07:56,159
+Watch out! Shape A without rotation. Do not turn the shape.
+
+70
+00:07:56,509 --> 00:08:03,937
+Starter: begin with the rows that are almost full. Which number can still go in each empty cell?
+
+71
+00:08:04,187 --> 00:08:18,005
+Slicer: place one pair at a time. Four and eight, nine and twenty-seven, sixteen and sixty-four, twenty-five and one hundred and twenty-five. Check the rules after each one.
+
+72
+00:08:18,355 --> 00:08:24,575
+Your turn: slide Shape A over the filled grid. Where is its sum largest?
+
+73
+00:08:24,825 --> 00:08:26,665
+Pause the video, and try!
+
+74
+00:08:29,915 --> 00:08:43,374
+Question 9. Numbers move from column one to column four through three tunnels. Each tunnel changes them in its own way. What is A plus B plus C?
+
+75
+00:08:43,824 --> 00:08:51,733
+Slicer: study one tunnel at a time. What does the red tunnel do to four, to make fifteen?
+
+76
+00:08:52,583 --> 00:08:56,132
+Check your idea on twenty-two, and on eleven.
+
+77
+00:08:56,382 --> 00:09:02,527
+Translator: write each tunnel as a rule, like square it, take away one.
+
+78
+00:09:02,777 --> 00:09:05,704
+Then send seven through all three tunnels.
+
+79
+00:09:05,954 --> 00:09:10,208
+Your turn: find A, B and C, and add them.
+
+80
+00:09:10,458 --> 00:09:12,299
+Pause the video, and try!
+
+81
+00:09:15,549 --> 00:09:23,982
+Question 10. Every column follows a rule. What number comes in place of the question mark?
+
+82
+00:09:24,332 --> 00:09:31,919
+Bridge: think of a square tile with area sixteen times nine. How long is its side?
+
+83
+00:09:32,969 --> 00:09:41,983
+Roots: ask how the bottom number is linked to the two above it. Test your idea on all three full columns.
+
+84
+00:09:42,333 --> 00:09:46,299
+Your turn: use the rule on twelve and twenty-seven.
+
+85
+00:09:46,549 --> 00:09:48,388
+Pause the video, and try!
+
+86
+00:09:51,638 --> 00:10:01,913
+Now, the Thinking Spot! Boxes are stacked in four columns, A, B, C and D. Each box is labelled one, two or three.
+
+87
+00:10:02,163 --> 00:10:12,044
+No two boxes next to each other in a column have the same number. No two columns next to each other have the same number on top.
+
+88
+00:10:12,294 --> 00:10:17,464
+And in every column, the top and bottom numbers add up to the same total.
+
+89
+00:10:17,714 --> 00:10:21,939
+In the shaded boxes, which number occurs the most times?
+
+90
+00:10:22,389 --> 00:10:32,552
+Starter: begin with column C. It has only two boxes, and the top one is two. What can the bottom one be?
+
+91
+00:10:33,602 --> 00:10:42,552
+Slicer: once you know the top plus bottom total, fill the columns one at a time. D, then B, then A.
+
+92
+00:10:42,802 --> 00:10:47,737
+Your turn: count the ones, twos and threes in the shaded boxes.
+
+93
+00:10:47,987 --> 00:10:49,827
+Pause the video, and try!
+
+94
+00:10:53,077 --> 00:10:57,488
+Great thinking! Now, ten more questions to practise.
+
+95
+00:10:57,738 --> 00:11:03,166
+Each one has Dyna's two skills, and a your turn line, just like before.
+
+96
+00:11:04,416 --> 00:11:14,141
+Practice 1. Three circles, each with four numbers around it. Find the missing number in the third circle.
+
+97
+00:11:14,491 --> 00:11:23,879
+Slicer: take one circle at a time. Look at the four numbers around fourteen: three, four, five and two.
+
+98
+00:11:24,129 --> 00:11:32,727
+Roots: ask how those four numbers can make fourteen. Test the same rule on the circle with eighteen.
+
+99
+00:11:32,977 --> 00:11:38,098
+Your turn: use the rule on six, eight, seven and five.
+
+100
+00:11:38,248 --> 00:11:40,088
+Pause the video, and try!
+
+101
+00:11:43,338 --> 00:11:54,599
+Practice 2. Four, eight, sixteen, nine, twenty-five. Four of them are related. Which one does not belong?
+
+102
+00:11:54,949 --> 00:12:04,120
+Vault: recall the square numbers. One, four, nine, sixteen, twenty-five, thirty-six, and so on.
+
+103
+00:12:04,370 --> 00:12:10,113
+Echo: say in your own words what four of the numbers have in common.
+
+104
+00:12:10,363 --> 00:12:13,253
+Your turn: which number does not fit?
+
+105
+00:12:13,403 --> 00:12:15,243
+Pause the video, and try!
+
+106
+00:12:18,493 --> 00:12:29,615
+Practice 3. Minus two, four, twenty-two, fifty-eight, one hundred and eighteen, two hundred and eight. What comes next?
+
+107
+00:12:29,965 --> 00:12:42,791
+Translator: write each term under the cube of its place. One, eight, twenty-seven, sixty-four, and so on. How far is each term from its cube?
+
+108
+00:12:43,041 --> 00:12:48,242
+Vault: recall the cubes, up to seven times seven times seven.
+
+109
+00:12:48,492 --> 00:12:52,345
+Your turn: use the same rule for the seventh place.
+
+110
+00:12:52,495 --> 00:12:54,335
+Pause the video, and try!
+
+111
+00:12:57,585 --> 00:13:11,538
+Practice 4. The square root of one thousand two hundred and ninety-six, divided by a number, equals that same number divided by two point two five. Find the number.
+
+112
+00:13:11,888 --> 00:13:23,081
+Translator: call the missing number x. Then x times x equals the square root of one thousand two hundred and ninety-six, times two point two five.
+
+113
+00:13:23,331 --> 00:13:34,346
+Vault: recall which number times itself gives one thousand two hundred and ninety-six. Try numbers ending in four, or six.
+
+114
+00:13:34,596 --> 00:13:39,793
+Your turn: multiply, then find the number whose square it is.
+
+115
+00:13:39,943 --> 00:13:41,783
+Pause the video, and try!
+
+116
+00:13:45,033 --> 00:14:01,154
+Practice 5. In this question, the signs are swapped. Times means divide, minus means times, divide means plus, and plus means minus. What is the value of the expression?
+
+117
+00:14:01,504 --> 00:14:05,062
+Translator: rewrite the question with the real signs.
+
+118
+00:14:05,312 --> 00:14:13,629
+Slicer: work it out one step at a time. The bracket first, then divide, then subtract.
+
+119
+00:14:13,879 --> 00:14:17,246
+Your turn: which option matches your answer?
+
+120
+00:14:17,396 --> 00:14:19,236
+Pause the video, and try!
+
+121
+00:14:22,486 --> 00:14:35,022
+Practice 6. Three to eight, six to thirty-five, seven to fifty, one to zero, and nine to eighty. Which pair does not belong?
+
+122
+00:14:35,372 --> 00:14:48,684
+Roots: ask how the second number comes from the first. Look at three to eight, and nine to eighty. What are three times three, and nine times nine?
+
+123
+00:14:48,934 --> 00:14:57,709
+Vault: recall the squares one, nine, thirty-six, forty-nine and eighty-one, and compare each pair with them.
+
+124
+00:14:57,959 --> 00:15:00,779
+Your turn: which pair breaks the rule?
+
+125
+00:15:00,929 --> 00:15:02,769
+Pause the video, and try!
+
+126
+00:15:06,019 --> 00:15:14,909
+Practice 7. Two, twelve, thirty-six, eighty, one hundred and fifty. What comes next?
+
+127
+00:15:15,259 --> 00:15:24,376
+Slicer: split each term into two parts. Is twelve eight plus four? Is thirty-six twenty-seven plus nine?
+
+128
+00:15:24,626 --> 00:15:35,324
+Roots: ask why. What are eight and four, for the second place? And twenty-seven and nine, for the third place?
+
+129
+00:15:35,574 --> 00:15:39,061
+Your turn: use the rule for the sixth place.
+
+130
+00:15:39,211 --> 00:15:41,052
+Pause the video, and try!
+
+131
+00:15:44,302 --> 00:15:50,719
+Practice 8. A three by three grid. Find the missing number.
+
+132
+00:15:51,069 --> 00:16:00,398
+Roots: ask how eight comes from seventeen and fifteen in the first row. Try their difference, then its cube.
+
+133
+00:16:00,648 --> 00:16:09,608
+Echo: say the rule in your own words, and check it on the second row. Ninety-nine and ninety-five give sixty-four.
+
+134
+00:16:09,858 --> 00:16:16,428
+Your turn: use the rule on thirty-six and forty-five. Watch the order.
+
+135
+00:16:16,578 --> 00:16:18,419
+Pause the video, and try!
+
+136
+00:16:21,669 --> 00:16:35,053
+Practice 9. Four to sixty-three, one to zero, five to one hundred and twenty-four, two to fifteen, three to twenty-six. Which pair is the odd one out?
+
+137
+00:16:35,403 --> 00:16:48,468
+Translator: turn each pair into a calculation. Is sixty-three close to four times four times four? Is one hundred and twenty-four close to five times five times five?
+
+138
+00:16:48,718 --> 00:16:55,456
+Roots: ask what rule fits most of the pairs. Test it on every pair.
+
+139
+00:16:55,706 --> 00:16:59,080
+Your turn: which pair does not follow the rule?
+
+140
+00:16:59,230 --> 00:17:01,070
+Pause the video, and try!
+
+141
+00:17:04,320 --> 00:17:11,054
+Practice 10. Another three by three grid. Find the missing number.
+
+142
+00:17:11,404 --> 00:17:18,754
+Slicer: take one column at a time. Seventeen, twelve and twenty-five in the first column.
+
+143
+00:17:19,004 --> 00:17:28,746
+Roots: ask how twenty-five comes from seventeen and twelve. Is it the square of something? Check the second column.
+
+144
+00:17:28,996 --> 00:17:33,271
+Your turn: use the rule on nineteen and sixteen.
+
+145
+00:17:33,421 --> 00:17:35,261
+Pause the video, and try!
+
+146
+00:17:38,511 --> 00:17:44,920
+Still stuck? Scan the Dyna QR in your ThinkBook, and tap AI tutoring.
+
+147
+00:17:45,170 --> 00:17:48,934
+Find the question by its number, or its Q-ID.
+
+148
+00:17:49,084 --> 00:17:55,244
+Dyna coaches you, one step at a time. The last step is yours.
+
+149
+00:17:56,494 --> 00:18:00,584
+Well done, young thinkers! That's Chapter 1.
+
+150
+00:18:00,834 --> 00:18:03,860
+Remember: read, mark, write, check.
+
+151
+00:18:04,110 --> 00:18:09,034
+Think first, answer later. See you in Chapter 2!
