@@ -1,0 +1,631 @@
+1
+00:00:01,500 --> 00:00:03,260
+Hello, young thinkers!
+
+2
+00:00:03,460 --> 00:00:07,785
+Atul Sir, your Thinking Mentor, has guided this lesson.
+
+3
+00:00:08,185 --> 00:00:13,005
+Today: Chapter 1. Large Numbers Around Us.
+
+4
+00:00:13,355 --> 00:00:20,739
+Lakhs and crores, number codes, and some clever clue puzzles. Ready? Let's go!
+
+5
+00:00:21,989 --> 00:00:24,723
+First, four things you need to know.
+
+6
+00:00:25,073 --> 00:00:35,728
+One. Indian names. One followed by five zeros is one lakh. One followed by seven zeros is one crore.
+
+7
+00:00:36,028 --> 00:00:45,922
+Two. International names. One followed by six zeros is one million. Nine zeros make one billion.
+
+8
+00:00:46,222 --> 00:00:55,960
+Three. Place value. Four hundred and twenty-three hundreds means four hundred and twenty-three times one hundred.
+
+9
+00:00:56,260 --> 00:01:06,194
+Four. To compare two numbers, read them from the left. The first place where they differ decides which is bigger.
+
+10
+00:01:06,644 --> 00:01:09,357
+In your ThinkBook, tick each one you know!
+
+11
+00:01:10,607 --> 00:01:14,069
+Use the same four steps for every question.
+
+12
+00:01:14,319 --> 00:01:18,010
+Read: what is given? Read every clue.
+
+13
+00:01:18,160 --> 00:01:22,399
+Mark: underline what is asked, and number the clues.
+
+14
+00:01:22,549 --> 00:01:25,649
+Write: put the digits in a place-value chart.
+
+15
+00:01:25,799 --> 00:01:29,333
+Check: test every option against all the clues.
+
+16
+00:01:29,783 --> 00:01:34,238
+Every question in your ThinkBook has a Dyna Thinking Coach box.
+
+17
+00:01:34,388 --> 00:01:40,979
+Try it on your own first. Stuck? Read Dyna's two thinking skills.
+
+18
+00:01:41,129 --> 00:01:47,394
+Then it's your turn: take the last step, and write your answer in the box.
+
+19
+00:01:48,644 --> 00:02:01,113
+Question 1. X is a six-digit number made with exactly three different digits. One appears once, one twice, and one three times.
+
+20
+00:02:01,363 --> 00:02:11,017
+Add two lakh to X, and you get Y, which is still a six-digit number. What is the highest possible value of Y?
+
+21
+00:02:11,467 --> 00:02:20,454
+Watch out! Y must still have six digits. So X plus two lakh cannot reach ten lakh.
+
+22
+00:02:20,804 --> 00:02:24,002
+Starter: begin with the first digit of X.
+
+23
+00:02:24,152 --> 00:02:29,911
+If X starts with eight, or with nine, what happens when you add two lakh?
+
+24
+00:02:30,961 --> 00:02:40,875
+Slicer: then fill the other five places. Which digit should appear three times, and which twice, to make X as big as possible?
+
+25
+00:02:41,125 --> 00:02:45,169
+Your turn: write the biggest X, then add two lakh.
+
+26
+00:02:45,419 --> 00:02:47,259
+Pause the video, and try!
+
+27
+00:02:50,509 --> 00:02:56,595
+Question 2. What is the product of all the numbers on a telephone dial-pad?
+
+28
+00:02:56,945 --> 00:03:02,650
+Watch out! All the numbers. Don't forget any key.
+
+29
+00:03:02,900 --> 00:03:08,576
+Bridge: picture a real phone keypad. Which numbers are on it?
+
+30
+00:03:09,226 --> 00:03:11,255
+Is there one at the bottom?
+
+31
+00:03:12,305 --> 00:03:17,815
+Vault: remember what happens when you multiply any number by zero.
+
+32
+00:03:18,065 --> 00:03:23,691
+Your turn: check the tempting option c. Which number did it leave out?
+
+33
+00:03:23,941 --> 00:03:25,781
+Pause the video, and try!
+
+34
+00:03:29,031 --> 00:03:38,113
+Question 3. Sam forms two six-digit numbers, X and Y. No digit repeats inside a number.
+
+35
+00:03:38,363 --> 00:03:47,462
+Read all four clues in your book, and number them. If X is the largest possible, what is X minus Y?
+
+36
+00:03:47,912 --> 00:03:56,016
+Watch out! Exactly two digits are common. And Y has only one even digit.
+
+37
+00:03:56,366 --> 00:04:06,270
+Starter: begin with Y. It has five odd digits and a zero at the end, in descending order. Write it down.
+
+38
+00:04:06,620 --> 00:04:10,373
+Slicer: now build X, one clue at a time.
+
+39
+00:04:10,523 --> 00:04:18,171
+Where is the nine? Which digits can it share with Y? And where must the six go?
+
+40
+00:04:19,221 --> 00:04:23,426
+Your turn: write the largest X, then subtract Y.
+
+41
+00:04:23,676 --> 00:04:25,516
+Pause the video, and try!
+
+42
+00:04:28,766 --> 00:04:36,830
+Question 4. Each row follows the same theme. What comes in place of the question mark?
+
+43
+00:04:37,180 --> 00:04:41,555
+Translator: put a digit in every grey circle of row one.
+
+44
+00:04:41,705 --> 00:04:48,512
+Try seven. Then try eight. When does the comparison stop being true?
+
+45
+00:04:49,562 --> 00:04:57,848
+Roots: ask what the box on the right means. It is the largest digit that keeps the comparison true.
+
+46
+00:04:58,198 --> 00:05:03,963
+Your turn: try five, and then six, in the grey circles of the last row.
+
+47
+00:05:04,213 --> 00:05:06,053
+Pause the video, and try!
+
+48
+00:05:09,303 --> 00:05:23,939
+Question 5. Crore minus R E gives five zeros. Million minus I O N gives three. What comes in place of the question mark, for Lakh minus K H?
+
+49
+00:05:24,389 --> 00:05:33,378
+Vault: remember how many zeros each number has. Crore seven, million six, thousand three, billion nine, lakh five.
+
+50
+00:05:33,728 --> 00:05:43,067
+Slicer: take one row at a time. Count the letters after the dash. Take that many zeros away.
+
+51
+00:05:43,317 --> 00:05:50,533
+Crore has seven zeros. R E is two letters. Seven take away two leaves five.
+
+52
+00:05:50,883 --> 00:05:54,655
+Your turn: do the same for Lakh minus K H.
+
+53
+00:05:54,905 --> 00:05:56,745
+Pause the video, and try!
+
+54
+00:05:59,995 --> 00:06:11,800
+Question 6. Six tokens: two, five, eight, one, four, seven. Arrange them as a six-digit number that follows four rules.
+
+55
+00:06:12,050 --> 00:06:16,401
+How many such numbers lie between two lakhs and eight lakhs?
+
+56
+00:06:16,851 --> 00:06:25,022
+Watch out! Only numbers between two lakhs and eight lakhs. Count the others out.
+
+57
+00:06:25,372 --> 00:06:34,170
+Starter: begin with the hundreds and thousands places. Which pairs of tokens have one digit double the other?
+
+58
+00:06:35,220 --> 00:06:41,294
+Slicer: for each pair, choose the first and last digits, then fill the rest.
+
+59
+00:06:41,444 --> 00:06:45,023
+Cross out any number with neighbours like four and five.
+
+60
+00:06:45,273 --> 00:06:50,108
+Your turn: keep only the numbers between two lakh and eight lakh.
+
+61
+00:06:50,358 --> 00:06:52,198
+Pause the video, and try!
+
+62
+00:06:55,448 --> 00:07:07,326
+Question 7. Two five-digit numbers with some digits missing. No two digits next to each other in counting order are in the same number.
+
+63
+00:07:07,576 --> 00:07:11,077
+What is the largest possible difference between them?
+
+64
+00:07:11,527 --> 00:07:15,094
+Slicer: list the six digits not used yet.
+
+65
+00:07:15,244 --> 00:07:22,070
+Which of them can go in Number one, without sitting next to one or nine in counting order?
+
+66
+00:07:23,120 --> 00:07:31,826
+Roots: ask why the order matters. For the biggest difference, which number should be as large as possible?
+
+67
+00:07:32,176 --> 00:07:39,661
+Your turn: make one number as big as you can, and the other as small. Subtract.
+
+68
+00:07:39,911 --> 00:07:41,751
+Pause the video, and try!
+
+69
+00:07:45,001 --> 00:07:56,749
+Question 8. A, B, C, D and E each have a different card: hundred, thousand, ten thousand, one lakh, or ten lakh.
+
+70
+00:07:56,999 --> 00:08:01,751
+Use the clues about zeros. Which card does E have?
+
+71
+00:08:02,201 --> 00:08:12,117
+Translator: turn each card into a count of zeros. Hundred two, thousand three, ten thousand four, lakh five, ten lakh six.
+
+72
+00:08:12,467 --> 00:08:21,217
+Echo: say it in your own words. A and D are four zeros apart, and C is two zeros above A.
+
+73
+00:08:21,467 --> 00:08:22,798
+Which cards fit?
+
+74
+00:08:23,848 --> 00:08:28,906
+Your turn: place C and B, then find the card that is left.
+
+75
+00:08:29,156 --> 00:08:30,996
+Pause the video, and try!
+
+76
+00:08:34,246 --> 00:08:44,898
+Question 9. Four friends: Alex, Bob, Calvin and David. Each has a different job, and a different salary.
+
+77
+00:08:45,148 --> 00:08:48,475
+Which option shows Calvin's job and salary?
+
+78
+00:08:48,925 --> 00:08:57,186
+Watch out! The question asks about Calvin. Find both his job, and his salary.
+
+79
+00:08:57,536 --> 00:09:07,600
+Translator: draw a table. The four friends down the side, job and salary across the top. Fill in what is certain.
+
+80
+00:09:07,850 --> 00:09:14,753
+Starter: begin with the fixed clues. Bob is the lawyer, and David is the engineer.
+
+81
+00:09:14,903 --> 00:09:17,775
+Then who can earn fifty thousand rupees?
+
+82
+00:09:18,825 --> 00:09:22,494
+Your turn: fill in the last two rows of your table.
+
+83
+00:09:22,744 --> 00:09:24,584
+Pause the video, and try!
+
+84
+00:09:27,834 --> 00:09:43,572
+Question 10. Nisha's password has six digits. The clues: thirty-five tens, thirty-one thousands, twenty-five ones, four hundred and twenty-three hundreds, and fourteen ten thousands.
+
+85
+00:09:44,022 --> 00:09:54,763
+Slicer: work out each clue on its own. Thirty-five tens is three hundred and fifty. Thirty-one thousands is thirty-one thousand.
+
+86
+00:09:55,013 --> 00:09:57,770
+Do the same for the other three clues.
+
+87
+00:09:58,020 --> 00:10:05,060
+Translator: write the five values one under another, lining up the places, and add them.
+
+88
+00:10:05,310 --> 00:10:08,634
+Your turn: match your total with the options.
+
+89
+00:10:08,884 --> 00:10:10,724
+Pause the video, and try!
+
+90
+00:10:13,974 --> 00:10:20,916
+Now, the Thinking Spot! Three columns, A, B and C, with three numbers each.
+
+91
+00:10:21,166 --> 00:10:29,027
+Each number appears as many times as its value. Every column has at least two different numbers.
+
+92
+00:10:29,277 --> 00:10:36,453
+Column A is the only column with three different numbers. Which column has the highest sum?
+
+93
+00:10:36,903 --> 00:10:46,583
+Vault: count the circles. There are nine. A four is shown, so four must appear four times.
+
+94
+00:10:46,833 --> 00:10:49,002
+What about two, and three?
+
+95
+00:10:50,052 --> 00:11:00,106
+Slicer: fill column A first. It must have three different numbers. Then share the numbers left between B and C.
+
+96
+00:11:00,356 --> 00:11:02,679
+Your turn: add up each column.
+
+97
+00:11:02,929 --> 00:11:04,769
+Pause the video, and try!
+
+98
+00:11:08,019 --> 00:11:12,430
+Great thinking! Now, ten more questions to practise.
+
+99
+00:11:12,680 --> 00:11:18,107
+Each one has Dyna's two skills, and a your turn line, just like before.
+
+100
+00:11:19,357 --> 00:11:32,035
+Practice 1. Ten symbols stand in for the digits zero to nine, and the box is used just like zero. Which option is equal to ten squared?
+
+101
+00:11:32,385 --> 00:11:41,973
+Translator: turn ten squared into an ordinary number first. Ten times ten. Write it with ordinary digits.
+
+102
+00:11:42,223 --> 00:11:51,372
+Vault: use the table you are given. Find the symbol for each digit of your number, one digit at a time.
+
+103
+00:11:51,622 --> 00:11:55,662
+Your turn: which option shows your number in symbols?
+
+104
+00:11:55,812 --> 00:11:57,652
+Pause the video, and try!
+
+105
+00:12:00,902 --> 00:12:14,332
+Practice 2. Nine four three is coded as B E D, and one two four four eight as S W E E T. How is four nine two three one one coded?
+
+106
+00:12:14,682 --> 00:12:25,759
+Translator: make a key. Pair each digit with its letter. In nine four three, nine is B, four is E, three is D.
+
+107
+00:12:25,909 --> 00:12:28,583
+Do the same with S W E E T.
+
+108
+00:12:28,833 --> 00:12:37,836
+Slicer: now take four nine two three one one, one digit at a time, and write its letter, in order.
+
+109
+00:12:38,086 --> 00:12:43,332
+Your turn: read your six letters, and find the matching option.
+
+110
+00:12:43,482 --> 00:12:45,322
+Pause the video, and try!
+
+111
+00:12:48,572 --> 00:13:03,253
+Practice 3. One three four seven nine is written as A Q F J L, and five two six eight as D M P N. How is three nine six eight two four written?
+
+112
+00:13:03,603 --> 00:13:14,277
+Translator: make a key. In the first number, one is A, three is Q, and so on. Do the same with D M P N.
+
+113
+00:13:14,527 --> 00:13:23,536
+Slicer: now take three nine six eight two four, one digit at a time, and write its letter, in order.
+
+114
+00:13:23,786 --> 00:13:29,032
+Your turn: read your six letters, and find the matching option.
+
+115
+00:13:29,182 --> 00:13:31,022
+Pause the video, and try!
+
+116
+00:13:34,272 --> 00:13:50,007
+Practice 4. ROSE is coded as six eight two one, CHAIR as seven three four five six, and PREACH as nine six one four seven three. What is the code for SEARCH?
+
+117
+00:13:50,357 --> 00:14:03,769
+Slicer: pair the letters and digits of each clue. In ROSE, R is six, O is eight, S is two, E is one. Do the same for CHAIR, and PREACH.
+
+118
+00:14:04,019 --> 00:14:14,358
+Vault: check your pairs against the other clues. R is in all three words. Does it always get the same digit?
+
+119
+00:14:14,608 --> 00:14:20,616
+Your turn: write S, E, A, R, C, H with their digits.
+
+120
+00:14:20,766 --> 00:14:22,606
+Pause the video, and try!
+
+121
+00:14:25,856 --> 00:14:37,588
+Practice 5. Five symbols stand for greater than, greater than or equal to, equal to, smaller than, and smaller than or equal to.
+
+122
+00:14:37,838 --> 00:14:46,795
+The statements are: U equals V, V star N, and R dollar U. Which conclusion is definitely true?
+
+123
+00:14:47,145 --> 00:14:59,622
+Translator: turn each symbol into a sign you know. Equals means equal. Star means less than. Dollar means less than or equal to.
+
+124
+00:14:59,872 --> 00:15:11,937
+Roots: join the statements into one chain. R, then U, then V, then N. Ask which sign links R with N, and U with N.
+
+125
+00:15:12,187 --> 00:15:15,835
+Your turn: which conclusion is definitely true?
+
+126
+00:15:15,985 --> 00:15:17,825
+Pause the video, and try!
+
+127
+00:15:21,075 --> 00:15:35,445
+Practice 6. In a class, Meeta is eighth from the front, and fifty-second from the other end. Among the boys, Amar is sixth, and twenty-sixth from the other end.
+
+128
+00:15:35,695 --> 00:15:42,557
+Meeta is third among the girls. What is her rank among the girls from the other end?
+
+129
+00:15:42,907 --> 00:15:54,437
+Slicer: split it into two counts. The size of the class, from Meeta's two ranks. And the number of boys, from Amar's two ranks among the boys.
+
+130
+00:15:54,687 --> 00:16:05,083
+Translator: write each as a sum. Rank from the front, plus rank from the back, minus one, is how many there are.
+
+131
+00:16:05,333 --> 00:16:12,222
+Your turn: find the number of girls, then Meeta's rank among them from the other end.
+
+132
+00:16:12,372 --> 00:16:14,212
+Pause the video, and try!
+
+133
+00:16:17,462 --> 00:16:31,386
+Practice 7. In a row of twenty-one girls, Monika moves four places to the right, and becomes twelfth from the left. What was her earlier position from the right end?
+
+134
+00:16:31,736 --> 00:16:40,960
+Bridge: picture a row of twenty-one chairs. Monika moves four chairs to the right, and lands on the twelfth from the left.
+
+135
+00:16:41,210 --> 00:16:50,109
+Translator: write her old position from the left first. Then turn it into a position from the right end.
+
+136
+00:16:50,359 --> 00:16:55,968
+Your turn: use the twenty-one girls to find her old place from the right.
+
+137
+00:16:56,118 --> 00:16:57,958
+Pause the video, and try!
+
+138
+00:17:01,208 --> 00:17:13,656
+Practice 8. Ten students sit in a row, facing West. Read the six clues in your book. Who is definitely sitting at one of the ends?
+
+139
+00:17:14,006 --> 00:17:24,827
+Translator: draw ten seats in a row. Facing West, mark which end is North, and which is South, so that left and right are clear.
+
+140
+00:17:25,077 --> 00:17:36,638
+Starter: begin with the clues that link people. Four persons between E and A. J between A and D. G between E and F.
+
+141
+00:17:36,888 --> 00:17:42,535
+Your turn: place everyone you can. Who must be at an end?
+
+142
+00:17:42,685 --> 00:17:44,525
+Pause the video, and try!
+
+143
+00:17:47,775 --> 00:18:02,170
+Practice 9. Five friends, five shirt colours, and five shorts colours. Nobody wore a shirt and shorts of the same colour. Which colour shorts did B wear?
+
+144
+00:18:02,520 --> 00:18:09,928
+Translator: draw a table. The five friends down the side, shirt and shorts across the top.
+
+145
+00:18:10,078 --> 00:18:22,388
+Starter: begin with what is certain. A wore a pink shirt and white shorts. D wore a blue shirt. C wore green shorts.
+
+146
+00:18:22,638 --> 00:18:28,409
+Your turn: fill B's row last. Which shorts are left for B?
+
+147
+00:18:28,559 --> 00:18:30,399
+Pause the video, and try!
+
+148
+00:18:33,649 --> 00:18:47,467
+Practice 10. Five persons, P, Q, R, S and T. One plays football, one plays chess, and one plays hockey. Who is the football player?
+
+149
+00:18:47,817 --> 00:18:53,799
+Starter: begin with who cannot play. P and S do not play any game.
+
+150
+00:18:54,049 --> 00:19:03,759
+Roots: ask what the clues tell you about R and T. Is R a lady? Which games are left for the men?
+
+151
+00:19:04,009 --> 00:19:09,464
+Your turn: match each game to a person. Who plays football?
+
+152
+00:19:09,614 --> 00:19:11,454
+Pause the video, and try!
+
+153
+00:19:14,704 --> 00:19:21,113
+Still stuck? Scan the Dyna QR in your ThinkBook, and tap AI tutoring.
+
+154
+00:19:21,363 --> 00:19:25,127
+Find the question by its number, or its Q-ID.
+
+155
+00:19:25,277 --> 00:19:31,438
+Dyna coaches you, one step at a time. The last step is yours.
+
+156
+00:19:32,688 --> 00:19:36,778
+Well done, young thinkers! That's Chapter 1.
+
+157
+00:19:37,028 --> 00:19:40,053
+Remember: read, mark, write, check.
+
+158
+00:19:40,303 --> 00:19:45,228
+Think first, answer later. See you in Chapter 2!
