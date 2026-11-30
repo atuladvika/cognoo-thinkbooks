@@ -1,5 +1,12 @@
 """Class 4, Chapter 1: Shapes Around Us. Content for the chapter pages (opener, questions, supplementary).
-Answers (TH = TB): Q1 d, Q2 c, Q3 d, Q4 a, Q5 a, Q6 b, Q7 c, Q8 a, Q9 c, Q10 b, Thinking Spot a. Never printed."""
+Answers (TH = TB): Q1 d, Q2 c, Q3 d, Q4 a, Q5 a, Q6 b, Q7 c, Q8 a, Q9 c, Q10 b, Thinking Spot a. Never printed.
+Supplementary (worked here, checked against the TB where it gives one): 1 a, 2 d (see note), 3 b, 4 d, 5 c, 6 a, 7 b, 8 d, 9 d, 10 d.
+Note on S2 (Q-ID 108120): the TB says 'IV only', but in this net the X and O squares fold onto opposite faces
+(the top square is opposite the square below X; the three left squares give the other pair), so boxes I and IV are
+impossible and II and III are possible: option d. Flagged to Atul 30 Nov 2026; the guidance only leads to the opposite pairs.
+Note on S3 (Q-ID 108121): the TB says III and IV (b). Only box I shows an opposite pair (triangle and shaded face). Folded
+exactly, the shaded half lands on the other side of the diagonal from the one drawn in boxes II and III, so strictly
+only IV fits and no option is right; ignoring the shading direction, II, III and IV fit (a). Flagged to Atul: replace?"""
 
 CH = dict(
     num=1, title='Shapes Around Us', first_page=10,
@@ -126,33 +133,64 @@ SPOT = dict(
 
 SUPP = [
  dict(n=1, qid='108117', text='A dice is thrown four times and its four different positions are given below. What number is on the face opposite 4?',
-      fig=[('s1', 172)], opts=['1', '2', '3', '5'], hint=['Starter', 'Slicer']),
+      fig=[('s1', 172)], opts=['1', '2', '3', '5'], 
+      dyna=[('Starter', 'Begin with the two views that show <b>4</b>. Write down the numbers that sit next to 4 in them.'),
+            ('Slicer', 'A number next to 4 can never be opposite it. Go through 1 to 6 and cross out every number that touches 4.')],
+      turn='Which number never sits next to 4 in any view?'),
  dict(n=2, qid='108120', text='The figure is folded to form a box. Choose from among the alternatives the box or boxes that can be formed by folding the figure.',
-      fig=[('s2', 146)], opts=['Both II and IV', 'Both I and II', 'IV only', 'Both II and III'], hint=['Vault', 'Translator']),
+      fig=[('s2', 146)], opts=['Both II and IV', 'Both I and II', 'IV only', 'Both II and III'], 
+      dyna=[('Vault', 'Use the folding rule: two squares in a straight line with <b>exactly one square between them</b> end up opposite. Find those pairs in the net.'),
+            ('Translator', 'Number the six squares. After you have found the pairs, which square is left to be opposite <b>X</b>? Two opposite faces can never be seen together on one box.')],
+      turn='Check each box: does it show two faces that must be opposite?'),
  dict(n=3, qid='108121', text='The figure is folded to form a box. Choose from among the alternatives the box or boxes that can be formed by folding the figure.',
-      fig=[('s3', 131)], opts=['II, III and IV', 'III and IV only', 'II and III only', 'I and IV only'], hint=['Translator', 'Slicer']),
+      fig=[('s3', 200)], opts=['II, III and IV', 'III and IV only', 'II and III only', 'I and IV only'], 
+      dyna=[('Translator', "Number the squares of the cross. Write the three pairs that end up opposite: the triangle's pair, the circle's pair and the last pair."),
+            ('Slicer', 'Check one box at a time. Does it show two faces from one of your opposite pairs side by side? If it does, that box cannot be made.')],
+      turn='Which boxes are left? Find the option that names them.'),
  dict(n=4, qid='108124', text='A dice is thrown 3 times and its 3 positions are given below. Which number is opposite 1?',
-      fig=[('s4a', 39), ('s4b', 38), ('s4c', 38)], fig_gap=0, opts=['2', '3', '4', '6'], hint=['Starter', 'Vault']),
+      fig=[('s4a', 47), ('s4b', 45), ('s4c', 46)], fig_gap=3, opts=['2', '3', '4', '6'], 
+      dyna=[('Starter', 'Begin with the two views that show <b>1</b>.'),
+            ('Vault', 'A number that touches 1 can never be opposite it. List every number you see next to 1.')],
+      turn='Which number from 2 to 6 is not on your list?'),
  dict(n=5, qid='108110', text='The six faces of a cube are coloured black, brown, green, red, white and blue, such that (i) red is opposite black, (ii) green is between red and black, (iii) blue is adjacent to white, (iv) brown is adjacent to blue and (v) red is at the bottom. Which three colours are adjacent to each other?',
-      fig=[('s5', 177)], opts=['Black, Blue, Red', 'Black, Brown, White', 'Black, Blue, White', 'Brown, Red, White'], hint=['Slicer', 'Translator']),
+      fig=[('s5', 177)], opts=['Black, Blue, Red', 'Black, Brown, White', 'Black, Blue, White', 'Brown, Red, White'], 
+      dyna=[('Slicer', 'Place the colours one clue at a time. Red is at the bottom, so black is on top. Green goes on one of the four sides.'),
+            ('Translator', 'Draw the four side faces as a ring. Put blue between white and brown. Then mark the colour opposite each face.')],
+      turn='Three faces that meet at a corner never include an opposite pair. Cross out each option that has one.'),
  dict(n=6, qid='108099', text='A wooden cube is painted blue on all four sides and green on the top and bottom. It is then cut at equal distances four times vertically (top to bottom) and two times horizontally, as shown in the figure, where the dotted lines are the cuts. How many cubes will have no face painted at all?',
-      fig=[('s6', 105)], opts=['1', '2', '3', '4'], hint=['Translator', 'Slicer']),
+      fig=[('s6', 105)], opts=['1', '2', '3', '4'], 
+      dyna=[('Translator', 'Count the dotted lines in the figure. How many rows, columns and layers of small cubes do they make?'),
+            ('Slicer', 'Every small cube on the outside has paint on it. Peel off the outer layer in your head. Which cubes are left?')],
+      turn='Count the cubes hiding inside, with no paint at all.'),
  dict(n=7, qid='108107', text='125 cubes of the same size are arranged in the form of a cube on a table. Then a column of five cubes is removed from each of the four corners. All the exposed faces of the rest of the solid (except the face touching the table) are coloured red. How many cubes have only one red face each?',
-      opts=['40', '25', '20', '15'], hint=['Slicer', 'Roots']),
+      opts=['40', '25', '20', '15'], 
+      dyna=[('Slicer', 'Split the solid into the <b>top layer</b> and the <b>four layers below it</b>. Count in each part on its own.'),
+            ('Roots', 'Ask why a cube gets more than one red face: it sits on an edge, or next to a removed corner column. Only cubes that show just one face count.')],
+      turn='Add the one-face cubes from the top layer and from the sides of the lower layers.'),
  dict(n=8, qid='108180', text='Out of these four figures, one figure is different, while three figures are similar in some way. Find the odd one out.',
-      img_opts=[('s8a', 34), ('s8b', 34), ('s8c', 34), ('s8d', 34)], opt_h=34, hint=['Roots', 'Echo']),
+      img_opts=[('s8a', 34), ('s8b', 34), ('s8c', 34), ('s8d', 34)], opt_h=34, 
+      dyna=[('Roots', 'Find what three of the letters <b>share</b>. Look at the lines that make each letter: are they straight or curved?'),
+            ('Echo', 'Say each letter in your own words, for example: "T is made of two straight lines."')],
+      turn='Which letter is made in a different way?'),
  dict(n=9, qid='108181', text='Out of these four figures, one figure is different, while three figures are similar in some way. Find the odd one out.',
-      img_opts=[('s9a', 37), ('s9b', 37), ('s9c', 37), ('s9d', 37)], opt_h=37, hint=['Roots', 'Vault']),
+      img_opts=[('s9a', 37), ('s9b', 37), ('s9c', 37), ('s9d', 37)], opt_h=37, 
+      dyna=[('Roots', 'Find what three figures share. Each one is a shape inside the same shape. What do their sides have in common?'),
+            ('Vault', 'Recall what you know about the sides of a square, a triangle and a pentagon. Now look at the sides of the last figure.')],
+      turn='Which figure does not follow the rule?'),
  dict(n=10, qid='107673', text='Four young men, Raj, Sunder, Tarun and Upal, are married to Rekha, Sunita, Tara and Uma, and the couples live in Rampur, Sanchi, Tirupati and Udhampur.'
       '<br>(I) The first letters of the names of a man, his wife and their city do not match.<br>(II) Sunita is not Raj\'s wife.'
       '<br>(III) Sunder does not live in Rampur or Udhampur and is not Rekha\'s husband.<br>(IV) Upal and Tara do not live in Sanchi.'
       '<br>Which pair given below is the right combination of wife and city for Tarun?',
-      opts=['Sunita, Tirupati', 'Tara, Sanchi', 'Uma, Rampur', 'Rekha, Sanchi'], hint=['Starter', 'Slicer']),
+      opts=['Sunita, Tirupati', 'Tara, Sanchi', 'Uma, Rampur', 'Rekha, Sanchi'], 
+      dyna=[('Starter', 'Begin with <b>Sunder</b>. Clue III takes away two cities and clue I takes away one more. Where must he live?'),
+            ('Slicer', 'Fill a small table, man by man: wife and city. Use one clue at a time, and clue I for every row.')],
+      turn="Fill in Tarun's row last. Which option matches it?"),
 ]
 
 PAGES = [  # page number: what goes on it
     ('opener1',), ('opener2',),
     ('questions', [1], True, 'space'), ('questions', [2, 3], False, 'space'), ('questions', [4, 5], False, 'space'), ('questions', [6, 7], False, 'space'),
     ('questions', [8, 9]), ('questions', [10, 'spot'], False, 'spaceqr'),
-    ('supp', [1, 2, 3], True), ('supp', [4, 5, 6]), ('supp', [7, 8, 9, 10], False, 'howdid'),
+    ('supp', [1, 2], True, 'space'), ('supp', [3, 4], False, 'space'), ('supp', [5, 6], False, 'space'), ('supp', [7, 8], False, 'space'),
+    ('supp', [9, 10], False, 'howdid'),   # 5 practice pages (big figures); inner pages 3-22 = 20, so no Notes page
 ]

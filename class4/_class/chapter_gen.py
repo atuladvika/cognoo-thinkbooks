@@ -24,6 +24,15 @@ PLAY = ('<svg class="play" viewBox="0 0 14.4 14.4" style="left:{l}pt;top:{t}pt">
         '<circle cx="7.2" cy="7.2" r="6" fill="{c}"/><path d="M5.6 4.4V10L10.2 7.2Z" fill="#fff"/></svg>')
 CHAT = ('<svg width="11" height="9.5" viewBox="0 0 11 9.5" style="flex:none"><rect x=".6" y="2.2" width="9.8" height="6.8" rx="2.2" fill="none" stroke="#007fa3" stroke-width=".95"/>'
         '<path d="M5.5 2.2V.6" stroke="#007fa3" stroke-width=".95"/><circle cx="3.7" cy="5.6" r=".8" fill="#007fa3"/><circle cx="7.3" cy="5.6" r=".8" fill="#007fa3"/></svg>')
+DYNA = '<img src="assets/dyna_face.png" style="width:12.75pt;height:12.75pt;display:block;flex:none">'   # Dyna, never a robot (Atul, 30 Nov 2026)
+AMBER, CREAM, TINT = '#F2A33A', '#FFF4E0', '#FCE3B0'   # caution colours: Watch out! only
+EYE = lambda pt: (f'<svg viewBox="0 0 24 24" width="{pt}pt" height="{pt}pt" fill="none" stroke="#1e436d" stroke-width="2.2" stroke-linecap="round" '
+                  f'stroke-linejoin="round" style="display:block"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/>'
+                  f'<circle cx="12" cy="12" r="3" fill="#1e436d"/></svg>')
+def eyes(n):   # eyes badge under the number of every question named in Watch out! (absolute: adds no height)
+    if f'Q {n}' not in [w[0] for w in M.WATCH]: return ''
+    return (f'<div style="position:absolute;left:2pt;top:25pt;width:17pt;height:17pt;border-radius:50%;background:{AMBER};'
+            f'display:flex;align-items:center;justify-content:center" title="Watch out">{EYE(12.5)}</div>')
 BULB = ('<svg width="19" height="19" viewBox="0 0 19 19"><circle cx="9.5" cy="9.5" r="9.5" fill="#00cfb4"/>'
         '<path d="M9.5 4.3a3.6 3.6 0 0 0-2.1 6.5c.4.3.6.7.6 1.1v.6h3v-.6c0-.4.2-.8.6-1.1A3.6 3.6 0 0 0 9.5 4.3Z" fill="none" stroke="#1e436d" stroke-width="1"/>'
         '<path d="M8.1 14h2.8M8.5 15.4h2" stroke="#1e436d" stroke-width="1" stroke-linecap="round"/></svg>')
@@ -64,7 +73,7 @@ def opts_row(q):
 def dyna_box(q):
     rows = ''.join(f'<div class="row"><div class="sk">{ico(s)}<div><div class="nm">{s}</div><div class="tg">{M.SK[s]}</div></div></div>'
                    f'<div class="gd">{g}</div></div>' for s, g in q['dyna'])
-    return (f'<div class="dyna"><div class="hd">{CHAT}Dyna Thinking Coach</div>{rows}'
+    return (f'<div class="dyna"><div class="hd">{DYNA}Dyna Thinking Coach</div>{rows}'
             f'<div class="yt"><div class="pill">YOUR TURN</div><div class="tx">{q["turn"]}</div></div></div>')
 
 def figs(q):
@@ -74,16 +83,15 @@ def figs(q):
 
 def qblock(q):
     note = f'<div class="note"><b>Note:</b> {q["note"]}</div>' if q.get('note') else ''
-    return (f'<div class="q"><div class="num">{q["n"]}</div><div class="qt">{q["text"]}</div>{note}{figs(q)}{opts_row(q)}{dyna_box(q)}</div>')
+    return (f'<div class="q"><div class="num">{q["n"]}</div>{eyes(q["n"])}<div class="qt">{q["text"]}</div>{note}{figs(q)}{opts_row(q)}{dyna_box(q)}</div>')
 
 def spot_block(s):
     return (f'<div class="spot"><div class="h">{BULB}The Thinking Spot</div><div class="qt">{s["text"]}</div>{figs(s)}'
             f'{opts_row(s)}{dyna_box(s)}</div>')
 
-def supp_block(q):
-    hint = ''.join(f'<div class="card">{ico(s)}<div><div class="nm">{s}</div><div class="qq">{M.SQ[s]}</div></div></div>' for s in q['hint'])
+def supp_block(q):   # practice questions in exactly the chapter-question style (Atul, 30 Nov 2026)
     return (f'<div class="q sup"><div class="num">{q["n"]}</div><div class="qid">Q-ID {q["qid"]}</div><div class="qt">{q["text"]}</div>'
-            f'{figs(q)}{opts_row(q)}<div class="hint"><div class="lab">THINKING<br>HINT</div>{hint}</div></div>')
+            f'{figs(q)}{opts_row(q)}{dyna_box(q)}</div>')
 
 def qr(code, w):
     return f'<img src="assets/{code}.png" style="width:{w}pt;height:{w}pt;display:block">'
@@ -192,10 +200,20 @@ def opener2():
     o = [sec(4, 'My starting routine', 'The same 4 steps for every question', 84)]
     for i, (w, d) in enumerate(M.ROUTINE):
         o.append(f'<div class="routine" style="left:{48.4+130.5*i}pt"><div class="w">{w}</div><div class="d">{d}</div></div>')
-    o.append(sec(5, 'Watch out!', M.WATCH_SUB, 207))
-    rows = ''.join(f'<tr><td>{a}</td><td>{b}</td><td>{c}</td></tr>' for a, b, c in M.WATCH)
-    o.append(f'<table class="watch" style="left:48.8pt;top:232.9pt;width:515.2pt"><colgroup><col style="width:56.2pt"><col style="width:242.3pt"><col></colgroup>'
-             f'<thead><tr><th>Question</th><th>Watch for</th><th>Example</th></tr></thead><tbody>{rows}</tbody></table>')
+    rows = ''.join(f'<tr style="border-top:.5pt solid {AMBER}"><td style="padding:0 6pt;height:26pt;font-weight:700;white-space:nowrap">{a}</td>'
+                   f'<td style="padding:0 6pt">{b}</td><td style="padding:0 6pt">{c}</td></tr>' for a, b, c in M.WATCH)
+    o.append(f'''<div class="abs" style="left:46pt;top:200pt;width:521pt;box-sizing:border-box;background:{CREAM};border-left:3.1pt solid {AMBER};border-radius:0 8.5pt 8.5pt 0;padding:8pt 10pt 8pt 9pt">
+  <div style="display:flex;align-items:center;gap:6pt;height:22pt">
+    <div style="flex:none;width:19.5pt;height:19.5pt;border-radius:50%;background:{AMBER};color:#1e436d;font-size:9.8pt;font-weight:700;display:flex;align-items:center;justify-content:center">5</div>
+    <div style="flex:none;width:17pt;height:17pt;border-radius:50%;background:{AMBER};display:flex;align-items:center;justify-content:center">{EYE(12.5)}</div>
+    <div style="font-size:13.1pt;font-weight:700;line-height:15pt">Watch out!</div>
+    <div style="font-size:7.5pt;color:#007fa3;margin-left:6pt;margin-top:2pt">{M.WATCH_SUB}</div>
+  </div>
+  <table style="width:100%;margin-top:7pt;border-collapse:collapse;font-size:8pt;line-height:10.5pt;table-layout:fixed">
+    <tr style="background:{TINT};font-weight:700"><td style="width:42pt;padding:0 6pt;height:22pt">Question</td><td style="width:232pt;padding:0 6pt">Watch for</td><td style="padding:0 6pt">Example</td></tr>
+    {rows}
+  </table>
+</div>''')
     t = M.TRYONE
     hints = ''.join(f'<div style="display:flex;align-items:center;margin-top:{6 if i else 7}pt"><div style="width:112.5pt;height:19.5pt;background:#d6f7f3;border-radius:5pt;display:flex;align-items:center;gap:7.5pt;padding-left:3pt;box-sizing:border-box;flex:none">'
                     f'{ico(s, 15)}<span style="font-size:7.79pt;font-weight:700">Hint {i+1} · {s}</span></div><div style="margin-left:7.5pt;font-size:8.17pt;line-height:11.4pt">{h}</div></div>'
@@ -254,7 +272,9 @@ def suppage(spec):
                  f'<div class="qrsq" style="left:453pt;top:4pt;width:54pt;height:54pt;border-width:1.6pt;padding:3pt">{qr(CH["dyna_qr"],45)}</div></div>')
         top = 223.5
     inner = ''.join(supp_block(M.SUPP[i - 1]) for i in items)
+    if tail == 'space': inner += space()
     if tail == 'howdid':
+        inner += space(min_h=30) + '<div style="height:12pt;flex:none"></div>'
         inner += (f'<div class="howdid"><div class="h">How did I do?</div>'
                   f'<div class="l">Questions I tried <span class="dash" style="width:34pt"></span> /{len(M.SUPP)}</div>'
                   f'<div class="l">Questions I got right online <span class="dash" style="width:34pt"></span> /{len(M.SUPP)}</div>'

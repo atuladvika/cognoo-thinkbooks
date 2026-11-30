@@ -1,0 +1,747 @@
+1
+00:00:01,500 --> 00:00:03,260
+Hello, young thinkers!
+
+2
+00:00:03,460 --> 00:00:07,785
+Atul Sir, your Thinking Mentor, has guided this lesson.
+
+3
+00:00:08,185 --> 00:00:12,186
+Today: Chapter 1. Shapes Around Us.
+
+4
+00:00:12,536 --> 00:00:18,895
+Cubes, nets, triangles, and a clever shape puzzle. Ready? Let's go!
+
+5
+00:00:20,145 --> 00:00:22,879
+First, four things you need to know.
+
+6
+00:00:23,229 --> 00:00:29,684
+One. A cube has six faces, twelve edges, and eight corners.
+
+7
+00:00:29,984 --> 00:00:38,984
+Two. A triangle has three sides and three angles. A square has four, and a pentagon has five.
+
+8
+00:00:39,284 --> 00:00:46,982
+Three. A flat shape made of six squares can fold up into a cube. We call it a net.
+
+9
+00:00:47,282 --> 00:00:57,395
+Four. Touching faces share an edge. Opposite faces never touch, like the top and bottom of a box.
+
+10
+00:00:57,845 --> 00:01:00,559
+In your ThinkBook, tick each one you know!
+
+11
+00:01:01,809 --> 00:01:05,270
+Use the same four steps for every question.
+
+12
+00:01:05,520 --> 00:01:09,314
+Read: what is given? Read the Note too.
+
+13
+00:01:09,464 --> 00:01:13,703
+Mark: underline what is asked, and number the clues.
+
+14
+00:01:13,853 --> 00:01:18,311
+Draw: sketch the shape, and label its faces or sides.
+
+15
+00:01:18,461 --> 00:01:21,859
+Check: test every option against every clue.
+
+16
+00:01:22,309 --> 00:01:26,764
+Every question in your ThinkBook has a Dyna Thinking Coach box.
+
+17
+00:01:26,914 --> 00:01:33,505
+Try it on your own first. Stuck? Read Dyna's two thinking skills.
+
+18
+00:01:33,655 --> 00:01:39,921
+Then it's your turn: take the last step, and write your answer in the box.
+
+19
+00:01:41,171 --> 00:01:50,000
+Question 1. A big shape, take away a small shape. What will come in place of the question mark?
+
+20
+00:01:50,450 --> 00:01:55,897
+Dyna's first skill: Starter. Start with the small shape.
+
+21
+00:01:56,047 --> 00:02:00,465
+Count its cubes: one cube in front, and a stack of two behind it.
+
+22
+00:02:00,715 --> 00:02:05,211
+Now find that same group of three cubes inside the big shape.
+
+23
+00:02:05,561 --> 00:02:11,557
+Slicer: take the big shape apart in your head. Cover the group you found.
+
+24
+00:02:11,707 --> 00:02:18,533
+Which cubes are left? How tall is the column, and which cubes stick out at its foot?
+
+25
+00:02:19,883 --> 00:02:28,548
+Watch out! You cannot rotate the images. A shape lying on its side is a different option.
+
+26
+00:02:28,798 --> 00:02:32,346
+Your turn: match what is left with the options.
+
+27
+00:02:32,596 --> 00:02:34,436
+Pause the video, and try!
+
+28
+00:02:37,686 --> 00:02:46,214
+Question 2. This net folds up into a cube. Which option shows a pair of opposite faces?
+
+29
+00:02:46,564 --> 00:02:51,448
+Read the note: you cannot rotate the question, or the option pictures.
+
+30
+00:02:51,798 --> 00:02:54,983
+Translator: turn the net into numbers.
+
+31
+00:02:55,133 --> 00:03:04,943
+Write one on the top square. Two, three, four and five along the middle row, from left to right. And six on the bottom square.
+
+32
+00:03:05,293 --> 00:03:07,861
+Vault: use the folding rule you know.
+
+33
+00:03:08,011 --> 00:03:15,527
+Two squares in a straight line, with exactly one square between them, end up opposite each other.
+
+34
+00:03:15,877 --> 00:03:19,302
+List every pair like this in your numbered net.
+
+35
+00:03:19,652 --> 00:03:28,242
+Your turn: find the option whose two faces make one of your opposite pairs. Check the yellow parts carefully!
+
+36
+00:03:28,492 --> 00:03:30,332
+Pause the video, and try!
+
+37
+00:03:33,582 --> 00:03:43,632
+Question 3. You make one straight cut across a rectangle of paper. Which number of angles can the shape NOT have?
+
+38
+00:03:44,082 --> 00:03:50,291
+Bridge: take a real sheet of paper, or picture one. It has four corners.
+
+39
+00:03:50,441 --> 00:03:55,200
+Make one straight cut, and count the corners of the piece you keep.
+
+40
+00:03:55,550 --> 00:04:02,443
+Watch out! Count the angles of the piece you keep, not the piece you throw away.
+
+41
+00:04:02,693 --> 00:04:06,203
+Slicer: split the cuts into three kinds.
+
+42
+00:04:06,353 --> 00:04:12,479
+Corner to corner. Side to the opposite side. And across one corner.
+
+43
+00:04:12,729 --> 00:04:16,608
+Count the angles for each kind, and write them down.
+
+44
+00:04:16,958 --> 00:04:22,830
+Your turn: which number of angles never showed up in any of your three cuts?
+
+45
+00:04:23,080 --> 00:04:24,920
+Pause the video, and try!
+
+46
+00:04:28,170 --> 00:04:32,987
+Question 4. Count the number of triangles in this picture.
+
+47
+00:04:33,337 --> 00:04:36,742
+Starter: begin with the corners of the square.
+
+48
+00:04:36,892 --> 00:04:41,935
+Look in each corner for a small space closed by three straight lines.
+
+49
+00:04:42,285 --> 00:04:49,770
+Slicer: then check the inside, part by part. Number each space that has three sides.
+
+50
+00:04:50,020 --> 00:04:54,056
+Then see if two spaces join to make a bigger triangle.
+
+51
+00:04:55,106 --> 00:05:01,897
+Your turn: count your numbered triangles. Did you check every space only once?
+
+52
+00:05:02,147 --> 00:05:03,987
+Pause the video, and try!
+
+53
+00:05:07,237 --> 00:05:10,732
+Question 5. Find the odd one out.
+
+54
+00:05:11,082 --> 00:05:15,634
+Echo: say what each shape shows, in your own words.
+
+55
+00:05:15,784 --> 00:05:21,789
+For example: a triangle, with T3 written inside. Do this for all four.
+
+56
+00:05:22,139 --> 00:05:25,904
+Roots: ask why T and 3 go with a triangle.
+
+57
+00:05:26,054 --> 00:05:30,614
+What does T stand for? And what does 3 count?
+
+58
+00:05:31,964 --> 00:05:35,449
+Test the same rule on S4, and P5.
+
+59
+00:05:35,699 --> 00:05:38,719
+Your turn: which shape breaks your rule?
+
+60
+00:05:38,969 --> 00:05:40,809
+Pause the video, and try!
+
+61
+00:05:44,059 --> 00:05:52,204
+Question 6. Every row follows the same theme. What comes in place of the question mark?
+
+62
+00:05:52,654 --> 00:05:58,585
+Translator: turn each shape into a number. Count its sides.
+
+63
+00:05:58,735 --> 00:06:03,276
+Write row one as three numbers: yellow, white, yellow.
+
+64
+00:06:03,626 --> 00:06:06,812
+Roots: ask why the white middle shape fits.
+
+65
+00:06:06,962 --> 00:06:10,211
+Does adding the two yellow numbers give the middle one?
+
+66
+00:06:11,261 --> 00:06:13,923
+Check that it works for row two as well.
+
+67
+00:06:14,273 --> 00:06:20,990
+Your turn: use the same rule on row three. Then count the sides of each option.
+
+68
+00:06:21,240 --> 00:06:23,081
+Pause the video, and try!
+
+69
+00:06:26,331 --> 00:06:35,791
+Question 7. No two faces that touch can have the same colour. What is the smallest number of colours you need?
+
+70
+00:06:36,241 --> 00:06:40,803
+Read the note: two faces are adjacent if they share an edge.
+
+71
+00:06:41,053 --> 00:06:48,583
+Bridge: picture a tent, or a Toblerone box. Two triangle ends, and three rectangle sides.
+
+72
+00:06:48,833 --> 00:06:55,227
+Watch out! Adjacent means sharing an edge, not just a corner.
+
+73
+00:06:55,577 --> 00:07:04,047
+Slicer: colour in parts. First the three rectangles. Does each one touch the other two?
+
+74
+00:07:04,897 --> 00:07:11,355
+Then the front triangle. Which faces does it touch? Then the back triangle.
+
+75
+00:07:11,705 --> 00:07:18,494
+Your turn: can the two triangles share a colour? Count the colours you used in all.
+
+76
+00:07:18,744 --> 00:07:20,583
+Pause the video, and try!
+
+77
+00:07:23,833 --> 00:07:28,779
+Question 8. Which shapes go in place of A and B?
+
+78
+00:07:29,029 --> 00:07:36,231
+No two shapes in the same row or column can have the same number of sides, pattern, or colour.
+
+79
+00:07:36,581 --> 00:07:39,760
+Read the note: some blocks may stay empty.
+
+80
+00:07:40,010 --> 00:07:42,105
+Starter: begin with A.
+
+81
+00:07:42,255 --> 00:07:49,970
+List what is already in its row, and in its column: the number of sides, any pattern, and the colour.
+
+82
+00:07:50,320 --> 00:07:56,409
+Slicer: make three checks for each option. Sides, pattern, colour.
+
+83
+00:07:56,559 --> 00:08:00,828
+Then do the same for B, using its own row and column.
+
+84
+00:08:01,078 --> 00:08:08,264
+Your turn: cross out any option that fails even one check, for A, or for B.
+
+85
+00:08:08,514 --> 00:08:10,354
+Pause the video, and try!
+
+86
+00:08:13,604 --> 00:08:22,451
+Question 9. Six cube blocks make these stairs. How many faces of the blocks can you NOT see?
+
+87
+00:08:22,901 --> 00:08:32,445
+Watch out! The question asks for the faces you cannot see. A face pressed against another cube is hidden.
+
+88
+00:08:32,795 --> 00:08:40,931
+Translator: turn the picture into a sum. There are six cubes, and each cube has six faces.
+
+89
+00:08:41,081 --> 00:08:43,727
+How many faces are there in all?
+
+90
+00:08:44,577 --> 00:08:49,434
+Slicer: split the stairs into the left column, and the right column.
+
+91
+00:08:49,584 --> 00:08:54,987
+For each cube, count the faces you can see. Front, top, or side?
+
+92
+00:08:55,337 --> 00:08:59,902
+Your turn: take the faces you can see away from all the faces.
+
+93
+00:09:00,152 --> 00:09:01,992
+Pause the video, and try!
+
+94
+00:09:05,242 --> 00:09:13,403
+Question 10. How many edges have a yellow dot at one end, but no red dot at the other end?
+
+95
+00:09:13,853 --> 00:09:23,805
+Vault: recall a pyramid with a square base. Four corners on the base, one corner at the top, and eight edges in all.
+
+96
+00:09:24,155 --> 00:09:32,757
+Watch out! Both conditions must be true: yellow at one end, and no red at the other.
+
+97
+00:09:33,107 --> 00:09:39,190
+Slicer: take one yellow dot at a time. Follow each edge that leaves it.
+
+98
+00:09:39,340 --> 00:09:44,505
+What is at the other end? Red, yellow, or no dot?
+
+99
+00:09:45,555 --> 00:09:50,491
+Your turn: count only the edges whose other end has no red dot.
+
+100
+00:09:50,741 --> 00:09:52,581
+Pause the video, and try!
+
+101
+00:09:55,831 --> 00:10:00,874
+Now, the Thinking Spot! A shape-placing puzzle with three rules.
+
+102
+00:10:01,224 --> 00:10:05,089
+Rule one: each square gets exactly one shape.
+
+103
+00:10:05,239 --> 00:10:09,437
+Rule two: a shape and its square cannot be the same colour.
+
+104
+00:10:09,587 --> 00:10:14,543
+Rule three: two squares joined by a line cannot hold the same shape.
+
+105
+00:10:14,893 --> 00:10:19,788
+Which option shows two shapes that are NOT next to each other at the end?
+
+106
+00:10:20,238 --> 00:10:28,498
+Starter: begin with the square that has the most lines joined to it. What colour of shape can it hold?
+
+107
+00:10:29,548 --> 00:10:39,350
+Slicer: place one shape at a time. Black squares take white shapes. Joined squares cannot hold the same shape.
+
+108
+00:10:39,600 --> 00:10:44,375
+If a choice gets stuck, go back, and try the other one.
+
+109
+00:10:44,725 --> 00:10:53,684
+Your turn: write your final row of six shapes. Then check each option: are the two shapes side by side?
+
+110
+00:10:53,934 --> 00:10:55,774
+Pause the video, and try!
+
+111
+00:10:59,024 --> 00:11:03,435
+Great thinking! Now, ten more questions to practise.
+
+112
+00:11:03,685 --> 00:11:09,114
+Each one has Dyna's two skills, and a your turn line, just like before.
+
+113
+00:11:10,364 --> 00:11:18,175
+Practice 1. A dice is shown in four positions. Which number is opposite four?
+
+114
+00:11:18,525 --> 00:11:22,116
+Starter: begin with the two views that show four.
+
+115
+00:11:22,266 --> 00:11:26,137
+Write down the numbers that sit next to four in them.
+
+116
+00:11:26,387 --> 00:11:31,147
+Slicer: a number next to four can never be opposite it.
+
+117
+00:11:31,297 --> 00:11:36,208
+Go through one to six, and cross out every number that touches four.
+
+118
+00:11:36,458 --> 00:11:41,539
+Your turn: which number never sits next to four, in any view?
+
+119
+00:11:41,689 --> 00:11:43,529
+Pause the video, and try!
+
+120
+00:11:46,779 --> 00:11:54,562
+Practice 2. This net is folded into a box. Which of the four boxes can it make?
+
+121
+00:11:54,912 --> 00:12:04,821
+Vault: use the folding rule. Two squares in a straight line, with exactly one square between them, end up opposite.
+
+122
+00:12:05,071 --> 00:12:07,279
+Find those pairs in the net.
+
+123
+00:12:07,529 --> 00:12:16,474
+Translator: number the six squares. After you have found the pairs, which square is left to be opposite X?
+
+124
+00:12:17,324 --> 00:12:22,025
+Two opposite faces can never be seen together on one box.
+
+125
+00:12:22,275 --> 00:12:28,518
+Your turn: check each box. Does it show two faces that must be opposite?
+
+126
+00:12:28,668 --> 00:12:30,508
+Pause the video, and try!
+
+127
+00:12:33,758 --> 00:12:40,960
+Practice 3. Another net, shaped like a cross. Which boxes can it make?
+
+128
+00:12:41,310 --> 00:12:44,504
+Translator: number the squares of the cross.
+
+129
+00:12:44,654 --> 00:12:52,122
+Write the three pairs that end up opposite: the triangle's pair, the circle's pair, and the last pair.
+
+130
+00:12:52,472 --> 00:13:01,478
+Slicer: check one box at a time. Does it show two faces from one of your opposite pairs, side by side?
+
+131
+00:13:01,928 --> 00:13:05,134
+If it does, that box cannot be made.
+
+132
+00:13:05,384 --> 00:13:11,392
+Your turn: which boxes are left? Find the option that names them.
+
+133
+00:13:11,542 --> 00:13:13,383
+Pause the video, and try!
+
+134
+00:13:16,633 --> 00:13:24,403
+Practice 4. A dice is shown in three positions. Which number is opposite one?
+
+135
+00:13:24,753 --> 00:13:28,374
+Starter: begin with the two views that show one.
+
+136
+00:13:28,524 --> 00:13:32,762
+Vault: a number that touches one can never be opposite it.
+
+137
+00:13:32,912 --> 00:13:35,433
+List every number you see next to one.
+
+138
+00:13:35,683 --> 00:13:40,142
+Your turn: which number from two to six is not on your list?
+
+139
+00:13:40,292 --> 00:13:42,132
+Pause the video, and try!
+
+140
+00:13:45,382 --> 00:13:53,844
+Practice 5. The six faces of a cube have six colours. Which three colours touch each other?
+
+141
+00:13:54,194 --> 00:13:58,035
+Slicer: place the colours one clue at a time.
+
+142
+00:13:58,185 --> 00:14:05,210
+Red is at the bottom, so black is on top. Green goes on one of the four sides.
+
+143
+00:14:05,460 --> 00:14:12,285
+Translator: draw the four side faces as a ring. Put blue between white and brown.
+
+144
+00:14:12,535 --> 00:14:15,373
+Then mark the colour opposite each face.
+
+145
+00:14:15,623 --> 00:14:20,818
+Three faces that meet at a corner never include an opposite pair.
+
+146
+00:14:21,068 --> 00:14:25,805
+Your turn: cross out each option that has an opposite pair.
+
+147
+00:14:25,955 --> 00:14:27,796
+Pause the video, and try!
+
+148
+00:14:31,046 --> 00:14:40,348
+Practice 6. A painted cube is cut into small cubes. How many small cubes have no paint at all?
+
+149
+00:14:40,698 --> 00:14:44,121
+Translator: count the dotted lines in the figure.
+
+150
+00:14:44,271 --> 00:14:48,817
+How many rows, columns and layers of small cubes do they make?
+
+151
+00:14:49,667 --> 00:14:54,548
+Slicer: every small cube on the outside has paint on it.
+
+152
+00:14:54,698 --> 00:15:00,133
+Peel off the outer layer in your head. Which cubes are left?
+
+153
+00:15:00,583 --> 00:15:05,731
+Your turn: count the cubes hiding inside, with no paint at all.
+
+154
+00:15:05,881 --> 00:15:07,722
+Pause the video, and try!
+
+155
+00:15:10,972 --> 00:15:22,893
+Practice 7. A big cube of one hundred and twenty-five small cubes loses a column at each corner. The rest is painted red, except the bottom.
+
+156
+00:15:23,243 --> 00:15:26,811
+How many small cubes have only one red face?
+
+157
+00:15:27,261 --> 00:15:36,711
+Slicer: split the solid into the top layer, and the four layers below it. Count in each part on its own.
+
+158
+00:15:36,961 --> 00:15:41,172
+Roots: ask why a cube gets more than one red face.
+
+159
+00:15:41,322 --> 00:15:49,503
+It sits on an edge, or next to a removed corner column. Only cubes that show just one face count.
+
+160
+00:15:49,853 --> 00:15:56,346
+Your turn: add the one-face cubes from the top layer, and from the sides of the lower layers.
+
+161
+00:15:56,496 --> 00:15:58,336
+Pause the video, and try!
+
+162
+00:16:01,586 --> 00:16:09,031
+Practice 8. Three letters are alike in some way. Find the odd one out.
+
+163
+00:16:09,381 --> 00:16:12,907
+Roots: find what three of the letters share.
+
+164
+00:16:13,057 --> 00:16:19,051
+Look at the lines that make each letter. Are they straight, or curved?
+
+165
+00:16:19,701 --> 00:16:27,355
+Echo: say each letter in your own words. For example: T is made of two straight lines.
+
+166
+00:16:27,605 --> 00:16:31,382
+Your turn: which letter is made in a different way?
+
+167
+00:16:31,532 --> 00:16:33,372
+Pause the video, and try!
+
+168
+00:16:36,622 --> 00:16:42,866
+Practice 9. Again, one figure is different. Which one?
+
+169
+00:16:43,216 --> 00:16:50,052
+Roots: find what three figures share. Each one is a shape inside the same shape.
+
+170
+00:16:50,302 --> 00:16:52,933
+What do their sides have in common?
+
+171
+00:16:53,583 --> 00:16:59,779
+Vault: recall what you know about the sides of a square, a triangle, and a pentagon.
+
+172
+00:16:59,929 --> 00:17:03,003
+Now look at the sides of the last figure.
+
+173
+00:17:03,253 --> 00:17:06,658
+Your turn: which figure does not follow the rule?
+
+174
+00:17:06,808 --> 00:17:08,648
+Pause the video, and try!
+
+175
+00:17:11,898 --> 00:17:20,719
+Practice 10. Four men, four wives, and four cities. Which wife and city go with Tarun?
+
+176
+00:17:21,069 --> 00:17:26,001
+Clue one: in a couple and their city, no two first letters match.
+
+177
+00:17:26,251 --> 00:17:33,950
+Starter: begin with Sunder. Clue three takes away two cities, and clue one takes away one more.
+
+178
+00:17:34,200 --> 00:17:35,597
+Where must he live?
+
+179
+00:17:36,447 --> 00:17:47,334
+Slicer: fill a small table, man by man: wife, and city. Use one clue at a time, and clue one for every row.
+
+180
+00:17:47,584 --> 00:17:53,136
+Your turn: fill in Tarun's row last. Which option matches it?
+
+181
+00:17:53,286 --> 00:17:55,126
+Pause the video, and try!
+
+182
+00:17:58,376 --> 00:18:04,784
+Still stuck? Scan the Dyna QR in your ThinkBook, and tap AI tutoring.
+
+183
+00:18:05,034 --> 00:18:08,798
+Find the question by its number, or its Q-ID.
+
+184
+00:18:08,948 --> 00:18:15,109
+Dyna coaches you, one step at a time. The last step is yours.
+
+185
+00:18:16,359 --> 00:18:20,449
+Well done, young thinkers! That's Chapter 1.
+
+186
+00:18:20,699 --> 00:18:23,733
+Remember: read, mark, draw, check.
+
+187
+00:18:23,983 --> 00:18:28,907
+Think first, answer later. See you in Chapter 2!

@@ -1,0 +1,771 @@
+1
+00:00:01,500 --> 00:00:03,260
+Hello, young thinkers!
+
+2
+00:00:03,460 --> 00:00:07,785
+Atul Sir, your Thinking Mentor, has guided this lesson.
+
+3
+00:00:08,185 --> 00:00:12,031
+Today: Chapter 1. What's in a Name?
+
+4
+00:00:12,381 --> 00:00:18,550
+Number names, letters, and a few clever puzzles. Ready? Let's go!
+
+5
+00:00:19,800 --> 00:00:22,534
+First, four things you need to know.
+
+6
+00:00:22,884 --> 00:00:30,671
+One. Spell the number names, from zero to twenty, and the tens, like thirty and fifty.
+
+7
+00:00:30,971 --> 00:00:39,004
+Two. The vowels are A, E, I, O, U. All other letters are consonants.
+
+8
+00:00:39,304 --> 00:00:48,776
+Three. A B C order. Look at the first letter. Same first letter? Look at the second.
+
+9
+00:00:49,076 --> 00:00:59,056
+Four. Count every letter, even when it repeats. N, I, N, E has four letters, not three.
+
+10
+00:00:59,506 --> 00:01:02,219
+In your ThinkBook, tick each one you know!
+
+11
+00:01:03,469 --> 00:01:06,931
+Use the same four steps for every question.
+
+12
+00:01:07,181 --> 00:01:10,975
+Read: what is given? Read the Note too.
+
+13
+00:01:11,125 --> 00:01:15,364
+Mark: underline what is asked, and number the clues.
+
+14
+00:01:15,514 --> 00:01:18,713
+Write: write the number names of the options.
+
+15
+00:01:18,863 --> 00:01:22,261
+Check: test every option against every clue.
+
+16
+00:01:22,711 --> 00:01:27,166
+Every question in your ThinkBook has a Dyna Thinking Coach box.
+
+17
+00:01:27,316 --> 00:01:33,907
+Try it on your own first. Stuck? Read Dyna's two thinking skills.
+
+18
+00:01:34,057 --> 00:01:40,323
+Then it's your turn: take the last step, and write your answer in the box.
+
+19
+00:01:41,573 --> 00:01:48,019
+Question 1. Find the largest number name hidden in this long row of letters.
+
+20
+00:01:48,469 --> 00:01:54,341
+Dyna's first skill: Starter. Don't start with the long string.
+
+21
+00:01:54,491 --> 00:01:59,679
+Start with the options. Sixty, six, twenty, seventy.
+
+22
+00:01:59,829 --> 00:02:04,352
+The question wants the largest, so hunt for the biggest name first.
+
+23
+00:02:04,702 --> 00:02:10,265
+Watch out! The letters must sit together, side by side.
+
+24
+00:02:10,515 --> 00:02:18,112
+I see S, E, V, E, N here. Do the letters T, Y come right after it?
+
+25
+00:02:19,462 --> 00:02:27,527
+Your turn: go down your list from biggest to smallest. The first name you find complete is your answer.
+
+26
+00:02:27,777 --> 00:02:29,617
+Pause the video, and try!
+
+27
+00:02:32,867 --> 00:02:36,689
+Question 2. Let's find Roy's favourite number!
+
+28
+00:02:37,039 --> 00:02:40,290
+Slicer: slice the clue into two checks.
+
+29
+00:02:40,440 --> 00:02:47,931
+Check one: does the name have three letters? Two, six, ten, one. They all pass.
+
+30
+00:02:48,281 --> 00:02:50,487
+So check two must do the work.
+
+31
+00:02:50,637 --> 00:02:56,848
+In a three-letter name, vowels double the consonants means two vowels, and one consonant.
+
+32
+00:02:57,198 --> 00:03:04,442
+Vault: the vowels are A, E, I, O, U. Write each name, and circle its vowels.
+
+33
+00:03:04,692 --> 00:03:08,975
+Your turn: which name has exactly two circled letters?
+
+34
+00:03:09,225 --> 00:03:11,065
+Pause the video, and try!
+
+35
+00:03:14,315 --> 00:03:21,219
+Question 3. Look at the balloons and the tags. Can you spot the rule?
+
+36
+00:03:21,669 --> 00:03:28,723
+Echo: say box one in your own words. Balloons 8 and 5 became FIVE 8.
+
+37
+00:03:28,973 --> 00:03:34,117
+Which balloon's number became a word: the black one, or the white one?
+
+38
+00:03:34,367 --> 00:03:37,158
+And which number comes first in the tag?
+
+39
+00:03:37,508 --> 00:03:46,504
+Translator: turn your sentence into a rule. Black balloon in words, then white balloon as a digit.
+
+40
+00:03:46,754 --> 00:03:52,740
+Test it on FOUR 2, and SIX 7. Does it work both times?
+
+41
+00:03:53,190 --> 00:04:01,017
+Your turn: in the last box, find the black balloon first. Use your rule, and build the tag.
+
+42
+00:04:01,267 --> 00:04:03,107
+Pause the video, and try!
+
+43
+00:04:06,357 --> 00:04:12,662
+Question 4. Words and numbers together. Let's crack this rule.
+
+44
+00:04:13,012 --> 00:04:17,386
+Echo: read one, three, gives one two three, aloud.
+
+45
+00:04:17,536 --> 00:04:22,915
+What does the word One tell you? What does the digit three tell you?
+
+46
+00:04:24,165 --> 00:04:30,905
+Translator: turn it into steps. Step one: start at the number in the word.
+
+47
+00:04:31,055 --> 00:04:36,981
+Step two: count on, until you have written as many numbers as the digit says.
+
+48
+00:04:37,231 --> 00:04:44,361
+Check it. Six, four, gives six, seven, eight, nine. That is four numbers.
+
+49
+00:04:44,711 --> 00:04:53,031
+Your turn: do Four, three, and count how many numbers you wrote. Some options look very alike!
+
+50
+00:04:53,281 --> 00:04:55,122
+Pause the video, and try!
+
+51
+00:04:58,372 --> 00:05:05,378
+Question 5. Shapes go in, and one shape comes out. Which one?
+
+52
+00:05:05,828 --> 00:05:12,476
+Echo: count in box one. Two black squares, three triangles with a hole, one pentagon.
+
+53
+00:05:12,726 --> 00:05:20,496
+The triangle came out. Now say the rule: does the shape that appears the most come out, or the least?
+
+54
+00:05:20,946 --> 00:05:24,354
+Check that the rule works for boxes two and three.
+
+55
+00:05:24,704 --> 00:05:34,335
+Slicer: slice box four into groups. Two shapes match only if the outside and the mark inside are both the same.
+
+56
+00:05:34,585 --> 00:05:41,239
+Your turn: which group is the biggest? Find that exact shape in the options.
+
+57
+00:05:41,489 --> 00:05:43,329
+Pause the video, and try!
+
+58
+00:05:46,579 --> 00:05:50,115
+Question 6. Find the odd one out.
+
+59
+00:05:50,465 --> 00:05:57,693
+Bridge: link it to your own street. Which of these have you seen go past your school gate?
+
+60
+00:05:58,143 --> 00:06:01,899
+Roots: ask why three of them belong together.
+
+61
+00:06:02,049 --> 00:06:09,398
+For each picture ask: where does it travel? On a road, on water, or in the air?
+
+62
+00:06:09,748 --> 00:06:17,620
+Your turn: three pictures share one answer. The one with a different answer is the odd one out.
+
+63
+00:06:17,870 --> 00:06:19,710
+Pause the video, and try!
+
+64
+00:06:22,960 --> 00:06:28,605
+Question 7. Which number name comes second in dictionary order?
+
+65
+00:06:29,055 --> 00:06:35,080
+Vault: how does a dictionary put words in order? Look at the first letter.
+
+66
+00:06:35,230 --> 00:06:39,462
+If two first letters are the same, look at the second letter.
+
+67
+00:06:39,812 --> 00:06:45,357
+Translator: turn the numbers into words. Five, six, eight, nine.
+
+68
+00:06:45,507 --> 00:06:52,245
+Circle the first letters: F, S, E, N. Put these four letters in A B C order.
+
+69
+00:06:52,495 --> 00:06:59,223
+Your turn: which word is in second place? Now change it back into a number.
+
+70
+00:06:59,473 --> 00:07:01,313
+Pause the video, and try!
+
+71
+00:07:04,563 --> 00:07:08,647
+Question 8. Each shape has a letter in it.
+
+72
+00:07:08,797 --> 00:07:13,336
+Which number name can you make from the letters in the circles only?
+
+73
+00:07:13,786 --> 00:07:19,661
+Starter: begin by finding the true circles. Look very closely.
+
+74
+00:07:19,811 --> 00:07:26,034
+Some shapes have a pointed corner, or flat sides. They are not circles.
+
+75
+00:07:26,284 --> 00:07:34,553
+Watch out! Use only the letters in the circles. Not even the O in another shape.
+
+76
+00:07:34,903 --> 00:07:41,932
+Slicer: take one option at a time. Tick each letter if it is on your circle list.
+
+77
+00:07:42,082 --> 00:07:47,172
+If a letter appears twice in the name, you need it in two circles.
+
+78
+00:07:47,422 --> 00:07:51,300
+Your turn: which name gets a tick on every letter?
+
+79
+00:07:51,550 --> 00:07:53,390
+Pause the video, and try!
+
+80
+00:07:56,640 --> 00:08:01,887
+Question 9. Which name is hiding in this group of letters?
+
+81
+00:08:02,238 --> 00:08:08,550
+Starter: begin with the options, not the string. Two, seven, three, eight.
+
+82
+00:08:08,800 --> 00:08:15,557
+Watch out! Look for the whole name, letter after letter, in the same order.
+
+83
+00:08:15,907 --> 00:08:23,594
+Slicer: read the string slowly with your finger, in small chunks. Mark the traps with a slash.
+
+84
+00:08:23,744 --> 00:08:33,920
+T, W, L, V, E is twelve with one letter missing. Look for more traps: a missing letter, or two letters swapped.
+
+85
+00:08:34,170 --> 00:08:40,392
+Your turn: which option's name appears complete, with nothing missing or swapped?
+
+86
+00:08:40,642 --> 00:08:42,482
+Pause the video, and try!
+
+87
+00:08:45,732 --> 00:08:52,167
+Question 10. Which number name CANNOT be spelt with the letters in this picture?
+
+88
+00:08:52,617 --> 00:08:59,643
+Starter: list every letter in the picture. Letters hide inside other letters!
+
+89
+00:08:59,793 --> 00:09:07,592
+Trace the lines with your finger. Can you spot an F, an L, a V or an I hiding inside?
+
+90
+00:09:08,042 --> 00:09:12,857
+Watch out! A letter can be used again and again.
+
+91
+00:09:13,107 --> 00:09:19,962
+Slicer: take one option at a time, spell it, and tick each letter that is on your list.
+
+92
+00:09:20,212 --> 00:09:27,664
+Your turn: is there a name with a letter you cannot tick at all? That one cannot be spelt.
+
+93
+00:09:27,914 --> 00:09:29,755
+Pause the video, and try!
+
+94
+00:09:33,005 --> 00:09:38,083
+Question 11. What comes in place of the question mark?
+
+95
+00:09:38,433 --> 00:09:47,852
+Roots: ask why the diamond in term one is three. The boxes are 1 and two. One plus two is three.
+
+96
+00:09:48,102 --> 00:09:55,817
+Is seven, in term two, also the sum of its two boxes? Check terms three and four too.
+
+97
+00:09:56,267 --> 00:10:00,561
+Slicer: slice the series into three small rules.
+
+98
+00:10:00,711 --> 00:10:12,984
+One: the boxes. 1 two, 3 four, 5 six, 7 eight. What pair comes next? Which part is a digit, and which a word?
+
+99
+00:10:13,234 --> 00:10:19,523
+Two: the diamond value is the sum. Has it been a digit, or a word, in turn?
+
+100
+00:10:19,773 --> 00:10:24,395
+Three: the diamond's place. Below, above, below, above.
+
+101
+00:10:24,745 --> 00:10:34,138
+Your turn: check each option against all three rules. Cross out any option that breaks even one rule.
+
+102
+00:10:34,388 --> 00:10:36,228
+Pause the video, and try!
+
+103
+00:10:39,478 --> 00:10:44,534
+Question 12. Which number name has exactly one vowel?
+
+104
+00:10:44,884 --> 00:10:50,795
+Translator: turn each number into its word. One, two, five, nine.
+
+105
+00:10:50,945 --> 00:10:58,290
+Vault: vowels are A, E, I, O, U. Circle the vowels in each word, and count them.
+
+106
+00:10:58,540 --> 00:11:02,314
+Exactly one means one circle, not two.
+
+107
+00:11:02,564 --> 00:11:06,666
+Your turn: which word has only one circled letter?
+
+108
+00:11:06,916 --> 00:11:08,756
+Pause the video, and try!
+
+109
+00:11:12,006 --> 00:11:18,937
+Question 13. X is a single-digit number with exactly five letters in its name.
+
+110
+00:11:19,087 --> 00:11:21,789
+How many different values can X have?
+
+111
+00:11:22,239 --> 00:11:32,096
+Translator: single digit means zero to nine. Write all ten names in a list. Don't forget zero!
+
+112
+00:11:32,346 --> 00:11:39,861
+Slicer: sort your list into three groups. Three letters, four letters, five letters.
+
+113
+00:11:40,011 --> 00:11:48,099
+Watch out! Count every letter, even repeats. Two E's in a name count as two.
+
+114
+00:11:48,449 --> 00:11:56,837
+Your turn: how many names are in the five-letter group? The question asks how many, not which ones.
+
+115
+00:11:57,087 --> 00:11:58,927
+Pause the video, and try!
+
+116
+00:12:02,177 --> 00:12:06,578
+Now, the Thinking Spot! Three friends, and a movie.
+
+117
+00:12:06,928 --> 00:12:10,622
+Raj, Aryan and Rahul went on different days.
+
+118
+00:12:10,772 --> 00:12:19,118
+Translator: turn the story into a table. One row for each name, one column for each day.
+
+119
+00:12:19,368 --> 00:12:22,133
+Slicer: fill one clue at a time.
+
+120
+00:12:22,283 --> 00:12:28,056
+Raj did not go on Monday, Wednesday or Thursday. Put crosses there.
+
+121
+00:12:28,206 --> 00:12:33,674
+Aryan went on Friday. Rahul went on Sunday. Tick those.
+
+122
+00:12:33,824 --> 00:12:39,124
+They went on different days, so Raj gets a cross on those days too.
+
+123
+00:12:39,474 --> 00:12:47,667
+Your turn: which days are still empty in Raj's row? Read all four options before you choose.
+
+124
+00:12:47,817 --> 00:12:51,066
+One option may name more than one day.
+
+125
+00:12:51,316 --> 00:12:53,156
+Pause the video, and try!
+
+126
+00:12:56,406 --> 00:13:00,817
+Great thinking! Now, ten more questions to practise.
+
+127
+00:13:01,067 --> 00:13:06,494
+Each one has Dyna's two skills, and a your turn line, just like before.
+
+128
+00:13:07,744 --> 00:13:14,882
+Practice 1. If A is one, B is two, C is three, how is FLOWER written?
+
+129
+00:13:15,232 --> 00:13:24,367
+Translator: turn each letter into its place in the A B C. A is one and B is two, so F is six.
+
+130
+00:13:24,517 --> 00:13:28,300
+Count on to find L, O, W, E and R.
+
+131
+00:13:28,550 --> 00:13:39,220
+Slicer: do one letter at a time. Write the six numbers side by side, with no gaps, in the order of the letters.
+
+132
+00:13:39,470 --> 00:13:44,750
+Your turn: match your long number with the options, digit by digit.
+
+133
+00:13:44,900 --> 00:13:46,740
+Pause the video, and try!
+
+134
+00:13:49,990 --> 00:14:00,579
+Practice 2. One, five, seven, eight, nine is written A X B T C. Two, three, four, six is M P D U.
+
+135
+00:14:00,829 --> 00:14:04,902
+How is two, three, five, four, nine written?
+
+136
+00:14:05,252 --> 00:14:11,812
+Starter: start with the two clues. Pair each digit with the letter under it.
+
+137
+00:14:11,962 --> 00:14:19,136
+One is A, five is X, seven is B, and so on. Do the second clue the same way.
+
+138
+00:14:19,386 --> 00:14:31,249
+Slicer: now take two, three, five, four, nine, one digit at a time. Find each digit in your list, and write its letter, in order.
+
+139
+00:14:31,499 --> 00:14:37,980
+Your turn: read your five letters, and find the option that matches exactly.
+
+140
+00:14:38,130 --> 00:14:39,970
+Pause the video, and try!
+
+141
+00:14:43,220 --> 00:14:51,395
+Practice 3. Three sentences, and their secret codes. What is the code for "there"?
+
+142
+00:14:51,745 --> 00:14:59,531
+Starter: begin with a word that is in two sentences. "Is" is in sentence one, and sentence two.
+
+143
+00:14:59,681 --> 00:15:02,849
+Which code word is in both of those codes?
+
+144
+00:15:03,299 --> 00:15:07,969
+Slicer: do the same for "something", in sentences two and three.
+
+145
+00:15:08,119 --> 00:15:12,233
+Now you know two of the three codes in "nso ons lin".
+
+146
+00:15:12,483 --> 00:15:16,122
+Your turn: which code word is left for "there"?
+
+147
+00:15:16,272 --> 00:15:18,112
+Pause the video, and try!
+
+148
+00:15:21,362 --> 00:15:29,445
+Practice 4. TRAINS is coded as R T I A S N. How is PISTOL coded?
+
+149
+00:15:29,795 --> 00:15:36,709
+Roots: find the rule. Look at TRAINS in pairs: T R, AI, N S.
+
+150
+00:15:36,859 --> 00:15:43,132
+In the code they are R T, I A, S N. What happens to each pair?
+
+151
+00:15:43,582 --> 00:15:52,719
+Slicer: split PISTOL into pairs too. P I, S T, O L. Use the rule on one pair at a time.
+
+152
+00:15:52,969 --> 00:15:59,257
+Your turn: join your three new pairs, and find that word in the options.
+
+153
+00:15:59,407 --> 00:16:01,247
+Pause the video, and try!
+
+154
+00:16:04,497 --> 00:16:11,745
+Practice 5. RAT is forty-two, and CAT is fifty-seven. What is LATE?
+
+155
+00:16:12,095 --> 00:16:20,582
+Roots: with A as one, RAT is eighteen plus one plus twenty. That is thirty-nine, not forty-two.
+
+156
+00:16:20,832 --> 00:16:27,690
+So try counting from the end. Z is one, Y is two, X is three.
+
+157
+00:16:27,840 --> 00:16:32,713
+Does RAT make forty-two now? Does CAT make fifty-seven?
+
+158
+00:16:33,563 --> 00:16:42,838
+Translator: turn LATE into four numbers with the rule that works. L, A, T and E, each counted from Z.
+
+159
+00:16:43,088 --> 00:16:48,761
+Your turn: add your four numbers. Which option is your total?
+
+160
+00:16:48,911 --> 00:16:50,751
+Pause the video, and try!
+
+161
+00:16:54,001 --> 00:16:59,216
+Practice 6. Put these six words in dictionary order.
+
+162
+00:16:59,566 --> 00:17:03,944
+Vault: dictionary order means comparing letter by letter.
+
+163
+00:17:04,094 --> 00:17:12,915
+All six start with P R E, so the fourth letter decides first. Preach and Prelude are easy to place.
+
+164
+00:17:13,165 --> 00:17:24,138
+Slicer: now sort the four P R E C words. Look at the next letter, E or I, then the next, until each word has its place.
+
+165
+00:17:24,388 --> 00:17:30,973
+Your turn: write the six numbers in your order, and find the matching option.
+
+166
+00:17:31,123 --> 00:17:32,963
+Pause the video, and try!
+
+167
+00:17:36,213 --> 00:17:42,258
+Practice 7. Which word can be made from the letters of RATIONALISATION?
+
+168
+00:17:42,608 --> 00:17:52,279
+Starter: begin with the long word. Write each letter, and how many times it appears. A appears three times.
+
+169
+00:17:52,529 --> 00:17:58,068
+Slicer: check one option at a time. Tick each letter you use.
+
+170
+00:17:58,218 --> 00:18:03,632
+Cross the option out if it needs a letter that is missing, or used up.
+
+171
+00:18:03,882 --> 00:18:07,858
+Your turn: which option still has every letter ticked?
+
+172
+00:18:08,008 --> 00:18:09,848
+Pause the video, and try!
+
+173
+00:18:13,098 --> 00:18:21,115
+Practice 8. Apple, carrot, orange, guava. Which one is least like the others?
+
+174
+00:18:21,465 --> 00:18:28,054
+Bridge: think of a fruit shop, and a vegetable shop. Where would you buy each one?
+
+175
+00:18:28,404 --> 00:18:36,493
+Roots: find what three of the words share. The odd one out is the one that does not share it.
+
+176
+00:18:36,743 --> 00:18:40,464
+Your turn: which word belongs in the other shop?
+
+177
+00:18:40,614 --> 00:18:42,454
+Pause the video, and try!
+
+178
+00:18:45,704 --> 00:18:55,911
+Practice 9. Twenty-seven, eighteen, fifteen, fourteen. Three are alike. Which one is different?
+
+179
+00:18:56,261 --> 00:19:02,388
+Vault: open your times tables. In which tables do these four numbers appear?
+
+180
+00:19:02,738 --> 00:19:10,557
+Roots: find a rule that fits three of the numbers. Then test it on the fourth one too.
+
+181
+00:19:10,807 --> 00:19:13,741
+Your turn: which number breaks the rule?
+
+182
+00:19:13,891 --> 00:19:15,731
+Pause the video, and try!
+
+183
+00:19:18,981 --> 00:19:27,137
+Practice 10. Seven, twelve, nineteen, twenty-eight, thirty-nine. What comes next?
+
+184
+00:19:27,487 --> 00:19:37,052
+Slicer: find the gap between neighbours. Seven to twelve, twelve to nineteen, and so on. Write each gap.
+
+185
+00:19:37,402 --> 00:19:45,171
+Roots: look at the gaps. How do they grow? Use that rule to find the next gap.
+
+186
+00:19:45,421 --> 00:19:51,190
+Your turn: add the next gap to thirty-nine. Which option is it?
+
+187
+00:19:51,340 --> 00:19:53,181
+Pause the video, and try!
+
+188
+00:19:56,431 --> 00:20:02,839
+Still stuck? Scan the Dyna QR in your ThinkBook, and tap AI tutoring.
+
+189
+00:20:03,089 --> 00:20:06,853
+Find the question by its number, or its Q-ID.
+
+190
+00:20:07,003 --> 00:20:13,164
+Dyna coaches you, one step at a time. The last step is yours.
+
+191
+00:20:14,414 --> 00:20:18,504
+Well done, young thinkers! That's Chapter 1.
+
+192
+00:20:18,754 --> 00:20:21,779
+Remember: read, mark, write, check.
+
+193
+00:20:22,029 --> 00:20:26,954
+Think first, answer later. See you in Chapter 2!
