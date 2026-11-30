@@ -9,3 +9,4 @@ __pycache__/
 inputs/
 # lecture videos live on YouTube; keep them out of Git
 *.mp4
+_to_delete/
