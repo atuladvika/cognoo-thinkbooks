@@ -1,29 +1,38 @@
-<!-- Inside back cover (card stock). Notes section removed 24 Nov 2026; text re-spaced to fill the page. -->
-<div class="ov ib">
+<!-- Practice questions in the chapter-question style (from _class/practice_c3.py) -->
+<div class="ov">
 <style>
-.ib .ttl{position:absolute;left:46.9pt;top:122pt;font-size:28pt;font-weight:700;line-height:38pt;white-space:nowrap}
-.ib .ttl span{color:var(--ocean)}
-.ib .card{position:absolute;left:46.9pt;width:518.3pt;background:var(--mint);border-radius:9pt;padding:38pt 34pt}
-.ib .card.dy{border-left:5pt solid var(--ocean)}
-.ib p.body{font-size:14pt;line-height:24pt}
-.ib p.body b{color:var(--ocean)}
-.ib p.body + p.body{margin-top:18pt}
-.ib .fade{height:34pt;margin:26pt 0;border-radius:5pt;background:linear-gradient(90deg,#1E436D 0%,#007FA3 50%,#00CFB4 100%);color:#fff;font-size:12pt;font-weight:700;letter-spacing:.16em;display:flex;align-items:center;justify-content:center;gap:10pt}
-.ib .fade i{font-style:normal;color:var(--turq)}
-.ib .hd{display:flex;align-items:center;gap:9pt;margin-bottom:20pt}
-.ib .hd .bar{flex:none;width:5pt;height:21pt;border-radius:2.5pt;background:var(--turq)}
-.ib .hd h3{font-size:19pt;font-weight:700;line-height:26pt;white-space:nowrap}
-.ib .hd h3 span{color:var(--ocean)}
+.pq{position:relative;font-family:Poppins;color:#1e436d}
+.pq .bd{position:absolute;left:-28.5pt;top:-3pt;width:21pt;height:21pt;border-radius:50%;background:#1e436d;color:#fff;font-size:10.12pt;font-weight:700;display:flex;align-items:center;justify-content:center}
+.pq .qt{font-size:9.15pt;font-weight:700;line-height:13.5pt;padding-right:52pt}
+.pq .qid{position:absolute;right:0;top:1pt;font-size:6.45pt;color:#007fa3}
+.pq .strip{display:inline-block;margin-top:6pt;background:#d6f7f3;border-radius:3pt;padding:3pt 8pt;font-size:9.15pt;line-height:13pt}
+.pq .word{margin-top:3pt;font-size:9.15pt;font-weight:700;letter-spacing:.14em;color:#007fa3}
+.pq .op{display:flex;align-items:center;margin-top:9pt;height:17.2pt;font-size:9.15pt}
+.pq .op span{width:105pt} .pq .op b{color:#007fa3;margin-right:4.5pt}
+.pq .ma{margin-left:auto;display:flex;align-items:center;gap:7pt;font-size:7.5pt;font-weight:500;color:#007fa3;width:auto}
+.pq .ma i{display:block;width:21.8pt;height:17.2pt;box-sizing:border-box;border:1pt solid #1e436d;border-radius:4pt}
+.pq .dy{margin-top:6pt;background:#d6f7f3;border-left:1.9pt solid #00cfb4;border-radius:7pt;padding:6pt 10.5pt 5.2pt 12.4pt}
+.pq .dy .h{display:flex;align-items:center;gap:5pt;font-size:9.38pt;font-weight:700;color:#007fa3;height:14pt;padding-left:1.6pt}
+.pq .dy .r{display:flex;border-top:.75pt dashed #cccccc;padding:5pt 0 6pt}
+.pq .dy .ic{flex:none;width:21pt;height:21pt}
+.pq .dy .ic img{width:21pt;height:21pt;display:block}
+.pq .dy .sk{flex:none;width:85.5pt;box-sizing:border-box;padding:0 6pt 0 4.5pt;line-height:8pt}
+.pq .dy .sk b{display:block;font-size:8.25pt;line-height:10pt} .pq .dy .sk span{font-size:6.29pt;color:#007fa3;line-height:7.5pt;display:block}
+.pq .dy .g{font-size:8.1pt;line-height:11.6pt}
+.pq .dy .yt{display:flex;align-items:center;gap:6pt;border-top:.75pt dashed #cccccc;padding-top:5pt}
+.pq .dy .yt span{flex:none;background:#00cfb4;border-radius:6pt;width:58.5pt;height:11.3pt;font-size:7.12pt;font-weight:700;display:flex;align-items:center;justify-content:center}
+.pq .dy .yt div{font-size:8.18pt;font-weight:700;line-height:11pt}
+.tsp{position:relative;border:1pt dashed #cccccc;border-radius:8pt;overflow:hidden;min-height:0}
+.tsp .l{position:absolute;left:13pt;top:9pt;font-family:Poppins;font-size:7.5pt;font-weight:700;letter-spacing:.18em;color:#007fa3;background:#fff;padding:0 3pt}
 </style>
-<div class="ttl">A Common <span>Thinking Language</span></div>
-<div class="card" style="top:188pt">
- <p class="body">The ThinkBook uses a small set of reusable <b>thinking tools</b> that help children approach any problem with clarity. The same tools work in every chapter and in every subject.</p>
- <div class="fade">SAME TOOLS <i>•</i> EVERY CHAPTER <i>•</i> EVERY SUBJECT</div>
- <p class="body">These tools give students, parents and teachers a shared language, making support at home and in class more consistent.</p>
-</div>
-<div class="card dy" id="dy" style="top:520pt">
- <div class="hd"><div class="bar"></div><h3>Dyna Thinking Coach, <span>Thoughtfully Designed</span></h3></div>
- <p class="body">When a child is stuck, <b>Dyna, the Thinking Coach</b>, guides them with questions and hints, 24×7. Dyna never simply hands over the answer.</p>
- <p class="body">Developed in line with <i>NEP 2020</i> and <i>NCF-SE 2023</i>, which give Computational Thinking a central place in school learning from the early years.</p>
-</div>
+<div class="abs" style="left:534.67pt;top:807.73pt;width:34pt;height:21pt;box-sizing:border-box;border:1.1pt solid #00cfb4;background:#d6f7f3;border-radius:6pt;display:flex;align-items:center;justify-content:center;font-family:Poppins;font-weight:700;font-size:10.49pt;color:#1e436d">21</div><div class="abs" style="left:76.9pt;top:80pt;width:487.5pt;height:717pt;display:flex;flex-direction:column"><div style="margin-bottom:21pt"><div class="pq"><div class="bd">9</div><div class="qid">Q-ID 108026</div><div class="qt">In the question four numbers are given; out of these, three are alike in some way but the rest one is different. Choose the one which is different from the others.</div><div class="op"><span><b>a)</b>27</span><span><b>b)</b>18</span><span><b>c)</b>15</span><span><b>d)</b>14</span><span class="ma">My answer<i></i></span></div><div class="dy"><div class="h"><img src="assets/dyna_face.png" style="width:12.75pt;height:12.75pt;display:block">Dyna Thinking Coach</div><div class="r"><div class="ic"><img src="assets/icons/icon_vault.png"></div><div class="sk"><b>Vault</b><span>pick what you already know</span></div><div class="g">Open your times tables. In which tables do <b>27, 18, 15 and 14</b> appear?</div></div><div class="r"><div class="ic"><img src="assets/icons/icon_roots.png"></div><div class="sk"><b>Roots</b><span>ask why it works</span></div><div class="g">Find a rule that fits <b>three</b> of the numbers. Then test it on the fourth one too.</div></div><div class="yt"><span>YOUR TURN</span><div>Which number breaks the rule?</div></div></div></div></div><div style="margin-bottom:21pt"><div class="pq"><div class="bd">10</div><div class="qid">Q-ID 107845</div><div class="qt">Complete the series: 7, 12, 19, 28, 39, ___</div><div class="op"><span><b>a)</b>49</span><span><b>b)</b>57</span><span><b>c)</b>50</span><span><b>d)</b>52</span><span class="ma">My answer<i></i></span></div><div class="dy"><div class="h"><img src="assets/dyna_face.png" style="width:12.75pt;height:12.75pt;display:block">Dyna Thinking Coach</div><div class="r"><div class="ic"><img src="assets/icons/icon_slicer.png"></div><div class="sk"><b>Slicer</b><span>break it into small parts</span></div><div class="g">Find the <b>gap</b> between neighbours: 7 to 12, 12 to 19, 19 to 28, 28 to 39. Write each gap.</div></div><div class="r"><div class="ic"><img src="assets/icons/icon_roots.png"></div><div class="sk"><b>Roots</b><span>ask why it works</span></div><div class="g">Look at the gaps. <b>How do they grow?</b> Use that rule to find the next gap.</div></div><div class="yt"><span>YOUR TURN</span><div>Add the next gap to 39. Which option is it?</div></div></div></div></div><div style="flex:1;display:flex;flex-direction:column;gap:12pt"><div style="margin-left:-28.5pt;flex:1;display:flex"><div class="tsp" style="flex:1"><svg style="position:absolute;inset:0" width="100%" height="100%"><defs><pattern id="dots21" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="6.5" cy="6.5" r=".8" fill="#cccccc"/></pattern></defs><rect width="100%" height="100%" fill="url(#dots21)"/></svg><div class="l">MY THINKING SPACE</div></div></div><div style="position:relative;border:1.4pt solid #007fa3;border-radius:10pt;padding:12pt 14pt;height:118pt;box-sizing:border-box;margin-left:-28.5pt;font-family:Poppins;color:#1e436d">
+  <div style="font-size:11.2pt;font-weight:700;color:#007fa3;margin-bottom:6pt">How did I do?</div>
+  <div style="font-size:8.2pt;line-height:18.5pt">Questions I tried <span style="display:inline-block;width:42pt;border-bottom:.75pt dashed #1e436d"></span> /10</div>
+  <div style="font-size:8.2pt;line-height:18.5pt">Questions I got right online <span style="display:inline-block;width:42pt;border-bottom:.75pt dashed #1e436d"></span> /10</div>
+  <div style="font-size:8.2pt;line-height:18.5pt">The thinking skill that helped me most <span style="display:inline-block;width:200pt;border-bottom:.75pt dashed #1e436d"></span></div>
+  <div style="position:absolute;right:12pt;top:10pt;width:84pt;height:96pt;box-sizing:border-box;border:1.4pt solid #00cfb4;border-radius:8pt;background:#fff;display:flex;flex-direction:column;align-items:center;padding-top:6pt">
+    <img src="assets/CGN000002.png" style="width:60pt;height:60pt;display:block">
+    <div style="font-size:5.8pt;font-weight:700;line-height:7pt;text-align:center;margin-top:3pt">Scan to get help from<br>Dyna Thinking Coach</div>
+  </div>
+</div></div></div>
 </div>
