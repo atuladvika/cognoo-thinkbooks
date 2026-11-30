@@ -1,7 +1,9 @@
 """Class 6, Chapter 1: Patterns in Mathematics. Content for the chapter pages.
 Answers (TH = TB): Q1 a, Q2 b, Q3 d, Q4 b, Q5 d, Q6 c, Q7 c, Q8 c, Q9 a, Q10 c, Thinking Spot d. Never printed.
 Supplementary: the 10 questions and Q-IDs of the Dynamind Chapter 1 assessment (A00011400), in its order.
-Two of them (105956, 106017) differ from the TB list (which had 107493 and 107560)."""
+Two of them (105956, 106017) differ from the TB list (which had 107493 and 107560).
+Supplementary answers (TB where listed, else worked 30 Nov 2026): 1 c (15), 2 b (22: gaps should be 1, 4, 9, 16, 25), 3 e (6, LCM),
+4 b (21), 5 d (5 (51) 6: 25 + 36 = 61), 6 a (36), 7 c (336, n³ − n), 8 b (12: 1, 5, 7, 11, 13 …), 9 c (30), 10 b (28: n³ − 1)."""
 
 CH = dict(
     num=1, title='Patterns in Mathematics', first_page=10,
@@ -120,21 +122,51 @@ SPOT = dict(
 
 SUPP = [
  dict(n=1, qid='108335', text='Thirty six vehicles are parked in a parking lot in a single row. After the first car, there is one scooter. After the second car, there are two scooters. After the third car, there are three scooters, and so on. Work out the number of scooters in the second half of the row.',
-      opts=['10', '12', '15', '17'], hint=['Translator', 'Slicer']),
- dict(n=2, qid='105956', text='Find out the wrong term:<br>15, 16, 22, 29, 45, 70', opts=['16', '22', '45', '70'], hint=['Translator', 'Roots']),
- dict(n=3, qid='107446', text='What is the missing number in the following sequence?<br>8, 6, 24, 7, 3, 21, 5, 4, 20, …, 9, 18', opts=['1', '3', '4', '5', '6'], hint=['Slicer', 'Roots']),
- dict(n=4, qid='105905', text='Find the missing number in the series.<br>1, 3, 6, 10, 15, …, 28, 36', opts=['20', '21', '23', '24'], hint=['Translator', 'Roots']),
- dict(n=5, qid='106017', text='Find out the set that does not match with the others.', opts=['3 (58) 7', '1 (10) 3', '2 (20) 4', '5 (51) 6', '8 (145) 9'], hint=['Roots', 'Slicer']),
- dict(n=6, qid='105972', text='Find out the wrong term:<br>25, 36, 49, 81, 121, 169, 225', opts=['36', '49', '169', '225'], hint=['Vault', 'Roots']),
- dict(n=7, qid='107410', text='Which is the number that comes next in the sequence: 0, 6, 24, 60, 120, 210?', opts=['240', '290', '336', '504'], hint=['Translator', 'Roots']),
- dict(n=8, qid='107489', text='Find out the wrong term.<br>1, 5, 5, 9, 7, 11, 11, 15, 12, 17', opts=['11', '12', '17', '15'], hint=['Slicer', 'Echo']),
- dict(n=9, qid='105975', text='Find the missing number in the following series.<br>2, 6, 12, 20, …, 42, 56, 72, 90', opts=['20', '21', '30', '12'], hint=['Translator', 'Starter']),
- dict(n=10, qid='107453', text='Find the wrong number in the series.<br>7, 28, 63, 124, 215, 342, 511', opts=['7', '28', '124', '215'], hint=['Vault', 'Translator']),
+      opts=['10', '12', '15', '17'], 
+      dyna=[('Translator', 'Write the row as groups: car + 1 scooter, car + 2 scooters, car + 3 scooters … Write how many vehicles each group has.'),
+            ('Slicer', 'Number the vehicles 1 to 36. The second half is vehicles 19 to 36. Find the group each of them falls in.')],
+      turn='Count the scooters among vehicles 19 to 36.'),
+ dict(n=2, qid='105956', text='Find out the wrong term:<br>15, 16, 22, 29, 45, 70', opts=['16', '22', '45', '70'], 
+      dyna=[('Translator', 'Turn the series into gaps: 16 − 15, 22 − 16, and so on. Write each gap.'),
+            ('Roots', 'Ask why the gaps grow the way they do. Do most of them belong to a family of numbers you know?')],
+      turn='Which term makes its gaps break the pattern?'),
+ dict(n=3, qid='107446', text='What is the missing number in the following sequence?<br>8, 6, 24, 7, 3, 21, 5, 4, 20, …, 9, 18', opts=['1', '3', '4', '5', '6'], 
+      dyna=[('Slicer', 'Read the series in groups of three: (8, 6, 24), (7, 3, 21), (5, 4, 20), (?, 9, 18).'),
+            ('Roots', 'Ask how the third number comes from the first two. It is not always their product: try the smallest number that both of them divide.')],
+      turn='Which option, with 9, gives 18 under your rule?'),
+ dict(n=4, qid='105905', text='Find the missing number in the series.<br>1, 3, 6, 10, 15, …, 28, 36', opts=['20', '21', '23', '24'], 
+      dyna=[('Translator', 'Turn the series into gaps: 3 − 1, 6 − 3, 10 − 6 … Write each gap.'),
+            ('Roots', 'Ask how the gaps grow from one step to the next.')],
+      turn='Add the next gap to 15. Check that the gap after it reaches 28.'),
+ dict(n=5, qid='106017', text='Find out the set that does not match with the others.', opts=['3 (58) 7', '1 (10) 3', '2 (20) 4', '5 (51) 6', '8 (145) 9'], 
+      dyna=[('Roots', 'Find how the middle number comes from the two numbers outside the brackets. Try squaring them.'),
+            ('Slicer', 'Test your rule on each set, one at a time.')],
+      turn='Which set breaks the rule?'),
+ dict(n=6, qid='105972', text='Find out the wrong term:<br>25, 36, 49, 81, 121, 169, 225', opts=['36', '49', '169', '225'], 
+      dyna=[('Vault', 'Recall the square numbers: 4, 9, 16, 25, 36, 49 … Which of them are squares of odd numbers?'),
+            ('Roots', 'Find what all the terms but one share.')],
+      turn='Which term does not belong?'),
+ dict(n=7, qid='107410', text='Which is the number that comes next in the sequence: 0, 6, 24, 60, 120, 210?', opts=['240', '290', '336', '504'], 
+      dyna=[('Translator', 'Write each term under its place: 1st 0, 2nd 6, 3rd 24 … Then write the cube of each place: 1, 8, 27 …'),
+            ('Roots', 'Ask how far each term is from the cube of its place.')],
+      turn='Use the same rule for the 7th place.'),
+ dict(n=8, qid='107489', text='Find out the wrong term.<br>1, 5, 5, 9, 7, 11, 11, 15, 12, 17', opts=['11', '12', '17', '15'], 
+      dyna=[('Slicer', 'Split the series into two: the 1st, 3rd, 5th … terms, and the 2nd, 4th, 6th … terms.'),
+            ('Echo', 'Say how each series grows, step by step, in your own words: for example, "plus 4, then plus 2 …"')],
+      turn='Which term breaks the pattern of its own series?'),
+ dict(n=9, qid='105975', text='Find the missing number in the following series.<br>2, 6, 12, 20, …, 42, 56, 72, 90', opts=['20', '21', '30', '12'], 
+      dyna=[('Translator', 'Write each term as a product of two numbers next to each other: 2 = 1 × 2, 6 = 2 × 3 …'),
+            ('Starter', 'Begin with the terms around the gap: 20 before it, and 42 after it.')],
+      turn='Which product comes between them?'),
+ dict(n=10, qid='107453', text='Find the wrong number in the series.<br>7, 28, 63, 124, 215, 342, 511', opts=['7', '28', '124', '215'], 
+      dyna=[('Vault', 'Recall the cubes: 8, 27, 64, 125, 216 …'),
+            ('Translator', 'Write each term next to the nearest cube. How far is it from that cube?')],
+      turn='Which term does not follow the rule?'),
 ]
 
 PAGES = [
     ('opener1',), ('opener2',),
     ('questions', [1, 2], True, 'space'), ('questions', [3, 4], False, 'space'), ('questions', [5, 6], False, 'space'),
     ('questions', [7, 8], False, 'space'), ('questions', [9, 10], False, 'space'), ('questions', ['spot'], False, 'spaceqr'),
-    ('supp', [1, 2, 3, 4, 5], True), ('supp', [6, 7, 8, 9, 10], False, 'howdid'),
+    ('supp', [1, 2, 3], True), ('supp', [4, 5, 6, 7]), ('supp', [8, 9, 10], False, 'howdid'),
 ]

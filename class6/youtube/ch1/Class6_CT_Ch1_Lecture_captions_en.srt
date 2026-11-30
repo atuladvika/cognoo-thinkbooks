@@ -1,0 +1,635 @@
+1
+00:00:01,500 --> 00:00:03,260
+Hello, young thinkers!
+
+2
+00:00:03,460 --> 00:00:07,785
+Atul Sir, your Thinking Mentor, has guided this lesson.
+
+3
+00:00:08,185 --> 00:00:12,699
+Today: Chapter 1. Patterns in Mathematics.
+
+4
+00:00:13,049 --> 00:00:19,377
+Number series, growing shapes, and a clever puzzle. Ready? Let's go!
+
+5
+00:00:20,627 --> 00:00:23,361
+First, four things you need to know.
+
+6
+00:00:23,711 --> 00:00:32,804
+One. In a number series, look at the gaps. Two, five, eight, eleven grows by three each time.
+
+7
+00:00:33,104 --> 00:00:46,216
+Two. Square numbers. One, four, nine, sixteen, twenty-five are one times one, two times two, three times three, and so on.
+
+8
+00:00:46,516 --> 00:00:52,611
+Three. The sixth term is the sixth place in the series, counting from the first.
+
+9
+00:00:52,911 --> 00:01:01,402
+Four. A long series can be read in small groups, like one two three, then four five six.
+
+10
+00:01:01,852 --> 00:01:04,565
+In your ThinkBook, tick each one you know!
+
+11
+00:01:05,815 --> 00:01:09,277
+Use the same four steps for every question.
+
+12
+00:01:09,527 --> 00:01:13,321
+Read: what is given? Read the Note too.
+
+13
+00:01:13,471 --> 00:01:17,710
+Mark: underline what is asked, and number the clues.
+
+14
+00:01:17,860 --> 00:01:20,762
+Write: write the gaps between the terms.
+
+15
+00:01:20,912 --> 00:01:24,204
+Check: test every option against the rule.
+
+16
+00:01:24,654 --> 00:01:29,109
+Every question in your ThinkBook has a Dyna Thinking Coach box.
+
+17
+00:01:29,259 --> 00:01:35,850
+Try it on your own first. Stuck? Read Dyna's two thinking skills.
+
+18
+00:01:35,999 --> 00:01:42,265
+Then it's your turn: take the last step, and write your answer in the box.
+
+19
+00:01:43,515 --> 00:01:55,762
+Question 1. Two, three, three, four, four, four, five, and so on. How many times does nine appear in the next twenty terms?
+
+20
+00:01:56,212 --> 00:01:59,512
+Translator: turn the series into a rule.
+
+21
+00:01:59,662 --> 00:02:07,557
+Write each number with how many times it appears. Two once, three twice, four three times, and so on.
+
+22
+00:02:07,907 --> 00:02:16,123
+Watch out! Count only the next twenty terms. The terms already shown do not count.
+
+23
+00:02:16,473 --> 00:02:20,201
+Slicer: split the next twenty terms into blocks.
+
+24
+00:02:20,351 --> 00:02:27,141
+The sixes still to come, then all the sevens, then all the eights. Count each block.
+
+25
+00:02:27,491 --> 00:02:31,328
+Your turn: how many places are left for nines?
+
+26
+00:02:31,578 --> 00:02:33,418
+Pause the video, and try!
+
+27
+00:02:36,668 --> 00:02:43,372
+Question 2. One term in this series is incorrect. Which one?
+
+28
+00:02:43,722 --> 00:02:52,221
+Watch out! Exactly one term is wrong. Fix it, and every later term should fit.
+
+29
+00:02:52,571 --> 00:02:55,841
+Translator: write the gaps under the series.
+
+30
+00:02:55,991 --> 00:02:58,807
+What pattern do most of the gaps follow?
+
+31
+00:02:59,857 --> 00:03:05,484
+Roots: ask which single term, if changed, makes every gap fit.
+
+32
+00:03:05,734 --> 00:03:07,777
+Check the terms after it too.
+
+33
+00:03:08,027 --> 00:03:11,201
+Your turn: name the term you would change.
+
+34
+00:03:11,451 --> 00:03:13,291
+Pause the video, and try!
+
+35
+00:03:16,541 --> 00:03:28,155
+Question 3. One at three, hash five hash, seven at nine, and so on. What comes in place of the question mark?
+
+36
+00:03:28,605 --> 00:03:37,776
+Watch out! Each term is a group, not one number. The symbols stand in for some numbers.
+
+37
+00:03:38,126 --> 00:03:47,446
+Slicer: break each term into three parts, and read them as numbers. One at three hides one, two, three.
+
+38
+00:03:47,696 --> 00:03:50,612
+Which numbers hide in hash five hash?
+
+39
+00:03:51,662 --> 00:03:57,096
+Roots: ask why some terms use the at sign, and others use the hash.
+
+40
+00:03:57,246 --> 00:04:03,019
+Does it depend on whether the term is first, second, third, and so on?
+
+41
+00:04:03,869 --> 00:04:08,977
+Your turn: build the sixth term, with the right numbers and symbols.
+
+42
+00:04:09,227 --> 00:04:11,067
+Pause the video, and try!
+
+43
+00:04:14,317 --> 00:04:23,677
+Question 4. A block series grows term by term. Which term is the first to have more than twenty blocks?
+
+44
+00:04:24,127 --> 00:04:31,805
+Bridge: picture building stairs with toy blocks. Each new term adds a longer row at the bottom.
+
+45
+00:04:32,055 --> 00:04:36,234
+Translator: write the number of blocks in each term.
+
+46
+00:04:36,384 --> 00:04:38,353
+What do you add each time?
+
+47
+00:04:39,403 --> 00:04:45,953
+Your turn: keep adding until the total goes past twenty. Which term is it?
+
+48
+00:04:46,203 --> 00:04:48,043
+Pause the video, and try!
+
+49
+00:04:51,293 --> 00:04:58,928
+Question 5. Four small squares, each with four numbers. What comes next?
+
+50
+00:04:59,278 --> 00:05:06,766
+Slicer: follow one corner at a time. The top-left numbers go one, two, three, four.
+
+51
+00:05:07,016 --> 00:05:09,961
+Do the same for the other three corners.
+
+52
+00:05:10,211 --> 00:05:16,521
+Echo: say in your own words what happens to every number from one term to the next.
+
+53
+00:05:16,671 --> 00:05:18,447
+Do the grey squares move?
+
+54
+00:05:19,297 --> 00:05:27,150
+Your turn: write the next number for each corner. Match both the numbers, and the grey squares.
+
+55
+00:05:27,400 --> 00:05:29,240
+Pause the video, and try!
+
+56
+00:05:32,490 --> 00:05:41,961
+Question 6. Each term has a top circle, a middle square, and a bottom circle. What comes next?
+
+57
+00:05:42,311 --> 00:05:50,205
+Slicer: treat the top circles, the bottom circles, and the middle squares as three separate series.
+
+58
+00:05:50,455 --> 00:05:55,428
+Translator: write the gaps for the top series, and the bottom series.
+
+59
+00:05:55,578 --> 00:06:01,023
+Then compare each middle number with the two numbers above and below it.
+
+60
+00:06:01,873 --> 00:06:06,904
+Your turn: work out the next top, bottom and middle numbers.
+
+61
+00:06:07,154 --> 00:06:08,994
+Pause the video, and try!
+
+62
+00:06:12,244 --> 00:06:23,629
+Question 7. Grey hexagons and white diamonds. How many diamonds are there in the term that has one hundred and forty-four hexagons?
+
+63
+00:06:24,079 --> 00:06:32,852
+Watch out! Hexagons and diamonds grow by different rules. Count both, in every term.
+
+64
+00:06:33,202 --> 00:06:43,108
+Translator: make a table. Term one, two, three, four, five, with the number of hexagons, and of diamonds, in each.
+
+65
+00:06:43,358 --> 00:06:46,301
+Roots: ask why the counts grow that way.
+
+66
+00:06:46,451 --> 00:06:53,370
+The hexagons make a square, n by n. What size of square do the diamonds make?
+
+67
+00:06:54,420 --> 00:07:01,675
+Your turn: find the term with one hundred and forty-four hexagons. Count its diamonds.
+
+68
+00:07:01,925 --> 00:07:03,765
+Pause the video, and try!
+
+69
+00:07:07,015 --> 00:07:18,674
+Question 8. Swap one number from Set P with one from Set Q, so both sets follow a pattern. Which number from P moves?
+
+70
+00:07:19,124 --> 00:07:25,225
+Starter: begin with Set P. Most of it goes up by the same step.
+
+71
+00:07:25,375 --> 00:07:27,601
+Which number breaks that step?
+
+72
+00:07:28,651 --> 00:07:34,815
+Slicer: then check Set Q. Which of its numbers would fill the gap in P?
+
+73
+00:07:35,065 --> 00:07:38,412
+Does Q still follow a pattern after the swap?
+
+74
+00:07:39,062 --> 00:07:42,867
+Your turn: name the number from Set P that should move.
+
+75
+00:07:43,117 --> 00:07:44,957
+Pause the video, and try!
+
+76
+00:07:48,207 --> 00:07:57,402
+Question 9. The first three terms of a circle series. How many circles are there in term ninety-one?
+
+77
+00:07:57,752 --> 00:08:04,193
+Translator: count the circles in terms one, two and three, and write them in a table.
+
+78
+00:08:04,443 --> 00:08:07,901
+How many columns of circles does each term have?
+
+79
+00:08:08,951 --> 00:08:18,464
+Vault: remember. Once you have a rule for term n, you can jump straight to any term, without drawing it.
+
+80
+00:08:18,814 --> 00:08:22,375
+Your turn: use your rule for term ninety-one.
+
+81
+00:08:22,625 --> 00:08:24,466
+Pause the video, and try!
+
+82
+00:08:27,716 --> 00:08:40,235
+Question 10. Each level of a pyramid has two fewer cubes than the level below it. With at most thirty cubes, what is the largest number of levels?
+
+83
+00:08:40,685 --> 00:08:48,118
+Watch out! At most thirty cubes. Using fewer than thirty is allowed.
+
+84
+00:08:48,468 --> 00:08:53,177
+Bridge: picture stacking blocks, with the widest level at the bottom.
+
+85
+00:08:53,327 --> 00:08:57,593
+To fit more levels, should the top level be big, or small?
+
+86
+00:08:58,643 --> 00:09:09,072
+Slicer: start from the smallest top level, and add levels one at a time, keeping a running total. Stop before you pass thirty.
+
+87
+00:09:09,322 --> 00:09:12,181
+Your turn: count the levels you managed.
+
+88
+00:09:12,431 --> 00:09:14,271
+Pause the video, and try!
+
+89
+00:09:17,521 --> 00:09:22,372
+Now, the Thinking Spot! Three boxes, and three shots.
+
+90
+00:09:22,622 --> 00:09:32,270
+Shoot exactly one item in each box. When you shoot an item, the same item in the box next to it is removed too.
+
+91
+00:09:32,620 --> 00:09:36,144
+What is the largest number of items you can remove?
+
+92
+00:09:36,594 --> 00:09:41,072
+Starter: begin with the shape found in all three boxes.
+
+93
+00:09:41,222 --> 00:09:44,512
+In which box should you shoot it, to remove the most?
+
+94
+00:09:45,562 --> 00:09:54,627
+Slicer: plan the other two shots one at a time. Each shot can also remove the same item in a box next to it.
+
+95
+00:09:54,877 --> 00:09:59,379
+Your turn: add up the items removed by your three shots.
+
+96
+00:09:59,629 --> 00:10:01,469
+Pause the video, and try!
+
+97
+00:10:04,719 --> 00:10:09,130
+Great thinking! Now, ten more questions to practise.
+
+98
+00:10:09,380 --> 00:10:14,808
+Each one has Dyna's two skills, and a your turn line, just like before.
+
+99
+00:10:16,058 --> 00:10:30,564
+Practice 1. Thirty-six vehicles in a row: a car, one scooter, a car, two scooters, a car, three scooters, and so on. How many scooters are in the second half?
+
+100
+00:10:30,914 --> 00:10:39,832
+Translator: write the row as groups. Car and one scooter, car and two scooters, car and three scooters.
+
+101
+00:10:39,982 --> 00:10:42,894
+Write how many vehicles each group has.
+
+102
+00:10:43,144 --> 00:10:51,850
+Slicer: number the vehicles one to thirty-six. The second half is vehicles nineteen to thirty-six.
+
+103
+00:10:52,000 --> 00:10:54,569
+Find the group each of them falls in.
+
+104
+00:10:54,819 --> 00:11:00,237
+Your turn: count the scooters among vehicles nineteen to thirty-six.
+
+105
+00:11:00,387 --> 00:11:02,227
+Pause the video, and try!
+
+106
+00:11:05,477 --> 00:11:15,149
+Practice 2. Fifteen, sixteen, twenty-two, twenty-nine, forty-five, seventy. Find the wrong term.
+
+107
+00:11:15,499 --> 00:11:24,252
+Translator: turn the series into gaps. Sixteen minus fifteen, twenty-two minus sixteen, and so on.
+
+108
+00:11:24,502 --> 00:11:32,530
+Roots: ask why the gaps grow the way they do. Do most of them belong to a family of numbers you know?
+
+109
+00:11:33,180 --> 00:11:37,349
+Your turn: which term makes its gaps break the pattern?
+
+110
+00:11:37,499 --> 00:11:39,339
+Pause the video, and try!
+
+111
+00:11:42,589 --> 00:11:56,716
+Practice 3. Eight, six, twenty-four, seven, three, twenty-one, five, four, twenty, question mark, nine, eighteen. What is the missing number?
+
+112
+00:11:57,066 --> 00:12:00,814
+Slicer: read the series in groups of three.
+
+113
+00:12:00,964 --> 00:12:07,819
+Roots: ask how the third number comes from the first two. It is not always their product.
+
+114
+00:12:07,969 --> 00:12:11,330
+Try the smallest number that both of them divide.
+
+115
+00:12:11,580 --> 00:12:17,021
+Your turn: which option, with nine, gives eighteen under your rule?
+
+116
+00:12:17,171 --> 00:12:19,011
+Pause the video, and try!
+
+117
+00:12:22,261 --> 00:12:33,741
+Practice 4. One, three, six, ten, fifteen, question mark, twenty-eight, thirty-six. Find the missing number.
+
+118
+00:12:34,091 --> 00:12:44,436
+Translator: turn the series into gaps. Three minus one, six minus three, ten minus six. Write each gap.
+
+119
+00:12:44,686 --> 00:12:48,926
+Roots: ask how the gaps grow from one step to the next.
+
+120
+00:12:49,176 --> 00:12:56,598
+Your turn: add the next gap to fifteen. Check that the gap after it reaches twenty-eight.
+
+121
+00:12:56,748 --> 00:12:58,588
+Pause the video, and try!
+
+122
+00:13:01,838 --> 00:13:11,703
+Practice 5. Five sets of numbers, like three, fifty-eight, seven. Which set does not match the others?
+
+123
+00:13:12,053 --> 00:13:20,231
+Roots: find how the middle number comes from the two numbers outside the brackets. Try squaring them.
+
+124
+00:13:20,481 --> 00:13:24,937
+Slicer: test your rule on each set, one at a time.
+
+125
+00:13:25,187 --> 00:13:28,007
+Your turn: which set breaks the rule?
+
+126
+00:13:28,157 --> 00:13:29,997
+Pause the video, and try!
+
+127
+00:13:33,247 --> 00:13:47,417
+Practice 6. Twenty-five, thirty-six, forty-nine, eighty-one, one hundred and twenty-one, one hundred and sixty-nine, two hundred and twenty-five. Find the wrong term.
+
+128
+00:13:47,767 --> 00:13:57,381
+Vault: recall the square numbers. Four, nine, sixteen, twenty-five, thirty-six, forty-nine, and so on.
+
+129
+00:13:57,531 --> 00:14:00,648
+Which of them are squares of odd numbers?
+
+130
+00:14:01,298 --> 00:14:05,250
+Roots: find what all the terms but one share.
+
+131
+00:14:05,500 --> 00:14:08,485
+Your turn: which term does not belong?
+
+132
+00:14:08,635 --> 00:14:10,475
+Pause the video, and try!
+
+133
+00:14:13,725 --> 00:14:24,530
+Practice 7. Zero, six, twenty-four, sixty, one hundred and twenty, two hundred and ten. What comes next?
+
+134
+00:14:24,880 --> 00:14:34,665
+Translator: write each term under its place. First, zero. Second, six. Third, twenty-four.
+
+135
+00:14:34,815 --> 00:14:40,710
+Then write the cube of each place: one, eight, twenty-seven, and so on.
+
+136
+00:14:40,960 --> 00:14:45,881
+Roots: ask how far each term is from the cube of its place.
+
+137
+00:14:46,131 --> 00:14:49,983
+Your turn: use the same rule for the seventh place.
+
+138
+00:14:50,133 --> 00:14:51,973
+Pause the video, and try!
+
+139
+00:14:55,223 --> 00:15:06,793
+Practice 8. One, five, five, nine, seven, eleven, eleven, fifteen, twelve, seventeen. Find the wrong term.
+
+140
+00:15:07,143 --> 00:15:20,254
+Slicer: split the series into two. The first, third, fifth terms, and so on. And the second, fourth, sixth terms, and so on.
+
+141
+00:15:20,504 --> 00:15:30,148
+Echo: say how each series grows, step by step, in your own words. For example: plus four, then plus two.
+
+142
+00:15:30,398 --> 00:15:34,820
+Your turn: which term breaks the pattern of its own series?
+
+143
+00:15:34,970 --> 00:15:36,810
+Pause the video, and try!
+
+144
+00:15:40,060 --> 00:15:52,039
+Practice 9. Two, six, twelve, twenty, question mark, forty-two, fifty-six, seventy-two, ninety. Find the missing number.
+
+145
+00:15:52,389 --> 00:16:03,277
+Translator: write each term as a product of two numbers next to each other. Two is one times two. Six is two times three.
+
+146
+00:16:03,527 --> 00:16:11,052
+Starter: begin with the terms around the gap. Twenty before it, and forty-two after it.
+
+147
+00:16:11,302 --> 00:16:14,605
+Your turn: which product comes between them?
+
+148
+00:16:14,755 --> 00:16:16,595
+Pause the video, and try!
+
+149
+00:16:19,845 --> 00:16:34,877
+Practice 10. Seven, twenty-eight, sixty-three, one hundred and twenty-four, two hundred and fifteen, three hundred and forty-two, five hundred and eleven. Find the wrong number.
+
+150
+00:16:35,227 --> 00:16:45,319
+Vault: recall the cubes. Eight, twenty-seven, sixty-four, one hundred and twenty-five, two hundred and sixteen, and so on.
+
+151
+00:16:45,569 --> 00:16:53,082
+Translator: write each term next to the nearest cube. How far is it from that cube?
+
+152
+00:16:53,332 --> 00:16:56,673
+Your turn: which term does not follow the rule?
+
+153
+00:16:56,823 --> 00:16:58,663
+Pause the video, and try!
+
+154
+00:17:01,913 --> 00:17:08,322
+Still stuck? Scan the Dyna QR in your ThinkBook, and tap AI tutoring.
+
+155
+00:17:08,572 --> 00:17:12,336
+Find the question by its number, or its Q-ID.
+
+156
+00:17:12,486 --> 00:17:18,646
+Dyna coaches you, one step at a time. The last step is yours.
+
+157
+00:17:19,896 --> 00:17:23,986
+Well done, young thinkers! That's Chapter 1.
+
+158
+00:17:24,236 --> 00:17:27,262
+Remember: read, mark, write, check.
+
+159
+00:17:27,512 --> 00:17:32,436
+Think first, answer later. See you in Chapter 2!
