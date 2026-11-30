@@ -1,5 +1,8 @@
 """Class 5, Chapter 1: We the Travellers – I. Content for the chapter pages.
-Answers (TH = TB): Q1 c, Q2 b, Q3 c, Q4 b, Q5 d, Q6 d, Q7 b, Q8 c, Q9 c, Q10 c, Thinking Spot a. Never printed."""
+Answers (TH = TB): Q1 c, Q2 b, Q3 c, Q4 b, Q5 d, Q6 d, Q7 b, Q8 c, Q9 c, Q10 c, Thinking Spot a. Never printed.
+Supplementary (worked 30 Nov 2026): 1 d (digit sums 16, 16, 16, 19), 2 a (first digit = sum of the other two, except 751),
+3 b (only rising digits), 4 c (518 reversed is 815), 5 b (475 612 657 692 735 745 825), 6 a (4), 7 d (5676 expected),
+8 c (9bc = 2961 / 3 = 987), 9 c (22 + 12 - 1), 10 a (E B A C D)."""
 
 CH = dict(
     num=1, title='We the Travellers – I', first_page=10,
@@ -123,27 +126,57 @@ SPOT = dict(
 
 MULT = ('      9 b c\n      3 5 d\n    ───────\n    3 a 4 b\n  4 a 3 5\n2 9 6 1\n───────────\n3 4 a 3 9 b')
 SUPP = [
- dict(n=1, qid='110275', text='Which one of the alternatives is different from the rest?', opts=['2437', '2419', '5407', '1459'], hint=['Translator', 'Roots']),
- dict(n=2, qid='107693', text='Choose the number which is different from the others in the group.', opts=['751', '734', '981', '853', '532'], hint=['Roots', 'Slicer']),
- dict(n=3, qid='110268', text='Which one of the alternatives is different from the rest?', opts=['7654', '4567', '9876', '4321'], hint=['Roots', 'Echo']),
- dict(n=4, qid='107732', text='Choose the one which does not belong to the group.', opts=['147 : 741', '253 : 352', '518 : 816', '303 : 303', '419 : 914'], hint=['Roots', 'Slicer']),
+ dict(n=1, qid='110275', text='Which one of the alternatives is different from the rest?', opts=['2437', '2419', '5407', '1459'], 
+      dyna=[('Translator', 'Turn each number into a simpler number you can compare: add up its digits.'),
+            ('Roots', 'Find the rule that three of the numbers share. Then check which number does not follow it.')],
+      turn='Which number breaks the rule?'),
+ dict(n=2, qid='107693', text='Choose the number which is different from the others in the group.', opts=['751', '734', '981', '853', '532'], 
+      dyna=[('Roots', 'Look for a rule that links the three digits of each number. Compare the first digit with the other two.'),
+            ('Slicer', 'Test your rule on one number at a time, all five of them.')],
+      turn='Which number does not fit the rule?'),
+ dict(n=3, qid='110268', text='Which one of the alternatives is different from the rest?', opts=['7654', '4567', '9876', '4321'], 
+      dyna=[('Roots', 'Look at how the digits change from left to right. Do they go up or down?'),
+            ('Echo', 'Say each number\'s digits aloud, one by one, for example: "seven, six, five, four".')],
+      turn='Which number moves the other way?'),
+ dict(n=4, qid='107732', text='Choose the one which does not belong to the group.', opts=['147 : 741', '253 : 352', '518 : 816', '303 : 303', '419 : 914'], 
+      dyna=[('Roots', 'Ask what links the two numbers in each pair. Compare the digits of the first number with the digits of the second, place by place.'),
+            ('Slicer', 'Check one pair at a time with your rule. Read the second number from right to left.')],
+      turn='Which pair breaks the rule?'),
  dict(n=5, qid='110000', text='If the following numbers are written in ascending order, what will be the middle digit of the middle term?<br>745, 657, 825, 475, 692, 612, 735',
-      opts=['2', '9', '4', '7'], hint=['Slicer', 'Vault']),
+      opts=['2', '9', '4', '7'], 
+      dyna=[('Slicer', 'Write the numbers in ascending order, smallest first. Compare the hundreds digits first, then the tens.'),
+            ('Vault', 'There are 7 numbers, so the middle term is the 4th one in your list.')],
+      turn='Read the middle digit of the middle term.'),
  dict(n=6, qid='109985', text='Answer the question based on the following number series.<br><span class="mono" style="font-weight:400">7 3 2 9 5 7 4 1 3 6 4 9 5 4 6 5 2 7 2 4 1 6 7 2 1 3</span>'
-      '<br>How many odd digits in the series are preceded and followed by an even digit?', opts=['4', '2', '5', '3'], hint=['Echo', 'Slicer']),
- dict(n=7, qid='107484', text='Find out the wrong term.<br>1236, 2346, 3456, 4566, 5686', opts=['1236', '3456', '4566', '5686'], hint=['Roots', 'Slicer']),
+      '<br>How many odd digits in the series are preceded and followed by an even digit?', opts=['4', '2', '5', '3'], 
+      dyna=[('Echo', 'Say it in your own words: "an odd digit with an even digit on <b>both</b> sides of it."'),
+            ('Slicer', 'Go along the series one digit at a time. At each odd digit, check the digit before it and the digit after it.')],
+      turn='Count the odd digits that pass both checks.'),
+ dict(n=7, qid='107484', text='Find out the wrong term.<br>1236, 2346, 3456, 4566, 5686', opts=['1236', '3456', '4566', '5686'], 
+      dyna=[('Roots', 'Look inside each term. What do its first three digits do? What is its last digit?'),
+            ('Slicer', 'Check every term against your rule, one at a time.')],
+      turn='Which term breaks the rule?'),
  dict(n=8, qid='108455', text='Find the digits that the letters stand for in the multiplication given below. What does b stand for?',
-      pre=MULT, opts=['6', '7', '8', '9'], hint=['Starter', 'Translator']),
+      pre=MULT, opts=['6', '7', '8', '9'], 
+      dyna=[('Starter', 'Begin with the last partial product, 2961. It is 9bc multiplied by one digit of 35d. Which digit is it?'),
+            ('Translator', 'Write it as a sum you can undo: 9bc × 3 = 2961. What number times 3 makes 2961?')],
+      turn='Read b from your number 9bc.'),
  dict(n=9, qid='107880', text='In a row of boys, Deepak is seventh from the left and Madhu is twelfth from the right. If they interchange their positions, Deepak becomes twenty-second from the left. How many boys are there in the row?',
-      opts=['19', '31', '33', 'Cannot be determined', 'None of these'], hint=['Translator', 'Bridge']),
+      opts=['19', '31', '33', 'Cannot be determined', 'None of these'], 
+      dyna=[('Translator', "Draw the row. After the swap, Deepak stands in Madhu's old place, so Madhu was 22nd from the left. She was also 12th from the right."),
+            ('Bridge', 'Think of a queue: you are 22nd from the front and 12th from the back. Count yourself only once.')],
+      turn='Add the two positions, then take away the one counted twice.'),
  dict(n=10, qid='108874', text='Five friends A, B, C, D and E are sitting on a bench.<br>(i) A is sitting next to B. (ii) C is sitting next to D. (iii) D is not sitting with E. (iv) E is on the left end of the bench.'
       '<br>(v) C is in the second position from the right. (vi) A is on the right side of B and to the right side of E. (vii) A and C are sitting together.<br>Who is sitting at the centre?',
-      opts=['A', 'B', 'C', 'D'], hint=['Starter', 'Slicer']),
+      opts=['A', 'B', 'C', 'D'], 
+      dyna=[('Starter', 'Begin with the clues that fix a seat: E is on the left end, and C is second from the right.'),
+            ('Slicer', 'Draw 5 seats. Place one friend at a time with the other clues: who sits next to C? Who is just left of A?')],
+      turn='Fill all five seats. Who is in the middle seat?'),
 ]
 
 PAGES = [
     ('opener1',), ('opener2',),
     ('questions', [1, 2], True), ('questions', [3, 4], False, 'space'), ('questions', [5, 6], False, 'space'),
     ('questions', [7, 8, 9]), ('questions', [10, 'spot'], False, 'spaceqr'),
-    ('supp', [1, 2, 3, 4, 5], True), ('supp', [6, 7, 8], False, 'space'), ('supp', [9, 10], False, 'howdid+space'),
+    ('supp', [1, 2, 3], True), ('supp', [4, 5, 6], False, 'space'), ('supp', [7, 8], False, 'space'), ('supp', [9, 10], False, 'howdid+space'),
 ]

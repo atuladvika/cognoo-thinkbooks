@@ -1,4 +1,4 @@
-# Class 5 CT ThinkBook, Chapter 1: source of record (v1)
+# Class 5 CT ThinkBook, Chapter 1: source of record (v3)
 
 Build (from this folder): `python3 make.py <absolute path of the output PDF>`
 Needs Python 3 with `playwright`, `pymupdf`, `fonttools`, `pillow`, and Chromium/Chrome.
@@ -16,7 +16,7 @@ Needs Python 3 with `playwright`, `pymupdf`, `fonttools`, `pillow`, and Chromium
 
 ## Page structure (22 pages)
 - Card: p1 front cover, p2 copyright page, p21 inside back cover, p22 back cover.
-- Paper: p3–p20 (18 pages). Chapter 1: opener p10–11, questions p12–16 (Thinking Spot on p16), supplementary p17–19, Notes p20 (keeps the paper pages even).
+- Paper: p3–p20 (18 pages). Chapter 1: opener p10–11, questions p12–16 (Thinking Spot on p16), supplementary p17–20 (v3: no Notes page needed).
 - Contents (p3) has 15 chapter rows, drawn in `overlays/p03_front.html` (any number of chapters fits).
 
 ## To change Chapter 1 or add Chapter 2
@@ -24,3 +24,13 @@ Needs Python 3 with `playwright`, `pymupdf`, `fonttools`, `pillow`, and Chromium
 2. `python3 _class/chapter_gen.py chapters/ch1.py` (and each other chapter file).
 3. `python3 make.py <output.pdf>` then `python3 _class/check_flow.py` (every page must show `over: 0`).
 4. Move the inside back cover and back cover to the last two page numbers and add a Notes page if the paper page count is odd.
+
+## Changes in v3 (30 Nov 2026): brought to the Class 3 v14 spec (same steps as Class 4 v3)
+- Pages 4-5 "The Thinking Coach: From Answers to Thinking" as infographics: `python3 _class/coach_c5.py .` (Class 5 words:
+  routine Read, Mark, Write, Check; page 5 mock = Chapter 1, Q 4 with Starter and Vault; Concept to improve "Coding-Decoding").
+  Page 4 carries the Introduction Demo QR CGN000032. p04_front.html and p05_front.html are now empty.
+- Opener section 5 Watch out! in the caution style and an eyes badge under Q 1, 2, 4, 7, 10 (`_class/chapter_gen.py`).
+- Dyna's face (assets/dyna_face.png) on every Dyna Thinking Coach title.
+- Practice questions in the chapter-question style (Dyna box with two skills and guidance for that question, YOUR TURN):
+  `dyna` and `turn` in each SUPP entry of chapters/ch1.py; answers in its docstring only. They take pages 17-20 (3, 3, 2, 2 +
+  How did I do?), which replaces the Notes page; still 22 pages.
