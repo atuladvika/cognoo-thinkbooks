@@ -1,5 +1,7 @@
-# Built PDFs and source zips (kept locally in print/, not in Git)
-print/
+# Finished outputs live in print/ (books/, lectures/, youtube/). Books and videos stay out of Git;
+# the YouTube upload packs (text, thumbnail, captions) are kept in Git.
+print/*
+!print/youtube/
 *.pdf
 book.html
 __pycache__/

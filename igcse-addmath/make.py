@@ -1,12 +1,16 @@
 """Build the ThinkBook from source: pages/*.svg + overlays/*.html -> build/book.html -> out PDF.
-Usage: python3 make.py <output.pdf>"""
-import os, sys, glob, asyncio
+Usage: python3 make.py <output.pdf> [first-last]
+With a page range (e.g. 76-85) only those pages go into the PDF: a chapter check PDF with its real page numbers."""
+import os, sys, glob, re, asyncio
 from playwright.async_api import async_playwright
 here=os.path.dirname(os.path.abspath(__file__)); os.chdir(here)
-pages=sorted(glob.glob('pages/p*.svg'))
+num=lambda f: int(re.match(r'p(\d+)', os.path.basename(f)).group(1))
+pages=sorted(glob.glob('pages/p*.svg'), key=num)   # numeric order, so p100 follows p99
+if len(sys.argv)>2:
+    lo,hi=(int(v) for v in sys.argv[2].split('-')); pages=[f for f in pages if lo<=num(f)<=hi]
 html=['<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="book.css"><link rel="stylesheet" href="chapter.css"></head><body>']
 for f in pages:
-    n=os.path.basename(f)[1:3]
+    n=re.match(r'p(\d+)', os.path.basename(f)).group(1)
     ovs=sorted(glob.glob(f'overlays/p{n}.html'))+sorted(glob.glob(f'overlays/p{n}_*.html'))
     html.append(f'<section class="page" id="page{int(n)}">'+open(f).read()+''.join(open(o).read() for o in ovs)+'</section>')
 html.append('</body></html>')

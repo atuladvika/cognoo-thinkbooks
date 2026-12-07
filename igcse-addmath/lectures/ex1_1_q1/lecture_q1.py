@@ -8,6 +8,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import edge_tts, edge_tts.communicate as _c
 _c._SSL_CTX = ssl.create_default_context(cafile=os.path.expanduser("~/.ccr/ca-bundle.crt"))
+_c.SSL_CTX = _c._SSL_CTX
 
 HERE = os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 FONTS = "/home/claude/jeebook/fonts/"

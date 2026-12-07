@@ -138,11 +138,11 @@ def load(f):
 from coursebook_toc import TOC
 exfiles = sorted((f'chapters/{f}' for f in os.listdir('chapters') if re.match(r'ch\d+_(ex\d+|summary)\.py$', f)),
                  key=lambda f: tuple(int(x) for x in re.findall(r'\d+', os.path.basename(f))))   # ch1_summary sorts before ch1_ex1
-built = {}; pg = FIRST
-for f in exfiles:
-    m = load(f)
+built = {}
+from pagemap import plan   # same page plan as build_chapter.py, including automatic Notes pages
+for f, m, pg, _ in plan(exfiles, FIRST):
     key = f"{m.CH['num']}.S" if m.CH['exercise'] == 'Summary' else m.CH['exercise'].split()[-1]
-    built[key] = pg; pg += len(m.PAGES)
+    built[key] = pg
 def strip(t): return H.unescape(re.sub(r'<[^>]+>', '', t))
 def leader(x0, y0, x1):
     return (f'<div class="abs" style="left:{x0:.2f}pt;top:{y0:.2f}pt;width:{max(0, x1-x0):.2f}pt;height:.75pt;'

@@ -161,3 +161,5 @@ table.watch td:first-child{font-weight:700;white-space:nowrap}
 .q .eyes{background:#F2A33A !important}
 .scau{background:#FFF4E0 !important;border:none !important;border-left:3.1pt solid #F2A33A !important}
 .scau .cid{background:#F2A33A !important}
+/* paired question block ("Q 1–2", Exercise 2.1): pill badge in the gutter */
+.q .num.pair{left:-3pt;width:27pt;height:17pt;top:1pt;border-radius:9pt;font-size:7.3pt;letter-spacing:-.01em}

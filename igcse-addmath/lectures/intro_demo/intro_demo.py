@@ -5,9 +5,12 @@ renderer, voice and music of ../q1/lecture_q1.py. The Dyna QR shown is a dummy d
 import os, sys, math, asyncio, json
 MY = os.path.dirname(os.path.abspath(__file__))
 for d_ in ("ex1_2",): sys.path.insert(0, os.path.join(MY, "..", d_))
+sys.path.append(MY)   # or copies of lecture_ex12.py / lecture_q1.py next to this file
 import lecture_ex12 as base
 from lecture_ex12 import *
 import lecture_q1 as lq
+import ssl as _ssl, edge_tts.communicate as _ec
+_ec.SSL_CTX = _ssl.create_default_context(cafile=os.path.expanduser("~/.ccr/ca-bundle.crt"))
 os.chdir(MY)
 
 SC = [
@@ -145,7 +148,7 @@ def sc_shift(fr, t, D, c):
         for k in range(5):
             if t >= nd[k]: rev = min(1, (NODES[k] + 160) / 1100)
         if t >= c[7][0] - .2: rev = 1
-        show(fr, "shiftbox", x0, 420, W1, appear(t, c[1][0] + .2), reveal=rev)
+        show(fr, "shiftbox", x0, 420, W1, appear(t, c[1][0] + .2), lift=1, reveal=rev)   # lift=1: no 40 px slide, so the node rings line up (fixed 30 Nov 2026)
         for k in range(5):
             if nd[k] <= t < (nd[k + 1] if k < 4 else c[7][0]):
                 cx = x0 + NODES[k] * s; cy = 420 + 115 * s
@@ -314,7 +317,7 @@ if __name__ == "__main__":
                 fr = BG.copy(); lq.DRAW[name](fr, D * f_, D, cues); fr.convert("RGB").save(f"still_{name}_{int(f_*100)}.png")
         sys.exit()
     lq.render(timeline, total)
-    lq.sh("python3", os.path.join(MY, "..", "music.py"), "voice.wav", "mix.wav")
+    lq.sh("python3", os.path.join(MY, "..", "music.py") if os.path.exists(os.path.join(MY, "..", "music.py")) else os.path.join(MY, "music.py"), "voice.wav", "mix.wav")
     lq.sh("ffmpeg", "-y", "-i", "video.mp4", "-i", "mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
-          "-shortest", "IGCSE_AddMath_Introduction_Demo_v1.mp4")
+          "-shortest", "IGCSE_AddMath_Introduction_Demo_v2.mp4")
     print("done", flush=True)

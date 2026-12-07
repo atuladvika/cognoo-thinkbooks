@@ -48,7 +48,7 @@ def opts_row(q):
         return ''
     if q.get('parts'):
         cells = ''.join(f'<div class="part"><i class="lt">{pt[0]}</i><span class="pm">{pt[1]}</span><div class="wl"><span>{pt[2] if len(pt) > 2 else q.get("part_label", "Range:")}</span><span class="dash"></span></div></div>' for pt in q['parts'])
-        cols = 'style="grid-template-columns:1fr"' if q.get('cols') == 1 else ''
+        cols = {1: 'style="grid-template-columns:1fr"', 3: 'style="grid-template-columns:1fr 1fr 1fr;column-gap:12pt"'}.get(q.get('cols'), '')
         return f'<div class="parts" {cols}>{cells}</div>'
     if q.get('write'):
         return f'<div class="wline"><span class="wl-l">{q["write"]}</span><span class="dash"></span></div>'
@@ -122,7 +122,8 @@ def qblock(q):
     note = f'<div class="note"><b>Note:</b> {q["note"]}</div>' if q.get('note') else ''
     mx = q.get('math', '')
     eyes, flag = marks(q)
-    return (f'<div class="q"><div class="num">{q["n"]}</div>{eyes}<div class="qt">{q["text"]}</div>{flag}{mx}{note}{figs(q)}{opts_row(q)}{dyna_box(q)}</div>')
+    badge = f'<div class="num pair">{q["badge"]}</div>' if q.get('badge') else f'<div class="num">{q["n"]}</div>'
+    return (f'<div class="q">{badge}{eyes}<div class="qt">{q["text"]}</div>{flag}{mx}{note}{figs(q)}{opts_row(q)}{dyna_box(q)}</div>')
 
 def spot_block(s):
     return (f'<div class="spot"><div class="h">{BULB}The Thinking Spot</div><div class="qt">{s["text"]}</div>{figs(s)}'
@@ -141,7 +142,7 @@ def supp_block(q):
 
 PLAYICO = '<svg width="11" height="11" viewBox="0 0 14.4 14.4"><circle cx="7.2" cy="7.2" r="7.2" fill="#007fa3"/><path d="M5.6 4.4V10L10.2 7.2Z" fill="#fff"/></svg>'
 def qr(code, w, kind='Dyna QR'):
-    if not code:
+    if not code or code == 'SOON':   # code not issued yet: dashed placeholder
         return f'<div class="qrph" style="width:{w}pt;height:{w}pt">{PLAYICO}<span>{kind}<br>coming soon</span></div>'
     return f'<img src="assets/{code}.png" style="width:{w}pt;height:{w}pt;display:block">'
 
@@ -176,11 +177,32 @@ def space(qr_code=None, min_h=60):
 pages = {}
 p = int(os.environ.get('FIRST', CH['first_page']))
 kick_title = H.escape(T.upper())
+def pw(t, size, ls=0.0):
+    """Width (pt) of text in Poppins Bold at size, with letter-spacing ls (em)."""
+    from fontTools.ttLib import TTFont
+    global _PB
+    try: _PB
+    except NameError: _PB = TTFont('fonts/Poppins-Bold.ttf')
+    cm = _PB.getBestCmap(); hm = _PB['hmtx']; t = H.unescape(t)
+    return sum(hm[cm.get(ord(c), cm[ord('?')])][0] for c in t) * size / 1000 + ls * size * len(t)
+def band_title(span, avail):
+    """Title HTML for a chapter band (and the kick text). A title that does not fit beside its span at 31.49 pt
+    (e.g. 'Simultaneous equations and quadratics') moves the span into the kick and shrinks to fit (never above 31.49 pt)."""
+    if pw(T, 31.49) + pw(' · ' + span, 15) <= avail:
+        return (f'CHAPTER {num}', f'<div class="ttl" style="top:15.5pt;font-size:31.49pt;line-height:47pt">{H.escape(T)} '
+                f'<span style="font-size:15pt;color:#00cfb4;letter-spacing:.02em">· {span}</span></div>')
+    sz = min(31.49, int(avail / pw(T, 1) * 4) / 4)
+    return (f'CHAPTER {num} · {span.upper()}', f'<div class="ttl" style="top:{15.5 + (31.49 - sz) * 0.55:.1f}pt;font-size:{sz}pt;line-height:47pt">{H.escape(T)}</div>')
+def qkick(tail, maxw):
+    """Kick of a question or practice page; leave the chapter title out when it cannot fit."""
+    k = f'CHAPTER {num} · {kick_title} · {tail}'
+    return k if pw(k, 7.87, 0.12) <= maxw else f'CHAPTER {num} · {tail}'
 
 # ---------------- opener 1 ----------------
 def opener1():
-    o = [f'<div class="band" style="height:99pt"><div class="kick" style="top:12.6pt">CHAPTER {num}</div>'
-         f'<div class="ttl" style="top:15.5pt;font-size:31.49pt;line-height:47pt">{H.escape(T)} <span style="font-size:15pt;color:#00cfb4;letter-spacing:.02em">· {CH.get("exercise","")}</span></div>'
+    kk, tt = band_title(CH.get("exercise", ""), 484.8 - 48.4 - 8)
+    o = [f'<div class="band" style="height:99pt"><div class="kick" style="top:12.6pt">{kk}</div>'
+         f'{tt}'
          f'<div class="sub" style="top:64.3pt;width:340pt">{CH["count_line"]}</div>'
          f'<div class="qrcard" style="left:484.8pt;top:6pt;width:80pt;height:87pt;padding-top:7pt">{qr(CH["lecture_qr"],54,"Lecture video")}'
          f'<div class="cap" style="margin-top:4.2pt">Atul Sir\'s guided lecture<br>{CH.get("exercise","Chapter "+str(num))}</div></div>'
@@ -200,7 +222,7 @@ def opener1():
     top_c = max(b[2] for b in M.BARS)
     for i, (nm, tg, c, col, qs) in enumerate(M.BARS):
         y = 335.5 + pitch * i
-        L = 18.2 * c
+        L = min(18.2, 150 / top_c) * c   # long bars (more than 8 blocks) are scaled to keep clear of the question list
         o.append(f'<div class="abs" style="left:59.7pt;top:{y}pt;font-size:8.99pt;font-weight:700;line-height:12.6pt;white-space:nowrap">{nm}</div>'
                  f'<div class="abs" style="left:59.7pt;top:{y+11.8}pt;font-size:7.03pt;color:#007fa3;line-height:9.9pt;white-space:nowrap">{tg}</div>'
                  f'<div class="bar" style="left:187.2pt;top:{y+6.5}pt;width:{L:.1f}pt;background:{col}"></div>'
@@ -289,7 +311,7 @@ def qpage(spec):
     items = spec[1]; first = len(spec) > 2 and spec[2]; tail = spec[3] if len(spec) > 3 else None
     o = []; top = 84
     if first:
-        o.append(band_q(f'CHAPTER {num} · {kick_title} · {CH["exercise"].upper()} QUESTIONS', 'Think it through with Dyna', 'Try first, then ask Dyna', (374.7, 137.2), CH['dyna_qr']))
+        o.append(band_q(qkick(f'{CH["exercise"].upper()} QUESTIONS', 374.7 - 48.7 - 8), 'Think it through with Dyna', 'Try first, then ask Dyna', (374.7, 137.2), CH['dyna_qr'] or 'SOON'))
         tiles = ''.join(f'<div style="position:absolute;left:{7.9+72*i}pt;top:24.3pt;width:67.5pt;height:78pt;background:#d6f7f3;border-radius:6pt;text-align:center">'
                         f'<span class="ico" style="position:absolute;left:19.5pt;top:6pt;width:28.5pt;height:28.5pt"><img src="assets/icons/icon_{s.lower()}.png"></span>'
                         f'<div style="position:absolute;left:0;right:0;top:35.2pt;font-size:8.62pt;font-weight:700;line-height:12pt">{s}</div>'
@@ -305,7 +327,7 @@ def qpage(spec):
         top = 298.5
     inner = ''.join(spot_block(M.SPOT) if it == 'spot' else qblock(M.Q[it - 1]) for it in items)
     if tail == 'space': inner += space()
-    if tail == 'spaceqr': inner += space(CH['dyna_qr'])
+    if tail == 'spaceqr': inner += space(CH['dyna_qr'] or 'SOON')
     o.append(flowbox(top, inner))
     return '<div class="ch">' + ''.join(o) + '</div>'
 
@@ -313,7 +335,7 @@ def suppage(spec):
     items = spec[1]; first = len(spec) > 2 and spec[2]; tail = spec[3] if len(spec) > 3 else None
     o = []; top = 84
     if first:
-        o.append(band_q(f'CHAPTER {num} · {kick_title} · {CH["exercise"].upper()} SUPPLEMENTARY', 'More thinking practice', f'{len(M.SUPP)} question{"s" if len(M.SUPP) != 1 else ""} · {2*len(M.SUPP)} minutes', (417.4, 147.0)))
+        o.append(band_q(qkick(f'{CH["exercise"].upper()} SUPPLEMENTARY', 417.4 - 48.7 - 8), 'More thinking practice', f'{len(M.SUPP)} question{"s" if len(M.SUPP) != 1 else ""} · {2*len(M.SUPP)} minutes', (417.4, 147.0)))
         o.append(f'<div class="goonline"><div style="position:absolute;left:12.7pt;top:6.5pt;font-size:7.49pt;font-weight:700;color:#007fa3;letter-spacing:.3em">GO ONLINE WITH DYNA</div>'
                  f'<div style="position:absolute;left:12.7pt;top:17.5pt;font-size:11.99pt;font-weight:700;line-height:17pt">Stuck? Take guidance from Dyna Thinking Coach online.</div>'
                  f'<div style="position:absolute;left:13pt;top:37.5pt;width:340pt;font-size:7.6pt;line-height:10.4pt">Try the two thinking skills first. Still stuck? Scan the QR, find the question by its Q-ID, and Dyna will guide you one step at a time.</div>'
@@ -339,20 +361,29 @@ def notes():
             f'<div class="abs" style="left:48.4pt;top:118pt;font-size:8pt;color:#007fa3">Your own working, doubts to ask Dyna, and ideas from {CH["exercise"]}.</div>{lines}</div>')
 
 def summ_band(sub):
-    return (f'<div class="band" style="height:84pt"><div class="kick" style="top:12.6pt">CHAPTER {num}</div>'
-            f'<div class="ttl" style="top:15.5pt;font-size:31.49pt;line-height:47pt">{H.escape(T)} <span style="font-size:15pt;color:#00cfb4;letter-spacing:.02em">· Chapter Summary</span></div>'
+    kk, tt = band_title('Chapter Summary', 564.8 - 48.4)
+    return (f'<div class="band" style="height:84pt"><div class="kick" style="top:12.6pt">{kk}</div>'
+            f'{tt}'
             f'<div class="sub" style="top:58pt;width:470pt">{sub}</div></div>')
 SICON = {
  'map': '<circle cx="6" cy="7" r="2.5"/><circle cx="6" cy="17" r="2.5"/><circle cx="18" cy="12" r="2.5"/><path d="M8.5 7.8l7 3.2M8.5 16.2l7-3.2"/>',
  'mod': '<path d="M6 4v16M18 4v16"/><path d="M10 15l4-6"/>',
  'comp': '<rect x="3" y="8" width="7" height="8" rx="2"/><rect x="14" y="8" width="7" height="8" rx="2"/><path d="M10 12h4"/><path d="M1 12h2M21 12h2"/>',
- 'inv': '<path d="M4 20L20 4" stroke-dasharray="2 2"/><path d="M5 15c3 0 6-2 7-6"/><path d="M9 19c0-3 2-6 6-7"/>'}
+ 'sim': '<path d="M3 4c3 15 15 15 18 0"/><path d="M2 18L22 6"/><circle cx="6.2" cy="15.5" r="1.6" fill="#1e436d"/><circle cx="18.3" cy="8.2" r="1.6" fill="#1e436d"/>',
+ 'turn': '<path d="M3 5c3 15 15 15 18 0"/><path d="M12 3v15" stroke-dasharray="2 2"/><circle cx="12" cy="16.2" r="1.9" fill="#1e436d"/>',
+ 'ineq': '<path d="M2 13h20"/><path d="M4 4c2.5 17 13.5 17 16 0"/><path d="M8 20h8" stroke-width="2.6"/>',
+ 'disc': '<path d="M2 13l3-1.5 3.5 8L14 4h8"/><path d="M14 11h7M14 15h4"/>',
+ 'inv': '<path d="M4 20L20 4" stroke-dasharray="2 2"/><path d="M5 15c3 0 6-2 7-6"/><path d="M9 19c0-3 2-6 6-7"/>',
+ 'grad': '<path d="M3 20c6 0 12-6 16-16"/><path d="M6 21L21 9"/><circle cx="13" cy="14.6" r="1.7" fill="#1e436d"/>',
+ 'chain': '<rect x="2" y="9" width="9" height="6" rx="3"/><rect x="13" y="9" width="9" height="6" rx="3"/><path d="M9 12h6"/>',
+ 'tan': '<path d="M3 19c4-1 8-6 10-14"/><path d="M4 9l16 4"/><path d="M11 3l-2 18" stroke-dasharray="2 2"/>',
+ 'stat': '<path d="M2 19c4-14 8-14 10-7s6 7 10-7"/><path d="M4 7.5h7M13 16h7" stroke-dasharray="2 2"/>'}
 def summary1():
-    cards = ''
+    cards = ''; kh = getattr(M, 'KEY_H', 172)   # card height; a chapter with many Question Alerts uses shorter cards
     for i, (ic_, title, facts) in enumerate(M.KEY):
-        x = 48.8 if i % 2 == 0 else 309.0; y = 196 if i < 2 else 384
+        x = 48.8 if i % 2 == 0 else 309.0; y = 196 if i < 2 else 212 + kh
         li = ''.join(f'<li>{f}</li>' for f in facts)
-        cards += (f'<div class="skey" style="left:{x}pt;top:{y}pt"><div class="hd"><span class="ib"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" '
+        cards += (f'<div class="skey" style="left:{x}pt;top:{y}pt;height:{kh}pt"><div class="hd"><span class="ib"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" '
                   f'stroke="#1e436d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{SICON[ic_]}</svg></span>{title}</div><ul>{li}</ul></div>')
     # question alerts collected from the exercise files of this chapter
     import glob
@@ -366,8 +397,8 @@ def summary1():
     return ('<div class="ch">' + summ_band('The big ideas of the chapter on one page, the Watch Out! cautions on the next. Come back here whenever a question shows the eyes.')
             + '<div class="sec" style="top:172pt"><div class="n">1</div><div class="t">Key ideas</div><div class="s">From the coursebook summary</div></div>'
             + cards
-            + '<div class="sec" style="top:582pt"><div class="n">2</div><div class="t">Question Alerts</div><div class="s">Questions with wording to read carefully</div></div>'
-            + f'<div class="salerts" style="top:610pt">{al}</div></div>')
+            + f'<div class="sec" style="top:{238 + 2 * kh}pt"><div class="n">2</div><div class="t">Question Alerts</div><div class="s">Questions with wording to read carefully</div></div>'
+            + f'<div class="salerts" style="top:{266 + 2 * kh}pt">{al}</div></div>')
 def summary2():
     cs = ''
     for i, (cid, txt, ex, where) in enumerate(M.CAUTIONS):
@@ -378,11 +409,15 @@ def summary2():
             '<div class="s">A question with the eyes and a number, e.g. C2, points here.</div></div>'
             f'<div class="scaus">{cs}</div></div>')
 
+if os.environ.get('NOTES_ONLY'):   # an automatic Notes page after this unit (from build_chapter.py / pagemap.py)
+    M.PAGES = [('notes',)]
 for spec in M.PAGES:
     kind = spec[0]
     body = {'opener1': opener1, 'opener2': opener2, 'notes': notes, 'summary1': summary1, 'summary2': summary2}.get(kind)
     html = body() if body else (qpage(spec) if kind == 'questions' else suppage(spec))
     frame(p)
+    import glob as _g
+    for _f in _g.glob(f'overlays/p{p:02d}_*.html'): os.remove(_f)   # stale front/end-matter overlays from an earlier, shorter build
     open(f'overlays/p{p:02d}.html', 'w').write(f'<!-- Chapter {num} page (generated by _class/chapter_gen.py from {sys.argv[1]}) -->\n{html}\n<div class="ov">{footer_num(p)}<div class="hdr2">{CH["subject"]}</div></div>\n')
     print('page', p, kind)
     p += 1
