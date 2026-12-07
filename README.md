@@ -18,9 +18,9 @@ One folder per class; each is built with `python3 make.py <output.pdf>` from ins
 | Folder | What it is |
 |---|---|
 | `inputs/<book>/` (not in Git) | **You put files here**: handbooks, coursebook pages, question banks, QR Manager exports. `<book>` is `class3` … `class8` or `igcse-addmath` |
-| `print/books/` | **Finished books**: latest PDFs and source zips (superseded ones in `print/books/older/`) |
-| `print/lectures/<book>/` | **Finished lecture videos** (MP4) with a copy of each script (older versions in `older/`) |
-| `print/youtube/<book>/<unit>/` | **YouTube upload packs**: upload text, thumbnail, captions (kept in Git) |
+| `outputs/books/` | **Finished books**: latest PDFs and source zips (superseded ones in `outputs/books/older/`) |
+| `outputs/lectures/<book>/` | **Finished lecture videos** (MP4) with a copy of each script (older versions in `older/`) |
+| `outputs/youtube/<book>/<unit>/` | **YouTube upload packs**: upload text, thumbnail, captions (kept in Git) |
 | `QR_Code_Map_*.csv` in each book folder | QR record: add each video link here after uploading |
 | `_to_delete/` (not in Git) | Old files waiting for you to delete in Finder |
 
